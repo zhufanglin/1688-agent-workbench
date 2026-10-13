@@ -1,0 +1,319 @@
+{
+  "task_id": "de48038a-50d6-5b77-a23b-6979a1e9e2ba",
+  "status": "completed",
+  "elapsed_seconds": 53.91,
+  "model": "doubao-seedream-5-0-260128",
+  "requested_size": "1440x3120",
+  "reference_images": 1,
+  "recorded_image_calls": 1,
+  "actual_cost_cny": null,
+  "cost_note": "接口未返回实际结算费用；以服务商账单为准",
+  "outputs": [
+    {
+      "path": "C:\\Users\\30290\\Desktop\\电商部署\\1688-agent-workbench\\verification\\detail-pages\\fashion-long-v1.jpg",
+      "dimensions": [
+        1440,
+        3120
+      ],
+      "latency_ms": 51481,
+      "usage": {
+        "input_tokens": null,
+        "input_tokens_details": null,
+        "output_tokens": 17550,
+        "total_tokens": 17550,
+        "output_tokens_details": null,
+        "generated_images": 1,
+        "text_quality": {
+          "version": 1,
+          "status": "marketing_verified",
+          "packaging_status": "unverified",
+          "repair_passes": 1,
+          "paid_calls": 0,
+          "regions": [
+            {
+              "id": "title",
+              "box": [
+                0.07,
+                0.08,
+                0.48,
+                0.17
+              ],
+              "before": {
+                "expected": "白衬衫",
+                "observed": "1",
+                "confidence": 0.0492,
+                "status": "uncertain"
+              },
+              "after": {
+                "expected": "白衬衫",
+                "observed": "白衬衫",
+                "confidence": 0.9986,
+                "status": "match"
+              },
+              "repaired": true
+            },
+            {
+              "id": "intro",
+              "box": [
+                0.07,
+                0.19,
+                0.49,
+                0.25
+              ],
+              "before": {
+                "expected": "简约通勤新意",
+                "observed": "",
+                "confidence": 0.0,
+                "status": "uncertain"
+              },
+              "after": {
+                "expected": "简约通勤新意",
+                "observed": "简约通勤新意",
+                "confidence": 0.9961,
+                "status": "match"
+              },
+              "repaired": true
+            },
+            {
+              "id": "details",
+              "box": [
+                0.53,
+                0.32,
+                0.94,
+                0.38
+              ],
+              "before": {
+                "expected": "清晰的翻领",
+                "observed": "",
+                "confidence": 0.0,
+                "status": "uncertain"
+              },
+              "after": {
+                "expected": "清晰的翻领",
+                "observed": "清晰的翻领",
+                "confidence": 0.9985,
+                "status": "match"
+              },
+              "repaired": true
+            },
+            {
+              "id": "details-copy",
+              "box": [
+                0.53,
+                0.4,
+                0.94,
+                0.45
+              ],
+              "before": {
+                "expected": "自然呈现领口线条",
+                "observed": "",
+                "confidence": 0.0,
+                "status": "uncertain"
+              },
+              "after": {
+                "expected": "自然呈现领口线条",
+                "observed": "自然呈现领口线条",
+                "confidence": 0.9973,
+                "status": "match"
+              },
+              "repaired": true
+            },
+            {
+              "id": "close",
+              "box": [
+                0.07,
+                0.49,
+                0.46,
+                0.54
+              ],
+              "before": {
+                "expected": "细节近赏",
+                "observed": "",
+                "confidence": 0.0,
+                "status": "uncertain"
+              },
+              "after": {
+                "expected": "细节近赏",
+                "observed": "细节近赏",
+                "confidence": 0.9999,
+                "status": "match"
+              },
+              "repaired": true
+            },
+            {
+              "id": "close-copy",
+              "box": [
+                0.07,
+                0.56,
+                0.46,
+                0.61
+              ],
+              "before": {
+                "expected": "翻领与同色纽扣",
+                "observed": "",
+                "confidence": 0.0,
+                "status": "uncertain"
+              },
+              "after": {
+                "expected": "翻领与同色纽扣",
+                "observed": "翻领与同色纽扣",
+                "confidence": 0.9992,
+                "status": "match"
+              },
+              "repaired": true
+            },
+            {
+              "id": "scene",
+              "box": [
+                0.07,
+                0.68,
+                0.49,
+                0.74
+              ],
+              "before": {
+                "expected": "日常穿搭灵感",
+                "observed": "",
+                "confidence": 0.0,
+                "status": "uncertain"
+              },
+              "after": {
+                "expected": "日常穿搭灵感",
+                "observed": "日常穿搭灵感",
+                "confidence": 0.9887,
+                "status": "match"
+              },
+              "repaired": true
+            },
+            {
+              "id": "summary",
+              "box": [
+                0.5,
+                0.85,
+                0.94,
+                0.92
+              ],
+              "before": {
+                "expected": "简约，自有风格",
+                "observed": "",
+                "confidence": 0.0,
+                "status": "uncertain"
+              },
+              "after": {
+                "expected": "简约，自有风格",
+                "observed": "简约，自有风格",
+                "confidence": 0.9979,
+                "status": "match"
+              },
+              "repaired": true
+            }
+          ],
+          "scope": "仅校验已锁定文字区域；OCR不能保证笔画形态或包装文字正确",
+          "fingerprint": "bbe4d4c2b67dd8c35ed78d58ec2742f5be3d0e67edbbffe049256ba66ce929ae",
+          "original_file_id": "c755b05b-d54c-4c5a-a3b0-9f8515778250",
+          "contract": {
+            "regions": [
+              {
+                "id": "title",
+                "text": "白衬衫",
+                "box": [
+                  0.07,
+                  0.08,
+                  0.48,
+                  0.17
+                ],
+                "color": "#18221b",
+                "force_render": false
+              },
+              {
+                "id": "intro",
+                "text": "简约通勤新意",
+                "box": [
+                  0.07,
+                  0.19,
+                  0.49,
+                  0.25
+                ],
+                "color": "#18221b",
+                "force_render": false
+              },
+              {
+                "id": "details",
+                "text": "清晰的翻领",
+                "box": [
+                  0.53,
+                  0.32,
+                  0.94,
+                  0.38
+                ],
+                "color": "#18221b",
+                "force_render": false
+              },
+              {
+                "id": "details-copy",
+                "text": "自然呈现领口线条",
+                "box": [
+                  0.53,
+                  0.4,
+                  0.94,
+                  0.45
+                ],
+                "color": "#18221b",
+                "force_render": false
+              },
+              {
+                "id": "close",
+                "text": "细节近赏",
+                "box": [
+                  0.07,
+                  0.49,
+                  0.46,
+                  0.54
+                ],
+                "color": "#18221b",
+                "force_render": false
+              },
+              {
+                "id": "close-copy",
+                "text": "翻领与同色纽扣",
+                "box": [
+                  0.07,
+                  0.56,
+                  0.46,
+                  0.61
+                ],
+                "color": "#18221b",
+                "force_render": false
+              },
+              {
+                "id": "scene",
+                "text": "日常穿搭灵感",
+                "box": [
+                  0.07,
+                  0.68,
+                  0.49,
+                  0.74
+                ],
+                "color": "#18221b",
+                "force_render": false
+              },
+              {
+                "id": "summary",
+                "text": "简约，自有风格",
+                "box": [
+                  0.5,
+                  0.85,
+                  0.94,
+                  0.92
+                ],
+                "color": "#18221b",
+                "force_render": false
+              }
+            ]
+          },
+          "corrected_file_id": "d8a1f922-0a7f-4ae2-8d4d-22a90121f788",
+          "corrected_url": "/api/files/d8a1f922-0a7f-4ae2-8d4d-22a90121f788/content"
+        }
+      }
+    }
+  ]
+}

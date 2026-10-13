@@ -1,0 +1,23 @@
+{
+  "date": "2026-09-10",
+  "status": "blocked_missing_verified_product_reference",
+  "real_provider_requests": 0,
+  "actual_cost_cny": null,
+  "success_rate": null,
+  "latency_ms": null,
+  "reason": "现有文件库三张图来自历史测试/生成记录；商品清单为示例，尚无可确认来源的真实商品原图。已向用户请求本地原图路径。",
+  "comparison": {
+    "same_product": null,
+    "xinghe": {"status":"not_run","color":null,"structure":null,"logo":null,"text":null,"style":null},
+    "open_design": {"status":"not_run","color":null,"structure":null,"logo":null,"text":null,"style":null}
+  },
+  "templates": [
+    {"id":"studio-white","status":"pending","example":null},
+    {"id":"studio-material","status":"pending","example":null},
+    {"id":"desk-daylight","status":"pending","example":null},
+    {"id":"kitchen-morning","status":"pending","example":null},
+    {"id":"color-podium","status":"pending","example":null},
+    {"id":"warm-gift","status":"pending","example":null}
+  ],
+  "offline_results_are_product_evidence": false
+}

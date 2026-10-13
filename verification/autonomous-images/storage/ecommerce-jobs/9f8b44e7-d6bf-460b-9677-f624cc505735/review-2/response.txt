@@ -1,0 +1,67 @@
+{
+    "product_status": "consistent",
+    "layout_status": "consistent",
+    "issues": [],
+    "text": [
+        {
+            "id": "main_screen_title",
+            "box": [0.06, 0.065, 0.32, 0.092],
+            "observed": "中秋圆月饼影",
+            "legible": true
+        },
+        {
+            "id": "main_screen_body",
+            "box": [0.06, 0.11, 0.32, 0.142],
+            "observed": "完整呈现整枚圆饼，暖光柔和衬出质感。",
+            "legible": true
+        },
+        {
+            "id": "detail_title",
+            "box": [0.69, 0.285, 0.95, 0.31],
+            "observed": "花纹精细压印",
+            "legible": true
+        },
+        {
+            "id": "detail_body",
+            "box": [0.69, 0.325, 0.94, 0.357],
+            "observed": "层层叶状纹样清晰，边缘凹凸有致。",
+            "legible": true
+        },
+        {
+            "id": "appearance_title",
+            "box": [0.05, 0.462, 0.32, 0.49],
+            "observed": "油润烤色外观",
+            "legible": true
+        },
+        {
+            "id": "appearance_body",
+            "box": [0.05, 0.51, 0.3, 0.547],
+            "observed": "通体金棕亮泽，饼身瓣边圆润规整。",
+            "legible": true
+        },
+        {
+            "id": "scene_title",
+            "box": [0.69, 0.653, 0.95, 0.679],
+            "observed": "家宴团圆时刻",
+            "legible": true
+        },
+        {
+            "id": "scene_body",
+            "box": [0.69, 0.696, 0.91, 0.732],
+            "observed": "闲坐桌前品赏，伴秋月共度佳时。",
+            "legible": true
+        },
+        {
+            "id": "summary_title",
+            "box": [0.05, 0.843, 0.31, 0.872],
+            "observed": "中秋好味呈现",
+            "legible": true
+        },
+        {
+            "id": "summary_body",
+            "box": [0.05, 0.887, 0.3, 0.922],
+            "observed": "传统圆饼造型，适配节日欢聚场景。",
+            "legible": true
+        }
+    ]
+}

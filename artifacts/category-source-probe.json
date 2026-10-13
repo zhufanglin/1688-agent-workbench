@@ -1,0 +1,115 @@
+{
+  "shape": {
+    "common": [
+      {
+        "text": "其他纸类包装容器",
+        "id": null,
+        "href": ""
+      },
+      {
+        "text": "纸盒",
+        "id": null,
+        "href": ""
+      },
+      {
+        "text": "文旅礼品包装纸盒",
+        "id": null,
+        "href": ""
+      },
+      {
+        "text": "纸袋",
+        "id": null,
+        "href": ""
+      },
+      {
+        "text": "其他礼品包装",
+        "id": null,
+        "href": ""
+      }
+    ],
+    "inputs": [
+      {
+        "placeholder": "搜索",
+        "cls": "search-key",
+        "x": 882,
+        "y": 32
+      },
+      {
+        "placeholder": "类目搜索，可输入关键词搜索类目",
+        "cls": "",
+        "x": 236,
+        "y": 307
+      }
+    ],
+    "trees": [
+      {
+        "tag": "DIV",
+        "cls": "category-publish-container",
+        "text": "*选择商品类型现货加工定制*选择商品类目搜索复制已发布商品草稿箱(7)常用类目：其他纸类包装容器纸盒文旅礼品包装纸盒纸袋",
+        "links": 6
+      },
+      {
+        "tag": "DIV",
+        "cls": "category-publish-module-wrapper",
+        "text": "*选择商品类型现货加工定制",
+        "links": 0
+      },
+      {
+        "tag": "P",
+        "cls": "category-publish-module-wrapper-title",
+        "text": "*选择商品类型",
+        "links": 0
+      },
+      {
+        "tag": "SPAN",
+        "cls": "category-publish-module-wrapper-title-icon",
+        "text": "*",
+        "links": 0
+      },
+      {
+        "tag": "P",
+        "cls": "category-publish-module-wrapper-content",
+        "text": "现货加工定制",
+        "links": 0
+      },
+      {
+        "tag": "DIV",
+        "cls": "category-publish-module-wrapper",
+        "text": "*选择商品类目搜索复制已发布商品草稿箱(7)常用类目：其他纸类包装容器纸盒文旅礼品包装纸盒纸袋其他礼品包装",
+        "links": 6
+      },
+      {
+        "tag": "P",
+        "cls": "category-publish-module-wrapper-title",
+        "text": "*选择商品类目",
+        "links": 0
+      },
+      {
+        "tag": "SPAN",
+        "cls": "category-publish-module-wrapper-title-icon",
+        "text": "*",
+        "links": 0
+      },
+      {
+        "tag": "P",
+        "cls": "category-publish-module-wrapper-content",
+        "text": "搜索复制已发布商品草稿箱(7)常用类目：其他纸类包装容器纸盒文旅礼品包装纸盒纸袋其他礼品包装",
+        "links": 6
+      },
+      {
+        "tag": "DIV",
+        "cls": "category-container",
+        "text": "搜索复制已发布商品草稿箱(7)常用类目：其他纸类包装容器纸盒文旅礼品包装纸盒纸袋其他礼品包装",
+        "links": 6
+      }
+    ]
+  },
+  "search": {
+    "links": [],
+    "panels": [
+      "办公、文化鞋童装内衣服饰配件、饰品玩具女装食品酒水宠物及园艺汽车用品灯饰照明男装电子元器件传媒、广电安全、防护包装数码、电脑电工电气纺织、皮革箱包皮具机械及行业设备五金、工具化工橡塑建材环保仪器仪表居家日用品日用餐厨饮具收纳清洁用具家纺家饰美容护肤/彩妆家用电器家装建材交通运输能源农业汽摩及配件通信产品冶金矿产医药、保养印刷运动户外机床商务服务二手设备转让加工个护/家清成人用品餐饮生鲜钢铁新能源",
+      "物流包装礼品包装智慧包装胶带食品包装绿色环保包装酒水饮料包装鞋服包装饰品包装美妆日化包装日用包装数码家电包装工业包装塑料包装袋塑料包装塑料膜纸类包装容器布类包装金属包装容器陶瓷包装容器木质包装容器玻璃包装农业包装标签、标牌托盘绳索、扎带复合包装制品包装产品代理加盟复合包装材料烫金、烫印材料包装辅助物图文印刷包装印刷加工包装产品定制包装用纸文化、印刷用纸工业用纸废纸纸浆其他用途纸其他纸业纸及纸品代理",
+      "纸筒、纸管纸桶纸盒纸袋纸杯纸浆模塑纸罐纸碗其他纸类包装容器"
+    ]
+  }
+}

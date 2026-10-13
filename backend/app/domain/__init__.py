@@ -1,0 +1,2 @@
+"""Persistent domain model package."""
+

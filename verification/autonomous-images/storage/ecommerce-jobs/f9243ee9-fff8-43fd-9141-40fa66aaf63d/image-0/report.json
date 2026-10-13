@@ -1,0 +1,28 @@
+{
+  "status": "completed",
+  "provider": "openai",
+  "model": "gpt-image-2.5",
+  "actual_cost": null,
+  "automatic_retries": 0,
+  "outputs": [
+    {
+      "file": "output-0.png",
+      "width": 1440,
+      "height": 3120
+    }
+  ],
+  "usage": {
+    "input_tokens": 1043,
+    "input_tokens_details": {
+      "image_tokens": 194,
+      "text_tokens": 849
+    },
+    "output_tokens": 944,
+    "total_tokens": 1987,
+    "output_tokens_details": {
+      "image_tokens": 944,
+      "text_tokens": 0
+    }
+  },
+  "elapsed_seconds": 40.97
+}

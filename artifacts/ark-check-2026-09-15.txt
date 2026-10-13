@@ -1,0 +1,16 @@
+ARK 配置自检 —— 服务器 8.163.59.118 /opt/1688-agent
+时间: 2026-09-15 18:43:05 +0800
+key: ark-7153…（用户提供的第三个 key，前两个见项目记忆）
+---
+配置文件: /opt/1688-agent/backend/.env
+  ARK_API_KEY: 已填（46 字符，前缀 ark-…）
+  ARK_BASE_URL: https://ark.cn-beijing.volces.com/api/v3
+  ARK_MODEL_BALANCED: doubao-seed-2-0-lite-260428
+  ARK_MODEL_DEEP: doubao-seed-2-1-pro-260628
+
+第 1 关  key 认证（GET /models）…… 通过
+第 2 关  文本模型（doubao-seed-2-0-lite-260428）…… ✅ 通了  回复='你好呀！很高兴见到你~ 有什么我可以帮到你的'
+第 2 关  视觉模型（doubao-seed-2-1-pro-260628）…… ✅ 通了  回复='你好呀！😊 我是豆包，很高兴认识你～不管'
+第 2 关  快速模型（doubao-seed-2-0-mini-260428）…… ✅ 通了  回复='你好呀！有什么我可以帮你的吗？'
+
+结论：**至少文本模型可用**，AI 润色/识图可以用了。

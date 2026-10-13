@@ -1,0 +1,92 @@
+{
+  "_说明": [
+    "批量规格：素材候选 × 类目 → 1688 草稿。所有项**都不发布**。",
+    "价格一律显式占位值（9999.00）：参数表里定价那一栏是面议性质的描述，不能当价格用。",
+    "件重尺一律占位值：它只影响运费估算，但平台保存草稿时重量非空是硬要求，留空会存不下。",
+    "类目属性只填**模板里有、且有依据**的（原产国/地区=中国 是事实）；工艺/风格/克重这些参数表里是空的，不编。",
+    "",
+    "【画册那条为什么不在 items 里】",
+    "画册要落 包装 > 图文印刷 > 宣传画册，但它**两处都过不去**：",
+    "  1) 类目属性模板只有 paper-box / gift-box 两份，没有画册的（要先用",
+    "     scripts/build_category_template.py 从真实发布页读一份）；",
+    "  2) 更要紧：新建草稿的类目选择只认平台「常用类目」里**已有**的类目，",
+    "     当前只有 其他纸类包装容器 / 纸盒 / 文旅礼品包装纸盒 / 纸袋 / 其他礼品包装。",
+    "     宣传画册不在其中，驱动直接报「不在常用类目里的类目要走搜索选类目那条路，目前还没实现」。",
+    "所以换成 文旅礼品包装纸盒（在常用类目里、也有 full path 包装>礼品包装>文旅礼品包装纸盒）来演示换类目。"
+  ],
+  "items": [
+    {
+      "name": "3c-ai-title",
+      "note": "和今天那条手工标题的草稿做对照：同一套主图、同一类目，只换标题来源",
+      "candidate": "彩盒类图片/3C数码彩盒主图#12",
+      "platform_category": "包装 > 纸类包装容器 > 纸盒",
+      "product_type": "现货",
+      "main_set_index": 0,
+      "title_mode": "ai",
+      "title_pick": 0,
+      "compare_with": "3C数码包装盒定制 彩盒印刷 源头工厂 免费设计 1000起订",
+      "price": "9999.00",
+      "price_tiers": [
+        {"quantity": 1000, "price": "9999.00"},
+        {"quantity": 5000, "price": "8888.00"}
+      ],
+      "stock": 1000,
+      "dimensions": {"length_cm": 20, "width_cm": 15, "height_cm": 8, "weight_g": 120},
+      "category_attributes": {"原产国/地区": "中国"}
+    },
+    {
+      "name": "cosmetic-box",
+      "note": "换素材：同是纸盒类目，换另一套产品图（化妆品彩盒）",
+      "candidate": "彩盒类图片/化妆品彩盒主图#10",
+      "platform_category": "包装 > 纸类包装容器 > 纸盒",
+      "product_type": "现货",
+      "main_set_index": 0,
+      "title_mode": "ai",
+      "title_pick": 0,
+      "price": "9999.00",
+      "price_tiers": [
+        {"quantity": 1000, "price": "9999.00"}
+      ],
+      "stock": 1000,
+      "dimensions": {"length_cm": 18, "width_cm": 12, "height_cm": 6, "weight_g": 100},
+      "category_attributes": {"原产国/地区": "中国"}
+    },
+    {
+      "name": "gift-box",
+      "note": "换类目：落到 包装 > 礼品包装 > 文旅礼品包装纸盒（另一张表单、另一套属性）",
+      "candidate": "彩盒类图片/其它未分类彩盒图片/圣诞礼物彩盒#13",
+      "platform_category": "包装 > 礼品包装 > 文旅礼品包装纸盒",
+      "product_type": "现货",
+      "main_set_index": 0,
+      "title_mode": "ai",
+      "title_pick": 0,
+      "price": "9999.00",
+      "price_tiers": [
+        {"quantity": 1000, "price": "9999.00"}
+      ],
+      "stock": 1000,
+      "dimensions": {"length_cm": 20, "width_cm": 15, "height_cm": 8, "weight_g": 120},
+      "category_attributes": {
+        "用途范围": "礼品包装盒",
+        "原产国/地区": "中国"
+      }
+    },
+    {
+      "name": "xmas-box",
+      "note": "换素材：节日礼品盒，还是纸盒类目（可和 gift-box 做「同素材不同类目」的对照，按需跑）",
+      "candidate": "彩盒类图片/其它未分类彩盒图片/圣诞礼物彩盒#13",
+      "platform_category": "包装 > 纸类包装容器 > 纸盒",
+      "product_type": "现货",
+      "main_set_index": 0,
+      "title_mode": "ai",
+      "title_pick": 0,
+      "price": "9999.00",
+      "price_tiers": [
+        {"quantity": 1000, "price": "9999.00"}
+      ],
+      "stock": 1000,
+      "dimensions": {"length_cm": 20, "width_cm": 15, "height_cm": 8, "weight_g": 120},
+      "category_attributes": {"原产国/地区": "中国"}
+    }
+  ]
+}

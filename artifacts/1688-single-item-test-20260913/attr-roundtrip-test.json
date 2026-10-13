@@ -1,0 +1,73 @@
+{
+  "test_id": "1688-attr-roundtrip-002",
+  "draft_id": "6aa66093e4b0b49e2e8873c4",
+  "cat_id": "122962005",
+  "platform": "1688",
+  "status": "completed_with_caveat",
+  "executed_at": "2026-09-13T19:38:00+08:00",
+  "completed_at": "2026-09-13T20:10:00+08:00",
+  "browser_engine": "agent-browser 0.27.0",
+  "browser_mode": "real-chrome-cdp",
+  "chrome_profile": "C:\\Users\\30290\\.workbuddy\\chrome-1688-automation\\UserData",
+  "cdp_port": 9222,
+  "preconditions": [
+    "复用上一轮的 CDP Chrome 会话与登录态",
+    "使用脚本 launch_1688_browser.py --open 在新标签页打开草稿页",
+    "不点击发布按钮，仅保存草稿"
+  ],
+  "steps": [
+    "打开真实草稿页并核对草稿ID",
+    "读取买家保障区发货时间（原为未选择，导致服务与承诺报错）",
+    "点击 Ant Design 发货时间下拉，选择“48小时发货”",
+    "读回发货时间值并确认服务与承诺错误已清除",
+    "读取类目属性“造型类别”当前值（卡通）",
+    "将其改为“抽象”并读回确认",
+    "将其改回“卡通”并读回确认",
+    "点击保存草稿（保存草稿按钮 ID=saveDraftButton）",
+    "重新打开同一草稿页，核对标题与类目属性持久化状态"
+  ],
+  "save_draft": true,
+  "publish": false,
+  "tested_fields": {
+    "buyer_protection_ship_time": {
+      "field_label": "买家保障-发货时间",
+      "component": "Ant Design Select",
+      "original_value": null,
+      "test_value": "48小时发货",
+      "ui_verification": "选择后“服务与承诺”错误从1个报错变为已完成",
+      "persistence_verification": "重新打开草稿页后仍显示“请选择发货时间”",
+      "persistence_status": "not_persisted",
+      "note": "该字段可能依赖物流信息（发货地址+运费模板）完整后才能随 draftSubmit 持久化；当前物流信息未填写。"
+    },
+    "category_attr_style": {
+      "field_label": "类目属性-造型类别",
+      "component": "Fusion/Next Select",
+      "original_value": "卡通",
+      "temp_value": "抽象",
+      "final_value": "卡通",
+      "ui_verification": "改值后下拉关闭、读回一致",
+      "persistence_verification": "保存草稿并重新打开后仍显示“卡通”",
+      "persistence_status": "persisted"
+    },
+    "title": {
+      "field_label": "商品标题",
+      "component": "textbox/textarea",
+      "previous_test_value": "青绿色双马尾人偶摆件 单款展示 自动化测试-CDP回写-20260913-18",
+      "persistence_verification": "重新打开后标题仍为上一轮测试值",
+      "persistence_status": "persisted"
+    }
+  },
+  "errors_and_notes": [
+    "发货时间下拉属于 Ant Design Select；其实际可点击区域是 .ant-select-selector，且必须滚动到视口内再用真实鼠标事件点击。",
+    "类目属性下拉属于 Fusion Next Select；JS 触发 click() 能打开，但选项必须用真实鼠标事件选择（React 状态依赖真实 pointer 事件）。",
+    "保存草稿按钮是 <a id='saveDraftButton' class='link'>；点击会发出 POST draftSubmit.htm，响应 HTTP 200。",
+    "本次保存后，标题和“造型类别”均持久化，但“买家保障-发货时间”未持久化，原因判断为物流信息不完整（发货地址、运费模板均未选），后端校验或数据模型未将其纳入草稿。"
+  ],
+  "evidence": {
+    "step4_ship_time_selected": "artifacts/1688-single-item-test-20260913/real-browser-evidence/step4_ship_time_selected.png",
+    "step5_after_save_all_complete": "artifacts/1688-single-item-test-20260913/real-browser-evidence/step5_after_save_all_complete.png",
+    "step6_after_reopen_step2": "artifacts/1688-single-item-test-20260913/real-browser-evidence/step6_after_reopen_step2.png",
+    "field_inventory": "artifacts/1688-single-item-test-20260913/field-inventory.md"
+  },
+  "blocker": "物流信息（发货地址+运费模板）未填写，导致发货时间无法持久化；该字段需配合真实店铺数据后再验证。"
+}

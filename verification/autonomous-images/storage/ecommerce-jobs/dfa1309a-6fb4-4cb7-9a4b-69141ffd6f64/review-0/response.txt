@@ -1,0 +1,21 @@
+{
+    "product_status": "consistent",
+    "layout_status": "consistent",
+    "issues": [],
+    "text": [
+        {
+            "id": "mooncake_main_title",
+            "box": [204.0, 40.0, 830.0, 147.0],
+            "observed": "中秋花韵月饼",
+            "legible": true,
+            "ocr_indices": [0]
+        },
+        {
+            "id": "mooncake_desc_01",
+            "box": [317.0, 169.0, 711.0, 215.0],
+            "observed": "油润金黄 花型精致",
+            "legible": true,
+            "ocr_indices": [1]
+        }
+    ]
+}

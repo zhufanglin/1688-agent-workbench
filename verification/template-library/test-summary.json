@@ -1,0 +1,10 @@
+{
+  "date": "2026-09-10",
+  "backend": {"passed":276,"failed":0,"new_template_tests":9,"uses_paid_provider":false},
+  "frontend": {"passed":89,"failed":1,"total":90,"concurrency":1,"failure":"Existing AgentWorkbench.readSourceTarget reads window in SSR (tests/dashboardLayout.test.mjs:44). TemplateLibrary does not change this component."},
+  "browser": {"result":"passed","isolated_temporary_database":true,"provider":"offline_test_fixture","checks":["login","six_pending_templates","category_and_search","upload","prepare_without_charge","reload_before_approval","single_image_confirmation","generation_status","file_download","reload_after_generation","mobile_no_horizontal_overflow"]},
+  "production_build": "passed",
+  "live_runtime_read_only_smoke": {"authenticated_catalog":200,"unauthenticated_catalog":401,"template_count":6,"provider_configured":true,"provider_requests":0},
+  "review": {"status":"fixes_rechecked","fixed":["prepare_commit_before_approval_crash","dispatch_commit_before_worker_crash","history_selection_async_race"]},
+  "real_product_visual_validation": "not_run_missing_verified_reference"
+}

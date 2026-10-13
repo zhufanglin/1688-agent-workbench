@@ -1,0 +1,11 @@
+{
+  "job_id": "50185496-4e98-543b-90b0-ccd6791da7ba",
+  "source_id": "3f57bbf4-269f-4559-9d02-c43faeb6cdc3",
+  "template_id": "detail-beverage",
+  "provenance": {
+    "name": "xinghe-ecommerce-detail-ark",
+    "version": "ark-planning-v1",
+    "adapter_version": "template-single-v1",
+    "content_sha256": "5fa52e53761cb24f341bf9210d68d3df4d3794aef0d1f62aa8f21298070701ca"
+  }
+}

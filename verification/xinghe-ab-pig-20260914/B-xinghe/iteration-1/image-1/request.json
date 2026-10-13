@@ -1,0 +1,19 @@
+{
+  "provider": "openai",
+  "model": "gpt-image-2.5",
+  "size": "1440x3120",
+  "prompt_sha256": "f114c7a4e55bb8d6d0ccbd4314da00eaa74a47496df68ded723b28418f0958d3",
+  "images": [
+    {
+      "file": "input-0.png",
+      "mime": "image/png",
+      "sha256": "44348920e1ea4d05e77d177e7254bf8cde0dcbd89bbfd8d03bdcb652c83da026"
+    },
+    {
+      "file": "input-1.jpg",
+      "mime": "image/jpeg",
+      "sha256": "9acb58d8bb7b9f9f985ebdd40d2794a94a839e85899deb242ee4f929bdc5bacb"
+    }
+  ],
+  "n": 1
+}

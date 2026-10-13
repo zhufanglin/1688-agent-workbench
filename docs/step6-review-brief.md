@@ -1,0 +1,11 @@
+# Step6 review context
+
+Review only current step, no edits/subagents/live paid calls/service restart. Parent retains sole ownership of runninghub-clone Site authoring. Explicit current dirty workspace; backend HEAD89552c96efd1b02893426c75383b9366e6d603e9, frontend nongit, changes uncommitted. Existing preceding features are NOT review scope except immediate dependencies.
+
+Requirement: runninghub-clone/docs/frontend-replacement-plan.md step6 and docs/step6-progress.md. Backend exactspec docs/step6-backend-brief.md; report forthcoming docs/step6-backend-report.md. New engine candidate accept/reject is manual+revision bound, no paid call/delete/publish. Existing old Agent versions retain original review entry (new file library labels them and links oldworkbench); newjob does not fake being oldImageCall. Same-job single manual acceptance supersedesprevious, does not touch automaticselected.
+
+Frontend files current: src/assetLibraryState.js, assetLibraryView.js, assetLibrary.js, assetSource.js; modified backendClient.js listFiles/review, realChatState.js file loading, realChat.js images+source target, productPages.js wiring, App.jsx targetref/allow-popups, imagePreparation.js assets navigation, imageJobView.js humanlabels; scopedCSS assetLibrary.css and realChat.css. Tests asset-library*.test.mjs, chat-assets.test.mjs, image-job-view.test.mjs. All181frontend tests and build80modules passed prior final review. Main is checking isolated browser and may fix source-message initialmount timing.
+
+Bindings: keep blackgreen layout/transitions, real server file/provenance only, unavailable notfakeimage, explicit source navigation selects existingconversation without send/create and won't leave busychat. No secret/browserbusinesspersistence. Authloss/crossowner late read no privateleak. Manual review two clicks, optimistic serverrevision fromfreshjob, unknownresult stop/reload noauto resend. Candidate original links need sandbox allow-popups to open authenticatedsameoriginfile; allow-downloads alreadyexisting.
+
+Need plan compliance + codequality verdict with precisefileline blockingfindings. Tests evidence in reports; do not rerun whole suites. New reproduction test only when finding uncertain. Return concise report, no edits. Backend child report will be sent when ready; review frontend now independently.

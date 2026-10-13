@@ -1,0 +1,32 @@
+{
+  "keyword": "kw",
+  "collected_at": "2026-09-18T15:31:17",
+  "rounds": 1,
+  "rounds_failed": 0,
+  "raw_total": 1,
+  "unique_total": 1,
+  "dropped_by_category": 0,
+  "dropped_category_shapes": {},
+  "notes": [],
+  "offers": [
+    {
+      "offerId": "111",
+      "title": "A",
+      "price": "9.90",
+      "image": "https://x/y.jpg",
+      "hit_rounds": 1,
+      "first_position": 1,
+      "positions": [
+        1
+      ],
+      "stats": {
+        "categoryListName": "包装 > 食品包装 > 烘焙包装",
+        "categoryName": "烘焙包装",
+        "goodRates": 100.0,
+        "repurchaseRate": "0.25",
+        "last30DaysSales": "200+",
+        "downstreamOffer": "7"
+      }
+    }
+  ]
+}

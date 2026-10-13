@@ -1,0 +1,63 @@
+{
+    "product_status": "consistent",
+    "layout_status": "consistent",
+    "issues": ["OCR候选行index3存在识别错误，将文字中的「慵」误识别为「獭」，实际图片对应文字为「刺绣眼线粉腮红 慵懒神态」"],
+    "text": [
+        {
+            "id": "main_title",
+            "box": [66.72, 275.20, 527.59, 349.11],
+            "observed": "软萌小猪公仔",
+            "legible": true,
+            "ocr_indices": [0]
+        },
+        {
+            "id": "main_desc",
+            "box": [63.62, 386.85, 519.83, 429.31],
+            "observed": "圆滚滚饱满造型 软萌治愈",
+            "legible": true,
+            "ocr_indices": [1]
+        },
+        {
+            "id": "detail_face_title",
+            "box": [969.83, 1225.04, 1367.07, 1292.66],
+            "observed": "萌趣面部细节",
+            "legible": true,
+            "ocr_indices": [2]
+        },
+        {
+            "id": "detail_face_desc",
+            "box": [968.28, 1322.54, 1384.14, 1363.43],
+            "observed": "刺绣眼线粉腮红 慵懒神态",
+            "legible": true,
+            "ocr_indices": [3]
+        },
+        {
+            "id": "shape_show_title",
+            "box": [63.62, 1918.55, 465.52, 1986.17],
+            "observed": "敦实圆润造型",
+            "legible": true,
+            "ocr_indices": [4]
+        },
+        {
+            "id": "shape_show_desc",
+            "box": [63.62, 2019.19, 481.03, 2061.65],
+            "observed": "短肢圆身 线条软萌可爱",
+            "legible": true,
+            "ocr_indices": [5]
+        },
+        {
+            "id": "scene_title",
+            "box": [968.28, 2538.15, 1365.52, 2608.91],
+            "observed": "居家陪伴摆件",
+            "legible": true,
+            "ocr_indices": [6]
+        },
+        {
+            "id": "scene_desc",
+            "box": [969.83, 2635.65, 1370.17, 2678.10],
+            "observed": "放床头书桌 装点小空间",
+            "legible": true,
+            "ocr_indices": [7]
+        }
+    ]
+}

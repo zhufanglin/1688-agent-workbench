@@ -1,0 +1,96 @@
+打开：商品类型=现货，类目=包装 > 纸类包装容器 > 纸盒
+  落地： https://offer-new.1688.com/industry/publish.htm?spm=a28888.cat-selection.0.i1.46e11fccxBHlWv&extQuer
+
+=== 表格 ===
+  表1 列头=["颜色", "规格", "纸(板)材质", "规格型号名称", "规格图片", "已选择批量设置"] 行数=0
+  表2 列头=["操作", "购买数量", "单价", "预览（可根据买家采购的不同数量设置不同价格）"] 行数=1
+      输入框 [{"ph": "请输入", "val": "", "cls": "", "w": 115}, {"ph": "请输入", "val": "", "cls": "", "w": 247}] 按钮 []
+  表3 列头=["操作", "购买数量", "发货时间", "预览（可根据买家购买的不同数量设置不同的发货时间）"] 行数=1
+      输入框 [{"ph": "请输入", "val": "1", "cls": "ant-input-number-input", "w": 77}, {"ph": "请输入", "val": "库存上限", "cls": "ant-input-number-input", "w": 77}, {"ph": "", "val": "", "cls": "ant-select-selection-searc", "w": 92}] 按钮 []
+  表4 列头=["序号", "长(cm)", "宽(cm)", "高(cm)", "体积(cm³)", "*重量(g)"] 行数=0
+  表5 列头=["证书类型", "证书编号", "证书名称", "有效期截止", "证书状态", "操作"] 行数=1
+      输入框 [] 按钮 []
+
+=== 开关 / 单选（前 24）===
+  隐藏未选择的规格         type=checkbox checked=False
+  支持               type=radio checked=True
+  不支持              type=radio checked=False
+  按产品数量报价          type=radio checked=True
+  按产品规格报价          type=radio checked=False
+  下单时扣减            type=radio checked=True
+  支付时扣减            type=radio checked=False
+  支持               type=radio checked=False
+  不支持              type=radio checked=True
+  普通售卖             type=radio checked=True
+  批量售卖             type=radio checked=False
+  支持混批             type=checkbox checked=False
+  立即上架             type=radio checked=True
+  定时开售             type=radio checked=False
+  7天包换申请开通         type=radio checked=False
+  不支持              type=radio checked=True
+  30天包退申请开通        type=radio checked=False
+  7天无理由退货          type=radio checked=False
+  不支持              type=radio checked=True
+  三无包赔申请开通         type=checkbox checked=False
+  滞销包换申请开通         type=checkbox checked=False
+  极速开票申请开通         type=checkbox checked=False
+  材质保障申请开通         type=checkbox checked=False
+  破损包赔申请开通         type=checkbox checked=False
+
+=== 可点按钮（含 添加/批量/报价）===
+  [添加图片] span @(443,385)
+  [添加图片] span @(555,385)
+  [添加图片] span @(667,385)
+  [添加图片] span @(779,385)
+  [添加图片] span @(443,500)
+  [添加主图视频] span @(443,686)
+  [添加选型视频1] span @(555,686)
+  [添加选型视频2] span @(667,686)
+  [添加选型视频3] span @(779,686)
+  [添加选型视频4] span @(891,686)
+  [设置] button @(1065,1024)
+  [设置] span @(1065,1024)
+  [设置] button @(1065,1104)
+  [设置] span @(1065,1104)
+  [+添加自定义产品属性] a @(1054,1344)
+  [批量设置] a @(1298,1853)
+  [国内物流运费设置] span @(660,3130)
+  [删除线] a @(824,3656)
+
+=== 页面自己报的必填 ===
+  []
+
+=== 有标签的输入框 ===
+  标签=None               提示='搜索'                       值=''
+  标签=请选择                提示=''                         值=''
+  标签=0/60               提示='建议使用通俗的产品名称，突出商品特性、卖点和优惠' 值=''
+  标签=0/50               提示='请输入'                      值=''
+  标签=0/50               提示='请输入'                      值=''
+  标签=None               提示='如无合适选项可直接输入填写'            值=''
+  标签=None               提示='如无合适选项可直接输入填写'            值=''
+  标签=None               提示='请选择'                      值=''
+  标签=None               提示='如无合适选项可直接输入填写'            值=''
+  标签=0/50               提示='请输入'                      值=''
+  标签=0/50               提示='请输入'                      值=''
+  标签=None               提示='如无合适选项可直接输入填写'            值=''
+  标签=0/50               提示='请输入'                      值=''
+  标签=gsm                提示='如无合适选项可直接输入填写'            值=''
+  标签=0/50               提示='请输入'                      值=''
+  标签=None               提示='请选择'                      值=''
+  标签=0/50               提示='请输入'                      值=''
+  标签=0/50               提示='请输入'                      值=''
+  标签=mm                 提示='如无合适选项可直接输入填写'            值=''
+  标签=None               提示='请选择'                      值=''
+  标签=None               提示='请选择'                      值=''
+  标签=None               提示='请输入'                      值=''
+  标签=None               提示='请输入'                      值=''
+  标签=None               提示='请输入'                      值=''
+  标签=快速筛选清空筛选条件         提示='颜色'                       值=''
+  标签=快速筛选清空筛选条件         提示='规格'                       值=''
+  标签=快速筛选清空筛选条件         提示='纸(板)材质'                   值=''
+  标签=请选择                提示=''                         值=''
+  标签=None               提示='请输入'                      值=''
+  标签=None               提示='请输入'                      值=''
+
+已关掉这次开的表单页 87CCAA49
+（没填任何字段、没保存、没发布）

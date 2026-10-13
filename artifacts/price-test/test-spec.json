@@ -1,0 +1,590 @@
+{
+  "source": "包装类商品手动上架清单.xlsx",
+  "generated_from": "上架清单",
+  "note": "不发布。单价与件重尺来自清单「单价（元）」「尺寸与重量」两列；这两列空着的行仍用显式占位值（单价 9999.00）并记「待人工」，发布前必须补真值",
+  "items": [
+    {
+      "name": "01-彩盒类图片-3C数码彩盒主图-1",
+      "seq": 1,
+      "candidate": "彩盒类图片/3C数码彩盒主图#12",
+      "main_set_index": 0,
+      "main_folder": "彩盒类图片/3C数码彩盒主图/1",
+      "platform_category": "包装 > 纸类包装容器 > 纸盒",
+      "category_hint": "3C数码类包装盒",
+      "product_type": "现货",
+      "title_mode": "manual",
+      "title": "3C数码包装盒定制 彩盒印刷 免费打样 1000起订",
+      "price": "2.80",
+      "price_tiers": [
+        {
+          "quantity": 1000,
+          "price": "2.80"
+        }
+      ],
+      "stock": 1000,
+      "dimensions": {
+        "length_cm": 20,
+        "width_cm": 15,
+        "height_cm": 8,
+        "weight_g": 120
+      },
+      "category_attributes": {
+        "原产国/地区": "中国"
+      },
+      "main_images_expect": 5,
+      "note": "起订量 1000；标题/顺序/详情页/品类均来自清单；单价来自清单（1 档）；件重尺来自清单",
+      "auto_category": "3C数码类包装盒",
+      "detail_folder": "彩盒类图片/彩盒详情页（使用时需更换产品信息处对应主图）/images"
+    },
+    {
+      "name": "02-彩盒类图片-3C数码彩盒主图-2",
+      "seq": 2,
+      "candidate": "彩盒类图片/3C数码彩盒主图#12",
+      "main_set_index": 1,
+      "main_folder": "彩盒类图片/3C数码彩盒主图/2",
+      "platform_category": "包装 > 纸类包装容器 > 纸盒",
+      "category_hint": "3C数码类包装盒",
+      "product_type": "现货",
+      "title_mode": "manual",
+      "title": "数码产品包装盒定制 彩盒印刷 可印LOGO 1000起订",
+      "price": "2.80",
+      "price_tiers": [
+        {
+          "quantity": 1000,
+          "price": "2.80"
+        },
+        {
+          "quantity": 5000,
+          "price": "2.20"
+        }
+      ],
+      "stock": 1000,
+      "dimensions": null,
+      "category_attributes": {
+        "原产国/地区": "中国"
+      },
+      "main_images_expect": 5,
+      "note": "起订量 1000；标题/顺序/详情页/品类均来自清单；单价来自清单（2 档）；件重尺列空白 → 待人工",
+      "auto_category": "3C数码类包装盒",
+      "detail_folder": "彩盒类图片/彩盒详情页（使用时需更换产品信息处对应主图）/images"
+    },
+    {
+      "name": "05-彩盒类图片-3C数码彩盒主图-6",
+      "seq": 5,
+      "candidate": "彩盒类图片/3C数码彩盒主图#12",
+      "main_set_index": 4,
+      "main_folder": "彩盒类图片/3C数码彩盒主图/6",
+      "platform_category": "包装 > 纸类包装容器 > 纸盒",
+      "category_hint": "3C数码类包装盒",
+      "product_type": "现货",
+      "title_mode": "manual",
+      "title": "科技感数码包装盒定制 彩盒印刷 源头工厂直供 1000起订",
+      "price": "9999.00",
+      "price_tiers": [
+        {
+          "quantity": 1000,
+          "price": "9999.00"
+        }
+      ],
+      "stock": 1000,
+      "dimensions": null,
+      "category_attributes": {
+        "原产国/地区": "中国"
+      },
+      "main_images_expect": 5,
+      "note": "起订量 1000；标题/顺序/详情页/品类均来自清单；单价列空白 → 显式占位值 9999.00，发布前必须换真价；件重尺列空白 → 待人工",
+      "auto_category": "3C数码类包装盒",
+      "detail_folder": "彩盒类图片/彩盒详情页（使用时需更换产品信息处对应主图）/images"
+    },
+    {
+      "name": "06-彩盒类图片-3C数码彩盒主图-7",
+      "seq": 6,
+      "candidate": "彩盒类图片/3C数码彩盒主图#12",
+      "main_set_index": 5,
+      "main_folder": "彩盒类图片/3C数码彩盒主图/7",
+      "platform_category": "包装 > 纸类包装容器 > 纸盒",
+      "category_hint": "3C数码类包装盒",
+      "product_type": "现货",
+      "title_mode": "manual",
+      "title": "科技感电子产品包装盒定制 彩盒印刷 加急生产 1000起订",
+      "price": "9999.00",
+      "price_tiers": [
+        {
+          "quantity": 1000,
+          "price": "9999.00"
+        }
+      ],
+      "stock": 1000,
+      "dimensions": null,
+      "category_attributes": {
+        "原产国/地区": "中国"
+      },
+      "main_images_expect": 5,
+      "note": "起订量 1000；标题/顺序/详情页/品类均来自清单；单价列空白 → 显式占位值 9999.00，发布前必须换真价；件重尺列空白 → 待人工",
+      "auto_category": "3C数码类包装盒",
+      "detail_folder": "彩盒类图片/彩盒详情页（使用时需更换产品信息处对应主图）/images"
+    },
+    {
+      "name": "07-彩盒类图片-化妆品彩盒主图-1",
+      "seq": 7,
+      "candidate": "彩盒类图片/化妆品彩盒主图#10",
+      "main_set_index": 0,
+      "main_folder": "彩盒类图片/化妆品彩盒主图/1",
+      "platform_category": "包装 > 纸类包装容器 > 纸盒",
+      "category_hint": "化妆品类包装盒",
+      "product_type": "现货",
+      "title_mode": "manual",
+      "title": "化妆品包装盒定制 彩盒印刷 免费设计 1000起订",
+      "price": "9999.00",
+      "price_tiers": [
+        {
+          "quantity": 1000,
+          "price": "9999.00"
+        }
+      ],
+      "stock": 1000,
+      "dimensions": null,
+      "category_attributes": {
+        "原产国/地区": "中国"
+      },
+      "main_images_expect": 5,
+      "note": "起订量 1000；标题/顺序/详情页/品类均来自清单；单价列空白 → 显式占位值 9999.00，发布前必须换真价；件重尺列空白 → 待人工；主图顺序按清单指定",
+      "auto_category": "化妆品类包装盒",
+      "main_image_order": [
+        "2021.11.5.主图01.jpg",
+        "2021.11.5主图02.jpg",
+        "2021.11.5主图03.jpg",
+        "2021.11.5主图4.jpg",
+        "2021.11.5.主图05.jpg"
+      ],
+      "detail_folder": "彩盒类图片/彩盒详情页（使用时需更换产品信息处对应主图）/images"
+    },
+    {
+      "name": "08-彩盒类图片-食品类包装彩盒-1",
+      "seq": 8,
+      "candidate": "彩盒类图片/食品类包装彩盒#9",
+      "main_set_index": 0,
+      "main_folder": "彩盒类图片/食品类包装彩盒/1",
+      "platform_category": "包装 > 纸类包装容器 > 纸盒",
+      "category_hint": "食品类包装盒",
+      "product_type": "现货",
+      "title_mode": "manual",
+      "title": "食品包装盒定制 彩盒印刷 免费寄样 1000起订",
+      "price": "9999.00",
+      "price_tiers": [
+        {
+          "quantity": 1000,
+          "price": "9999.00"
+        }
+      ],
+      "stock": 1000,
+      "dimensions": null,
+      "category_attributes": {
+        "原产国/地区": "中国"
+      },
+      "main_images_expect": 5,
+      "note": "起订量 1000；标题/顺序/详情页/品类均来自清单；单价列空白 → 显式占位值 9999.00，发布前必须换真价；件重尺列空白 → 待人工",
+      "auto_category": "食品类包装盒",
+      "detail_folder": "彩盒类图片/彩盒详情页（使用时需更换产品信息处对应主图）/images"
+    },
+    {
+      "name": "09-彩盒类图片-食品类包装彩盒-2",
+      "seq": 9,
+      "candidate": "彩盒类图片/食品类包装彩盒#9",
+      "main_set_index": 1,
+      "main_folder": "彩盒类图片/食品类包装彩盒/2",
+      "platform_category": "包装 > 纸类包装容器 > 纸盒",
+      "category_hint": "食品类包装盒",
+      "product_type": "现货",
+      "title_mode": "manual",
+      "title": "食品礼盒包装定制 彩盒印刷 食品级材质 1000起订",
+      "price": "9999.00",
+      "price_tiers": [
+        {
+          "quantity": 1000,
+          "price": "9999.00"
+        }
+      ],
+      "stock": 1000,
+      "dimensions": null,
+      "category_attributes": {
+        "原产国/地区": "中国"
+      },
+      "main_images_expect": 5,
+      "note": "起订量 1000；标题/顺序/详情页/品类均来自清单；单价列空白 → 显式占位值 9999.00，发布前必须换真价；件重尺列空白 → 待人工；主图顺序按清单指定",
+      "auto_category": "食品类包装盒",
+      "main_image_order": [
+        "2021.11.15主图03-1.jpg",
+        "2021.11.15主图03-02.jpg",
+        "2021.11.15主图03-3.jpg",
+        "2021.11.15主图03-4.jpg",
+        "2021.11.15主图03-05.jpg"
+      ],
+      "detail_folder": "彩盒类图片/彩盒详情页（使用时需更换产品信息处对应主图）/images"
+    },
+    {
+      "name": "10-彩盒类图片-食品类包装彩盒-3",
+      "seq": 10,
+      "candidate": "彩盒类图片/食品类包装彩盒#4",
+      "main_set_index": 0,
+      "main_folder": "彩盒类图片/食品类包装彩盒/3",
+      "platform_category": "包装 > 纸类包装容器 > 纸盒",
+      "category_hint": "食品类包装盒",
+      "product_type": "现货",
+      "title_mode": "manual",
+      "title": "茶叶包装盒定制 彩盒印刷 支持定制尺寸 1000起订",
+      "price": "9999.00",
+      "price_tiers": [
+        {
+          "quantity": 1000,
+          "price": "9999.00"
+        }
+      ],
+      "stock": 1000,
+      "dimensions": null,
+      "category_attributes": {
+        "原产国/地区": "中国"
+      },
+      "main_images_expect": 5,
+      "note": "起订量 1000；标题/顺序/详情页/品类均来自清单；单价列空白 → 显式占位值 9999.00，发布前必须换真价；件重尺列空白 → 待人工",
+      "auto_category": "茶叶礼盒",
+      "detail_folder": "彩盒类图片/彩盒详情页（使用时需更换产品信息处对应主图）/images"
+    },
+    {
+      "name": "11-彩盒类图片-食品类包装彩盒-4",
+      "seq": 11,
+      "candidate": "彩盒类图片/食品类包装彩盒#9",
+      "main_set_index": 2,
+      "main_folder": "彩盒类图片/食品类包装彩盒/4",
+      "platform_category": "包装 > 纸类包装容器 > 纸盒",
+      "category_hint": "食品类包装盒",
+      "product_type": "现货",
+      "title_mode": "manual",
+      "title": "食品包装彩盒定制 彩盒印刷 环保材质 1000起订",
+      "price": "9999.00",
+      "price_tiers": [
+        {
+          "quantity": 1000,
+          "price": "9999.00"
+        }
+      ],
+      "stock": 1000,
+      "dimensions": null,
+      "category_attributes": {
+        "原产国/地区": "中国"
+      },
+      "main_images_expect": 5,
+      "note": "起订量 1000；标题/顺序/详情页/品类均来自清单；单价列空白 → 显式占位值 9999.00，发布前必须换真价；件重尺列空白 → 待人工",
+      "auto_category": "食品类包装盒",
+      "detail_folder": "彩盒类图片/彩盒详情页（使用时需更换产品信息处对应主图）/images"
+    },
+    {
+      "name": "12-彩盒类图片-食品类包装彩盒-5",
+      "seq": 12,
+      "candidate": "彩盒类图片/食品类包装彩盒#9",
+      "main_set_index": 3,
+      "main_folder": "彩盒类图片/食品类包装彩盒/5",
+      "platform_category": "包装 > 纸类包装容器 > 纸盒",
+      "category_hint": "食品类包装盒",
+      "product_type": "现货",
+      "title_mode": "manual",
+      "title": "茶叶礼盒定制 彩盒印刷 可印LOGO 1000起订",
+      "price": "9999.00",
+      "price_tiers": [
+        {
+          "quantity": 1000,
+          "price": "9999.00"
+        }
+      ],
+      "stock": 1000,
+      "dimensions": null,
+      "category_attributes": {
+        "原产国/地区": "中国"
+      },
+      "main_images_expect": 5,
+      "note": "起订量 1000；标题/顺序/详情页/品类均来自清单；单价列空白 → 显式占位值 9999.00，发布前必须换真价；件重尺列空白 → 待人工",
+      "auto_category": "食品类包装盒",
+      "detail_folder": "彩盒类图片/彩盒详情页（使用时需更换产品信息处对应主图）/images"
+    },
+    {
+      "name": "13-彩盒类图片-高端礼盒主图-1",
+      "seq": 13,
+      "candidate": "彩盒类图片/高端礼盒主图#7",
+      "main_set_index": 0,
+      "main_folder": "彩盒类图片/高端礼盒主图/1",
+      "platform_category": "包装 > 纸类包装容器 > 纸盒",
+      "category_hint": "其它高端礼盒",
+      "product_type": "现货",
+      "title_mode": "manual",
+      "title": "高端礼盒定制 彩盒印刷 免费打样 500起订",
+      "price": "9999.00",
+      "price_tiers": [
+        {
+          "quantity": 500,
+          "price": "9999.00"
+        }
+      ],
+      "stock": 500,
+      "dimensions": null,
+      "category_attributes": {
+        "原产国/地区": "中国"
+      },
+      "main_images_expect": 5,
+      "note": "起订量 500；标题/顺序/详情页/品类均来自清单；单价列空白 → 显式占位值 9999.00，发布前必须换真价；件重尺列空白 → 待人工",
+      "auto_category": "其它高端礼盒",
+      "detail_folder": "彩盒类图片/高端礼盒主图/高端礼盒详情页"
+    },
+    {
+      "name": "14-彩盒类图片-高端礼盒主图-2",
+      "seq": 14,
+      "candidate": "彩盒类图片/高端礼盒主图#7",
+      "main_set_index": 1,
+      "main_folder": "彩盒类图片/高端礼盒主图/2",
+      "platform_category": "包装 > 纸类包装容器 > 纸盒",
+      "category_hint": "其它高端礼盒",
+      "product_type": "现货",
+      "title_mode": "manual",
+      "title": "礼品包装盒定制 彩盒印刷 烫金烫银 500起订",
+      "price": "9999.00",
+      "price_tiers": [
+        {
+          "quantity": 500,
+          "price": "9999.00"
+        }
+      ],
+      "stock": 500,
+      "dimensions": null,
+      "category_attributes": {
+        "原产国/地区": "中国"
+      },
+      "main_images_expect": 5,
+      "note": "起订量 500；标题/顺序/详情页/品类均来自清单；单价列空白 → 显式占位值 9999.00，发布前必须换真价；件重尺列空白 → 待人工",
+      "auto_category": "其它高端礼盒",
+      "detail_folder": "彩盒类图片/高端礼盒主图/高端礼盒详情页"
+    },
+    {
+      "name": "15-彩盒类图片-高端礼盒主图-3",
+      "seq": 15,
+      "candidate": "彩盒类图片/高端礼盒主图#7",
+      "main_set_index": 2,
+      "main_folder": "彩盒类图片/高端礼盒主图/3",
+      "platform_category": "包装 > 纸类包装容器 > 纸盒",
+      "category_hint": "其它高端礼盒",
+      "product_type": "现货",
+      "title_mode": "manual",
+      "title": "高档礼盒定制 彩盒印刷 特种纸可选 500起订",
+      "price": "9999.00",
+      "price_tiers": [
+        {
+          "quantity": 500,
+          "price": "9999.00"
+        }
+      ],
+      "stock": 500,
+      "dimensions": null,
+      "category_attributes": {
+        "原产国/地区": "中国"
+      },
+      "main_images_expect": 5,
+      "note": "起订量 500；标题/顺序/详情页/品类均来自清单；单价列空白 → 显式占位值 9999.00，发布前必须换真价；件重尺列空白 → 待人工",
+      "auto_category": "其它高端礼盒",
+      "detail_folder": "彩盒类图片/高端礼盒主图/高端礼盒详情页"
+    },
+    {
+      "name": "16-彩盒类图片-高端礼盒主图-4",
+      "seq": 16,
+      "candidate": "彩盒类图片/高端礼盒主图#7",
+      "main_set_index": 3,
+      "main_folder": "彩盒类图片/高端礼盒主图/4",
+      "platform_category": "包装 > 纸类包装容器 > 纸盒",
+      "category_hint": "其它高端礼盒",
+      "product_type": "现货",
+      "title_mode": "manual",
+      "title": "定制礼盒包装 彩盒印刷 内衬可配 500起订",
+      "price": "9999.00",
+      "price_tiers": [
+        {
+          "quantity": 500,
+          "price": "9999.00"
+        }
+      ],
+      "stock": 500,
+      "dimensions": null,
+      "category_attributes": {
+        "原产国/地区": "中国"
+      },
+      "main_images_expect": 5,
+      "note": "起订量 500；标题/顺序/详情页/品类均来自清单；单价列空白 → 显式占位值 9999.00，发布前必须换真价；件重尺列空白 → 待人工",
+      "auto_category": "其它高端礼盒",
+      "detail_folder": "彩盒类图片/高端礼盒主图/高端礼盒详情页"
+    },
+    {
+      "name": "17-彩盒类图片-高端礼盒主图-5",
+      "seq": 17,
+      "candidate": "彩盒类图片/高端礼盒主图#7",
+      "main_set_index": 4,
+      "main_folder": "彩盒类图片/高端礼盒主图/5",
+      "platform_category": "包装 > 纸类包装容器 > 纸盒",
+      "category_hint": "其它高端礼盒",
+      "product_type": "现货",
+      "title_mode": "manual",
+      "title": "商务礼品盒定制 彩盒印刷 源头工厂 500起订",
+      "price": "9999.00",
+      "price_tiers": [
+        {
+          "quantity": 500,
+          "price": "9999.00"
+        }
+      ],
+      "stock": 500,
+      "dimensions": null,
+      "category_attributes": {
+        "原产国/地区": "中国"
+      },
+      "main_images_expect": 5,
+      "note": "起订量 500；标题/顺序/详情页/品类均来自清单；单价列空白 → 显式占位值 9999.00，发布前必须换真价；件重尺列空白 → 待人工",
+      "auto_category": "其它高端礼盒",
+      "detail_folder": "彩盒类图片/高端礼盒主图/高端礼盒详情页"
+    },
+    {
+      "name": "18-彩盒类图片-高端酒礼盒主图",
+      "seq": 18,
+      "candidate": "彩盒类图片/高端酒礼盒主图#6",
+      "main_set_index": 0,
+      "main_folder": "彩盒类图片/高端酒礼盒主图",
+      "platform_category": "包装 > 纸类包装容器 > 纸盒",
+      "category_hint": "酒类礼盒",
+      "product_type": "现货",
+      "title_mode": "manual",
+      "title": "酒类包装盒定制 彩盒印刷 高端定制 500起订",
+      "price": "9999.00",
+      "price_tiers": [
+        {
+          "quantity": 500,
+          "price": "9999.00"
+        }
+      ],
+      "stock": 500,
+      "dimensions": null,
+      "category_attributes": {
+        "原产国/地区": "中国"
+      },
+      "main_images_expect": 5,
+      "note": "起订量 500；标题/顺序/详情页/品类均来自清单；单价列空白 → 显式占位值 9999.00，发布前必须换真价；件重尺列空白 → 待人工",
+      "auto_category": "酒类礼盒",
+      "detail_folder": "彩盒类图片/高端礼盒主图/高端礼盒详情页"
+    },
+    {
+      "name": "19-彩盒类图片-高端食品和定制主图",
+      "seq": 19,
+      "candidate": "彩盒类图片/高端食品和定制主图#9",
+      "main_set_index": 0,
+      "main_folder": "彩盒类图片/高端食品和定制主图",
+      "platform_category": "包装 > 纸类包装容器 > 纸盒",
+      "category_hint": "食品类包装盒",
+      "product_type": "现货",
+      "title_mode": "manual",
+      "title": "食品包装定制 彩盒印刷 源头工厂 免费设计 1000起订",
+      "price": "9999.00",
+      "price_tiers": [
+        {
+          "quantity": 1000,
+          "price": "9999.00"
+        }
+      ],
+      "stock": 1000,
+      "dimensions": null,
+      "category_attributes": {
+        "原产国/地区": "中国"
+      },
+      "main_images_expect": 5,
+      "note": "起订量 1000；标题/顺序/详情页/品类均来自清单；单价列空白 → 显式占位值 9999.00，发布前必须换真价；件重尺列空白 → 待人工",
+      "auto_category": "食品类包装盒",
+      "detail_folder": "彩盒类图片/彩盒详情页（使用时需更换产品信息处对应主图）/images"
+    },
+    {
+      "name": "20-彩盒类图片-创意礼盒定制主图",
+      "seq": 20,
+      "candidate": "彩盒类图片/创意礼盒定制主图#unknown",
+      "main_set_index": 0,
+      "main_folder": "彩盒类图片/创意礼盒定制主图",
+      "platform_category": "包装 > 纸类包装容器 > 纸盒",
+      "category_hint": "其它高端礼盒",
+      "product_type": "现货",
+      "title_mode": "manual",
+      "title": "创意礼盒定制 彩盒印刷 异形可做 500起订",
+      "price": "9999.00",
+      "price_tiers": [
+        {
+          "quantity": 500,
+          "price": "9999.00"
+        }
+      ],
+      "stock": 500,
+      "dimensions": null,
+      "category_attributes": {
+        "原产国/地区": "中国"
+      },
+      "main_images_expect": 5,
+      "note": "起订量 500；标题/顺序/详情页/品类均来自清单；单价列空白 → 显式占位值 9999.00，发布前必须换真价；件重尺列空白 → 待人工",
+      "auto_category": null,
+      "detail_folder": "彩盒类图片/彩盒详情页（使用时需更换产品信息处对应主图）/images"
+    },
+    {
+      "name": "21-彩盒类图片-其它未分类彩盒图片-圣诞礼物彩盒",
+      "seq": 21,
+      "candidate": "彩盒类图片/其它未分类彩盒图片/圣诞礼物彩盒#13",
+      "main_set_index": 0,
+      "main_folder": "彩盒类图片/其它未分类彩盒图片/圣诞礼物彩盒",
+      "platform_category": "包装 > 纸类包装容器 > 纸盒",
+      "category_hint": "其它高端礼盒",
+      "product_type": "现货",
+      "title_mode": "manual",
+      "title": "圣诞礼物包装盒定制 彩盒印刷 节日定制 500起订",
+      "price": "9999.00",
+      "price_tiers": [
+        {
+          "quantity": 500,
+          "price": "9999.00"
+        }
+      ],
+      "stock": 500,
+      "dimensions": null,
+      "category_attributes": {
+        "原产国/地区": "中国"
+      },
+      "main_images_expect": 5,
+      "note": "起订量 500；标题/顺序/详情页/品类均来自清单；单价列空白 → 显式占位值 9999.00，发布前必须换真价；件重尺列空白 → 待人工",
+      "auto_category": "其它包装彩盒",
+      "detail_folder": "彩盒类图片/彩盒详情页（使用时需更换产品信息处对应主图）/images"
+    },
+    {
+      "name": "22-画册类图片-1",
+      "seq": 22,
+      "candidate": "画册类图片#16",
+      "main_set_index": 0,
+      "main_folder": "画册类图片/1",
+      "platform_category": "包装 > 图文印刷 > 宣传画册",
+      "category_hint": "企业宣传画册",
+      "product_type": "现货",
+      "title_mode": "manual",
+      "title": "企业宣传画册印刷 源头工厂 免费设计 500起订",
+      "price": "9999.00",
+      "price_tiers": [
+        {
+          "quantity": 500,
+          "price": "9999.00"
+        }
+      ],
+      "stock": 500,
+      "dimensions": null,
+      "category_attributes": {
+        "原产国/地区": "中国"
+      },
+      "main_images_expect": 5,
+      "note": "起订量 500；标题/顺序/详情页/品类均来自清单；单价列空白 → 显式占位值 9999.00，发布前必须换真价；件重尺列空白 → 待人工",
+      "auto_category": "企业宣传画册",
+      "detail_folder": "画册类图片/画册类详情页/images"
+    }
+  ]
+}

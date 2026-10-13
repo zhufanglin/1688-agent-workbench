@@ -1,0 +1,77 @@
+{
+    "product_status": "consistent",
+    "layout_status": "consistent",
+    "issues": [],
+    "text": [
+        {
+            "id": "title_01",
+            "box": [93.10, 81.77, 434.48, 135.24],
+            "observed": "整枚月饼全貌",
+            "legible": true,
+            "ocr_indices": [0]
+        },
+        {
+            "id": "body_01",
+            "box": [90.0, 174.56, 342.93, 265.77],
+            "observed": "圆润饱满造型 暖光下观感鲜亮",
+            "legible": true,
+            "ocr_indices": [1, 2]
+        },
+        {
+            "id": "title_02",
+            "box": [1017.93, 745.40, 1353.10, 798.87],
+            "observed": "浮雕压花细节",
+            "legible": true,
+            "ocr_indices": [3]
+        },
+        {
+            "id": "body_02",
+            "box": [1064.48, 842.90, 1283.28, 932.54],
+            "observed": "层层花卉纹路 线条清晰立体",
+            "legible": true,
+            "ocr_indices": [4, 5]
+        },
+        {
+            "id": "title_03",
+            "box": [93.10, 1374.44, 434.48, 1432.62],
+            "observed": "油润饼身外观",
+            "legible": true,
+            "ocr_indices": [6]
+        },
+        {
+            "id": "body_03",
+            "box": [88.45, 1471.94, 344.48, 1566.29],
+            "observed": "均匀金棕烤色 边缘带自然焦泽",
+            "legible": true,
+            "ocr_indices": [7, 8]
+        },
+        {
+            "id": "title_04",
+            "box": [1017.93, 1899.68, 1356.21, 1957.86],
+            "observed": "佳节食用场景",
+            "legible": true,
+            "ocr_indices": [9]
+        },
+        {
+            "id": "body_04",
+            "box": [1019.48, 1997.18, 1320.52, 2091.53],
+            "observed": "佐茶小坐 烘托秋日团圆氛围",
+            "legible": true,
+            "ocr_indices": [10, 11]
+        },
+        {
+            "id": "title_05",
+            "box": [93.10, 2557.02, 436.03, 2615.20],
+            "observed": "传统造型设计",
+            "legible": true,
+            "ocr_indices": [12]
+        },
+        {
+            "id": "body_05",
+            "box": [90.0, 2652.94, 344.48, 2744.15],
+            "observed": "经典花型纹样 满是中秋仪式感",
+            "legible": true,
+            "ocr_indices": [13, 14]
+        }
+    ]
+}

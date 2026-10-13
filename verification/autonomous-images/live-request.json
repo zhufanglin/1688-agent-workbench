@@ -1,0 +1,11 @@
+{
+  "request_id": "autonomous-mooncake-v1",
+  "reference_file_id": "8013041c-6398-4c86-b738-43933ec018f2",
+  "brief": "做一张中秋月饼电商详情长图，完整保留标题和小字说明。",
+  "image_type": "detail",
+  "style": "暖金、绛红，中秋团圆",
+  "confirmed_facts": [
+    "这是一张虚构月饼测试素材，未提供馅料、克重、包装和品牌资料。"
+  ],
+  "max_iterations": 2
+}

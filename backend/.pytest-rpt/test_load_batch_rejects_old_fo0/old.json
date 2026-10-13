@@ -1,0 +1,1 @@
+{"kind": "batch", "words": ["食品包装盒"], "per_word": [{"keyword": "食品包装盒", "raw_total": 1, "unique_total": 1, "kept": 1, "dropped_by_category": 0, "rounds": 3, "rounds_failed": 0}], "cross_word": [{"offerId": "1", "title": "A", "price": "1", "words": ["食品包装盒"], "hit_rounds": 2, "stats": {}}]}

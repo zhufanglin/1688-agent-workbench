@@ -1,0 +1,78 @@
+﻿=== python / node 进程 ===
+PID=22176 START=12:13:48
+    C:\Users\30290\.workbuddy\binaries\node\versions\22.22.2\node.exe --test tests/agentConversationState.test.mjs tests/agentMessageRendering.t
+PID=3708 START=12:13:49
+    C:\Users\30290\.workbuddy\binaries\node\versions\22.22.2\node.exe tests\dashboardLayout.test.mjs
+PID=8280 START=12:14:28
+    C:\Users\30290\.workbuddy\binaries\node\versions\22.22.2\node.exe tests\visualSkillSource.test.mjs
+PID=18696 START=17:27:13
+    "C:\Users\30290\AppData\Local\OpenAI\Codex\runtimes\cua_node\e7fe122ad3cbcd58\bin\node.exe" "C:\Program Files\WindowsApps\OpenAI.Codex_26.90
+PID=3996 START=17:27:13
+    "C:\Users\30290\AppData\Local\OpenAI\Codex\runtimes\cua_node\e7fe122ad3cbcd58\bin\node_repl.exe"
+PID=26680 START=17:27:13
+    "C:\Users\30290\AppData\Local\OpenAI\Codex\runtimes\cua_node\e7fe122ad3cbcd58\bin\node.exe" C:\Users\30290\.codex\plugins\cache\openai-bundl
+PID=12424 START=17:27:15
+    "C:\Users\30290\AppData\Local\OpenAI\Codex\runtimes\cua_node\e7fe122ad3cbcd58\bin\node.exe" ./server.mjs
+PID=7932 START=17:27:16
+    C:\Users\30290\AppData\Local\OpenAI\Codex\runtimes\cua_node\e7fe122ad3cbcd58\bin\node_repl.exe
+PID=7908 START=17:34:28
+    "C:\Users\30290\AppData\Local\OpenAI\Codex\runtimes\cua_node\e7fe122ad3cbcd58\bin\node.exe" C:\Users\30290\.codex\plugins\cache\openai-bundl
+PID=21664 START=17:34:28
+    "C:\Users\30290\AppData\Local\OpenAI\Codex\runtimes\cua_node\e7fe122ad3cbcd58\bin\node_repl.exe"
+PID=26924 START=17:34:29
+    "C:\Users\30290\AppData\Local\OpenAI\Codex\runtimes\cua_node\e7fe122ad3cbcd58\bin\node.exe" ./server.mjs
+PID=26512 START=17:34:29
+    C:\Users\30290\AppData\Local\OpenAI\Codex\runtimes\cua_node\e7fe122ad3cbcd58\bin\node_repl.exe
+PID=26648 START=21:53:04
+    "C:\Users\30290\AppData\Local\OpenAI\Codex\runtimes\cua_node\e7fe122ad3cbcd58\bin\node_repl.exe"
+PID=14500 START=21:53:04
+    "C:\Users\30290\AppData\Local\OpenAI\Codex\runtimes\cua_node\e7fe122ad3cbcd58\bin\node.exe" C:\Users\30290\.codex\plugins\cache\openai-bundl
+PID=27660 START=21:53:04
+    "C:\Users\30290\AppData\Local\OpenAI\Codex\runtimes\cua_node\e7fe122ad3cbcd58\bin\node.exe" ./server.mjs
+PID=28284 START=21:53:04
+    C:\Users\30290\AppData\Local\OpenAI\Codex\runtimes\cua_node\e7fe122ad3cbcd58\bin\node_repl.exe
+PID=3144 START=09:53:52
+    "C:\Users\30290\.workbuddy\binaries\node\versions\22.22.2\node.exe" "C:\Users\30290\.workbuddy\plugins\cache\workbuddy-builtin\weixinpay\1.6
+PID=33044 START=10:29:20
+    "C:\Users\30290\.workbuddy\binaries\node\versions\22.22.2\node.exe" "C:\Users\30290\.workbuddy\plugins\cache\workbuddy-builtin\weixinpay\1.6
+PID=10724 START=10:50:38
+    "C:\Users\30290\.workbuddy\binaries\node\versions\22.22.2\node.exe" "C:\Users\30290\.workbuddy\plugins\cache\workbuddy-builtin\weixinpay\1.6
+PID=4732 START=11:45:00
+    "C:\Users\30290\AppData\Local\OpenAI\Codex\runtimes\cua_node\e7fe122ad3cbcd58\bin\node.exe" --eval "// Node's emulated realpath walks every 
+PID=22248 START=11:45:00
+    "C:\Users\30290\AppData\Local\OpenAI\Codex\runtimes\cua_node\e7fe122ad3cbcd58\bin\node.exe" --eval "// Node's emulated realpath walks every 
+PID=35808 START=12:06:59
+    "C:\Users\30290\Desktop\电商部署\1688-agent-workbench\backend\.venv\Scripts\python.exe" -u "C:\Users\30290\Desktop\电商部署\creative-studio\run.py" 
+PID=32300 START=12:06:59
+    "C:\Users\30290\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\python.exe" -u "C:\Users\30290\Desktop\电商部署\creative-studio\ru
+PID=34748 START=12:09:40
+    "C:\Users\30290\.workbuddy\binaries\node\versions\22.22.2\node.exe" "C:\Users\30290\.workbuddy\plugins\cache\workbuddy-builtin\weixinpay\1.6
+PID=31300 START=13:37:51
+    C:\Users\30290\.workbuddy\binaries\python\versions\3.13.12\python.exe -c " import os, re, glob, shutil T = r'C:/Users/30290/AppData/Local/Te
+PID=35604 START=13:40:14
+    "C:\Users\30290\.workbuddy\binaries\node\versions\22.22.2\node.exe" "C:\Users\30290\.workbuddy\plugins\cache\workbuddy-builtin\weixinpay\1.6
+PID=35236 START=13:55:16
+    "C:\Users\30290\.workbuddy\binaries\node\versions\22.22.2\node.exe" "C:\Users\30290\.workbuddy\plugins\cache\workbuddy-builtin\weixinpay\1.6
+PID=38084 START=14:12:58
+    C:\Users\30290\.workbuddy\binaries\node\versions\22.22.2\node.exe --test tests/agentConversationState.test.mjs tests/agentMessageRendering.t
+PID=27732 START=14:14:21
+    C:\Users\30290\.workbuddy\binaries\node\versions\22.22.2\node.exe tests\navigation.test.mjs
+PID=36996 START=14:28:10
+    C:\Users\30290\Desktop\电商部署\1688-agent-workbench\backend\.venv\Scripts\python.exe run_workbench.py
+PID=37188 START=14:28:10
+    "C:\Users\30290\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\python.exe" run_workbench.py
+PID=18500 START=14:28:40
+    "C:\Users\30290\AppData\Local\OpenAI\Codex\runtimes\cua_node\e7fe122ad3cbcd58\bin\node.exe" C:\Users\30290\.codex\plugins\cache\openai-bundl
+PID=30916 START=14:28:40
+    "C:\Users\30290\AppData\Local\OpenAI\Codex\runtimes\cua_node\e7fe122ad3cbcd58\bin\node_repl.exe"
+PID=8332 START=14:28:40
+    C:\Users\30290\AppData\Local\OpenAI\Codex\runtimes\cua_node\e7fe122ad3cbcd58\bin\node_repl.exe
+PID=38812 START=14:28:41
+    C:\Users\30290\Desktop\电商部署\1688-agent-workbench\backend\.venv\Scripts\python.exe -m pytest backend/tests/test_listing_browser.py backend/te
+PID=35376 START=14:28:41
+    "C:\Users\30290\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\python.exe" -m pytest backend/tests/test_listing_browser.py ba
+=== 8131 监听 ===
+
+  TCP    127.0.0.1:8131         0.0.0.0:0              LISTENING       37188
+
+

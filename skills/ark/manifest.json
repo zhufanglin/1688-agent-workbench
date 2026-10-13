@@ -1,0 +1,439 @@
+{
+  "format_version": 1,
+  "adapted_on": "2026-09-08",
+  "status": "two_design_profiles_loaded_in_asset_planner",
+  "runtime": {
+    "provider": "volcengine_ark",
+    "config": "backend/app/config.py:Settings",
+    "base_url_setting": "ARK_BASE_URL",
+    "model_setting": "IMAGE_MODEL",
+    "key_setting": "ARK_API_KEY",
+    "model_at_adaptation": "doubao-seedream-5-0-260128",
+    "execution": "AgentOrchestrator -> human approval -> AgentImageHandler -> ImageService"
+  },
+  "skills": [
+    {
+      "name": "xinghe-amazon-visual-suite-ark",
+      "source_skill": "xinghe-amazon-visual-suite",
+      "adapter_version": "1.0.0",
+      "backend_registered": false
+    },
+    {
+      "name": "xinghe-crossborder-detail-3-ark",
+      "source_skill": "xinghe-crossborder-detail-3",
+      "adapter_version": "1.0.0",
+      "backend_registered": false
+    },
+    {
+      "name": "xinghe-ecommerce-creative-image-ark",
+      "source_skill": "xinghe-ecommerce-creative-image",
+      "adapter_version": "1.0.0",
+      "backend_registered": false,
+      "planning_profile": "main_images",
+      "planning_adapter_version": "ark-planning-v1"
+    },
+    {
+      "name": "xinghe-ecommerce-detail-ark",
+      "source_skill": "xinghe-ecommerce-detail",
+      "adapter_version": "1.0.0",
+      "backend_registered": false,
+      "planning_profile": "detail_images",
+      "planning_adapter_version": "ark-planning-v1",
+      "generation_limit": "3:4 execution not enabled"
+    },
+    {
+      "name": "xinghe-model-image-generation-ark",
+      "source_skill": "xinghe-model-image-generation",
+      "adapter_version": "1.0.0",
+      "backend_registered": false
+    },
+    {
+      "name": "xinghe-reference-image-remix-3-ark",
+      "source_skill": "xinghe-reference-image-remix-3",
+      "adapter_version": "1.0.0",
+      "backend_registered": false
+    },
+    {
+      "name": "xinghe-scene-image-generator-ark",
+      "source_skill": "xinghe-scene-image-generator",
+      "adapter_version": "1.0.0",
+      "backend_registered": false
+    },
+    {
+      "name": "xinghe-wanneng-shengtu-3-0-ark",
+      "source_skill": "xinghe-wanneng-shengtu-3-0",
+      "adapter_version": "1.0.0",
+      "backend_registered": false
+    }
+  ],
+  "source_files": [
+    {
+      "path": "xinghe-amazon-visual-suite/SKILL.md",
+      "sha256": "4e07d7e4ebe51adb03c13adc78eaba2ac21ebaaef4636a0066ec66266b15cc0a"
+    },
+    {
+      "path": "xinghe-amazon-visual-suite/agents/openai.yaml",
+      "sha256": "9ef01c8568e65bacdcade2e8865b750e344fa0bb94fa53b99d7cf149198415a2"
+    },
+    {
+      "path": "xinghe-amazon-visual-suite/references/generation-backend.md",
+      "sha256": "bf3aac41a4c5536e016267be6758e68d840143be1d3bee124b57920fb6b766c2"
+    },
+    {
+      "path": "xinghe-amazon-visual-suite/references/image-specs.md",
+      "sha256": "4c2d644da18dbfbb8e8fde1e446d74112ca694bce11fe4d315b2e3d3ba5f9a83"
+    },
+    {
+      "path": "xinghe-amazon-visual-suite/references/page-task-table.md",
+      "sha256": "00fcbbdb78196754616e4ef91bfb701902f6ceed2cda385e2011df5f6de18770"
+    },
+    {
+      "path": "xinghe-amazon-visual-suite/references/quality-rules.md",
+      "sha256": "b9171722ad307bf01ac5aa2a89a5df923e91db409db9c931f5df3a152b119cd5"
+    },
+    {
+      "path": "xinghe-amazon-visual-suite/references/workflow.md",
+      "sha256": "a653d761bb3a58d11e5856a48c03c4b9d9eeb466da91e35bf1ab375c85f35266"
+    },
+    {
+      "path": "xinghe-amazon-visual-suite/scripts/make_contact_sheet.py",
+      "sha256": "b92c5f76a733b4db6395ea07d928461d77f09c071c175370ebbec8ac72904854"
+    },
+    {
+      "path": "xinghe-amazon-visual-suite/scripts/visual_size_helper.py",
+      "sha256": "20e3e0d8a775692218c5addc1b38ece99415b416c8c958de8864201c0bb2d495"
+    },
+    {
+      "path": "xinghe-crossborder-detail-3/.env.example",
+      "sha256": "4eb503ea4706f3ffd4d8817e7655edb7365b4029be60f6863f9c34f7af5144a5"
+    },
+    {
+      "path": "xinghe-crossborder-detail-3/SKILL.md",
+      "sha256": "913394b2ec222f3a69288c907dfd49587d332c419e2286c6fce7190826c374b7"
+    },
+    {
+      "path": "xinghe-crossborder-detail-3/agents/openai.yaml",
+      "sha256": "3e8040db8dfbf28ff691d6857f67160c6a68cee3774ed4cc6d0e32d365608caa"
+    },
+    {
+      "path": "xinghe-crossborder-detail-3/references/anti-template-check.md",
+      "sha256": "29c9025576752a6d1d784c2dcc7c03eb03357fd38f60fa9b398c31d2bc93bc83"
+    },
+    {
+      "path": "xinghe-crossborder-detail-3/references/buyer-demand-strategy.md",
+      "sha256": "f69c82f915a530cf0bead057e92e3aeee404df5e7b9a69109232b12a0c8641eb"
+    },
+    {
+      "path": "xinghe-crossborder-detail-3/references/category-playbooks.md",
+      "sha256": "08d01d4baae010753041742a89a7d44e196e8913193753918b8004a0c4e0831a"
+    },
+    {
+      "path": "xinghe-crossborder-detail-3/references/delivery-format.md",
+      "sha256": "954fd3f631faa5727634f9e57ac5aa65292c96c0146fbb90e46b308762382496"
+    },
+    {
+      "path": "xinghe-crossborder-detail-3/references/design-archetypes.md",
+      "sha256": "ed71552e623b179b10ff6f161e460c9223b884048e2dea2de3c3048aeafe0728"
+    },
+    {
+      "path": "xinghe-crossborder-detail-3/references/design-strength-system.md",
+      "sha256": "d614c9a1a4d3ca4f76917da3970dce23caf80393e3762e0237240be4169f20d8"
+    },
+    {
+      "path": "xinghe-crossborder-detail-3/references/failure-retry.md",
+      "sha256": "c86132c353a9242caa351010802bb6bf36109d55b804277027f2f95073858245"
+    },
+    {
+      "path": "xinghe-crossborder-detail-3/references/fallback-generation.md",
+      "sha256": "428958d7b00929bf376375ff910912f121252e429a8708df7cb28a9d9e889766"
+    },
+    {
+      "path": "xinghe-crossborder-detail-3/references/page-planning-strategy.md",
+      "sha256": "8c7a7d12dd33a96af31ee9c2be22c7bb983efc22fa3b72c7655c5eee2a63fb9c"
+    },
+    {
+      "path": "xinghe-crossborder-detail-3/references/page-task-table.md",
+      "sha256": "1694175c9af2bca4377ad1caba12ed02e1790a22410d65f89c099ffe0099867e"
+    },
+    {
+      "path": "xinghe-crossborder-detail-3/references/platform-profiles.md",
+      "sha256": "c7f5c1ee20c42625c4e9a9c43730bef9fc550f45c6fde84185abb5e2ae1a893d"
+    },
+    {
+      "path": "xinghe-crossborder-detail-3/references/product-consistency-physics.md",
+      "sha256": "6f1c8953703c7c03ff111cbda28d6f3f053f132404574d11cc6d384f98b84a7f"
+    },
+    {
+      "path": "xinghe-crossborder-detail-3/references/prompt-contract.md",
+      "sha256": "5ec264f9abc33b700b1a61b7ba25e4beddd1819068d43073b21d0248e47d1f80"
+    },
+    {
+      "path": "xinghe-crossborder-detail-3/references/prompt-templates.md",
+      "sha256": "b4fcd8d5d8c9d959e463cc4601364ace21977d9ae53722cedc4ee63f45793b0d"
+    },
+    {
+      "path": "xinghe-crossborder-detail-3/references/qa-checklist.md",
+      "sha256": "38a1fb36c4c505a051281cc2a2ed124cda317a87d694ba17d30923ffb54006e7"
+    },
+    {
+      "path": "xinghe-crossborder-detail-3/references/reference-page-analysis.md",
+      "sha256": "45bfa48f7931420635d419622b0d11f7872a4ccdf7d92b5b0086acfd8327becf"
+    },
+    {
+      "path": "xinghe-crossborder-detail-3/references/scene-layout-standard.md",
+      "sha256": "75fd7304f3d75a89e2565aafd44738aab395046abc434791a7b0b2f4b895348d"
+    },
+    {
+      "path": "xinghe-crossborder-detail-3/references/style-locks.md",
+      "sha256": "90ae176a61950283a159187885faf4a2a5baa4c5cd8ebf08af6e405640a070af"
+    },
+    {
+      "path": "xinghe-crossborder-detail-3/references/style-system-standard.md",
+      "sha256": "7d6750b715e9d02bcd30faf7d7d3ce81cd448e87658aa3328b497a6443058c39"
+    },
+    {
+      "path": "xinghe-crossborder-detail-3/references/visual-quality-rules.md",
+      "sha256": "57c6af6eca6916bebd2375b134e9a4af78fe7368d22b1c71deda592a9bb58792"
+    },
+    {
+      "path": "xinghe-crossborder-detail-3/scripts/generate_batch.py",
+      "sha256": "e0b8a3be1f528ef15ad29e093490266dd30d59df14a45339f6e01700055be501"
+    },
+    {
+      "path": "xinghe-crossborder-detail-3/scripts/generate_image.py",
+      "sha256": "015d2bd18020cd4653ce29ea079d745c3b394adde3195baa59cc8cdc58866ee4"
+    },
+    {
+      "path": "xinghe-ecommerce-creative-image/SKILL.md",
+      "sha256": "cf11f1103644ca87343da17d9cb749be319638d3de9cc27f971f52a79c82935f"
+    },
+    {
+      "path": "xinghe-ecommerce-creative-image/agents/openai.yaml",
+      "sha256": "22fa50075b2f5b323fa91fe5c39522a5eb6876b7f887d3bfeb425771a8ccf956"
+    },
+    {
+      "path": "xinghe-ecommerce-creative-image/references/competitor-analysis.md",
+      "sha256": "2b2f64cc0b553014c85d6c9da6c40e6e5afa6b9a6103cb12228d18d1d35c3a7d"
+    },
+    {
+      "path": "xinghe-ecommerce-creative-image/references/compliance-qc.md",
+      "sha256": "1dcf3932a7ee2803d8f7031071a27b5838d20983242716bb1d922d3b50a378d4"
+    },
+    {
+      "path": "xinghe-ecommerce-creative-image/references/generation-output.md",
+      "sha256": "43c0ede208687fff6e777f46f2ec6defdd90e19835a96a7a4eaead296fa809a8"
+    },
+    {
+      "path": "xinghe-ecommerce-creative-image/references/input-routing.md",
+      "sha256": "871b0253d88b57cf1e304ab98f43e95110edecc53ad8501097adcf3d51229549"
+    },
+    {
+      "path": "xinghe-ecommerce-creative-image/references/platform-strategies.md",
+      "sha256": "877866ba1409bae68b7f951bc1971233821d932837b24169dffc38d65b680242"
+    },
+    {
+      "path": "xinghe-ecommerce-creative-image/references/title-formulas.md",
+      "sha256": "0e5f444c2a0ebde23c8c18bea3a527fe5d5e2d2d559e1e9f2600adc8512f9321"
+    },
+    {
+      "path": "xinghe-ecommerce-detail/SKILL.md",
+      "sha256": "1f4c7a7cda0c05ce235a0093b2de609a84129fd24d9ff06f157513d598d1fd5e"
+    },
+    {
+      "path": "xinghe-ecommerce-detail/agents/openai.yaml",
+      "sha256": "7556c0a8efc90082dbd15ae2db487256258ae96a50a08abf7e124438b4395f52"
+    },
+    {
+      "path": "xinghe-ecommerce-detail/references/anti-template-check.md",
+      "sha256": "27672424d2b06f0e93f8524d92ad1bd5a19573a5c50a77282b6ffe7547969946"
+    },
+    {
+      "path": "xinghe-ecommerce-detail/references/beauty-personalcare-structures.md",
+      "sha256": "410bda7e95109c34a7fa9dd8a490ed28d7cdb13756266d932ca03653e420c954"
+    },
+    {
+      "path": "xinghe-ecommerce-detail/references/buyer-demand-strategy.md",
+      "sha256": "f8dacfe9d29adecf45e0b86f97ed83f8f5905b84c888f6758ac203f8b40c1e67"
+    },
+    {
+      "path": "xinghe-ecommerce-detail/references/category-router.md",
+      "sha256": "6b611250b2af6fe8fe84c46be549d48cd0425fcfe6ee08b628df098cf6c6a904"
+    },
+    {
+      "path": "xinghe-ecommerce-detail/references/compliance.md",
+      "sha256": "427c9a0230f2bba0742a66a01ee70e66e2279abd07793e57c6d4c7755eba08f6"
+    },
+    {
+      "path": "xinghe-ecommerce-detail/references/design-strength-system.md",
+      "sha256": "d0b2e325f60eafc78725f572a5033d9148d232ff20e0bb089f881327debcd01c"
+    },
+    {
+      "path": "xinghe-ecommerce-detail/references/electronics-structures.md",
+      "sha256": "768966a8bcd73b8f0263a96bfa28850c7adc60164a4a4ee955fceff183a27e50"
+    },
+    {
+      "path": "xinghe-ecommerce-detail/references/fashion-page-structures.md",
+      "sha256": "0c815f656d82c119d10d6610529724defe7abcfc212fb5561a5413797f7e3dd8"
+    },
+    {
+      "path": "xinghe-ecommerce-detail/references/food-page-structures.md",
+      "sha256": "1ad1a757bbd0f134601d980004726da56338e07736a6962bbb60288ab83e21a7"
+    },
+    {
+      "path": "xinghe-ecommerce-detail/references/general-page-structures.md",
+      "sha256": "e07fae5f50caea10357b9c87681b9a022014ac9ba66e40bff5ca89ef80f0789e"
+    },
+    {
+      "path": "xinghe-ecommerce-detail/references/generation-tools.md",
+      "sha256": "2e3a6c0c708a74b91e531b930e6c472edd0305eca0edb76d3d6c7ed351ec2c59"
+    },
+    {
+      "path": "xinghe-ecommerce-detail/references/home-daily-structures.md",
+      "sha256": "7814e2105de5f84b733765ff0d3dbab82c9943d43dbfdca298422f2153ef7f45"
+    },
+    {
+      "path": "xinghe-ecommerce-detail/references/page-planning-strategy.md",
+      "sha256": "091e8592b1a6496069051982effdb5f4dc8aa2414e0e1fa69f54d89c0ab1a7e0"
+    },
+    {
+      "path": "xinghe-ecommerce-detail/references/page-task-table.md",
+      "sha256": "43019c7f7cc1b54751942017f7f8861e6e4e68af3f8cd1688de42ca9390a7b85"
+    },
+    {
+      "path": "xinghe-ecommerce-detail/references/pet-page-structures.md",
+      "sha256": "a87d45ec9455c1545cba88e9915578b9da8d90d153f546d9806a75b886617fb1"
+    },
+    {
+      "path": "xinghe-ecommerce-detail/references/product-consistency-physics.md",
+      "sha256": "1921b2ac2ec1b75562512f5b2bd11af7b035ba6b60c550d7f0c11df7be9e08df"
+    },
+    {
+      "path": "xinghe-ecommerce-detail/references/prompt-contract.md",
+      "sha256": "b9016f037920de14593b9acc66ed29a460b113e88f808ebbf084652d4e8b089d"
+    },
+    {
+      "path": "xinghe-ecommerce-detail/references/quality-control.md",
+      "sha256": "b7e037e29555da14659dde603fa45e495f6ae67ce6363db3916c54843cf663a0"
+    },
+    {
+      "path": "xinghe-ecommerce-detail/references/scene-layout-standard.md",
+      "sha256": "6d448d75aebdc262a428120e595ee4bb6eb64f56d697ee06a2cd705319dc1530"
+    },
+    {
+      "path": "xinghe-ecommerce-detail/references/style-system-standard.md",
+      "sha256": "460de8b6cd3dd1a59484a71294e8cd4b41a2067d5f16dfdb2855ed5085aef9eb"
+    },
+    {
+      "path": "xinghe-model-image-generation/SKILL.md",
+      "sha256": "8e7c06faea934fcd1bde6a207852eee46586fe01beb3d890205df6d4d4aacbf9"
+    },
+    {
+      "path": "xinghe-model-image-generation/agents/openai.yaml",
+      "sha256": "7ca141299b867217adf87b1cc05eb8c8768e8486d4749ab87ec356dd489bf8f7"
+    },
+    {
+      "path": "xinghe-model-image-generation/references/category-composition-matrix.md",
+      "sha256": "f22fb5dc46290ad937d53d9332fb5ac263f6467531723c602a1e322c559243a4"
+    },
+    {
+      "path": "xinghe-model-image-generation/references/generation-tools.md",
+      "sha256": "b503524e6ebe5f47303c4c757a49c057fe751290d71779171d25281deb590770"
+    },
+    {
+      "path": "xinghe-model-image-generation/references/model-image-planning.md",
+      "sha256": "1026f1ec160f5d32224b520d5a80150f4efdb8dd0a93bb1438b4c3a353742e86"
+    },
+    {
+      "path": "xinghe-model-image-generation/references/prompt-contract.md",
+      "sha256": "e8405b4ca06cc30f29e9ed1942b2486f260c2c4dc34758452468ac818278a860"
+    },
+    {
+      "path": "xinghe-model-image-generation/references/quality-control.md",
+      "sha256": "1e9de526240c9190dcd8ea6370da4876cbc547d8fcf346c5901f34a1197d337f"
+    },
+    {
+      "path": "xinghe-model-image-generation/references/size-scale-policy.md",
+      "sha256": "5230bb7a7e469bc4d3e0063707b300760babc58c82985791c435ab936723bbba"
+    },
+    {
+      "path": "xinghe-reference-image-remix-3/SKILL.md",
+      "sha256": "37abae24cb5922ad7a1d4a480bda02f49574ef9b21fce7e3950815642293d71d"
+    },
+    {
+      "path": "xinghe-reference-image-remix-3/agents/openai.yaml",
+      "sha256": "5740214df4ecef8aafb34dbe478f984d1ea4c0f2096fb8c00ea28e65884857dd"
+    },
+    {
+      "path": "xinghe-reference-image-remix-3/scripts/xinghe-image-fallback.mjs",
+      "sha256": "3fd16b3c9ae182ebeb7c8a833b88ac27b630917adf55b30275fbe9c8d65f457b"
+    },
+    {
+      "path": "xinghe-scene-image-generator/SKILL.md",
+      "sha256": "212b22b92c5d8125e480b7df3e1e8dcf5af11f44b6d6311a2809356aee2de928"
+    },
+    {
+      "path": "xinghe-scene-image-generator/agents/openai.yaml",
+      "sha256": "fd0673119f05044bdac9628f4c1787bca2247926341cf9f5f12851b8cbb01be0"
+    },
+    {
+      "path": "xinghe-scene-image-generator/references/category-templates.md",
+      "sha256": "9caec15d1fac8214d7deb5d351a85c484c7bae7c053c31748ed251e227bb86f1"
+    },
+    {
+      "path": "xinghe-scene-image-generator/references/generation-tools.md",
+      "sha256": "71f67eae3ac76eca9f75dd4d15cbf3a2b34ccc06a8e1f8861de1c83fc37bb2bf"
+    },
+    {
+      "path": "xinghe-scene-image-generator/references/product-model-physics.md",
+      "sha256": "679f0965cc3774052400f89bdbed6f1f428bd1409f1417770d1996488758fde1"
+    },
+    {
+      "path": "xinghe-scene-image-generator/references/prompt-contract.md",
+      "sha256": "67220b9c1af9c8ea0062bd9be5c162d1929d067c81938b5afca28ca60be020ba"
+    },
+    {
+      "path": "xinghe-scene-image-generator/references/quality-gates.md",
+      "sha256": "5ec602972ac0a424d7903d35db53d5ced3bf36ae46eda9e4b3199f4b67b5a601"
+    },
+    {
+      "path": "xinghe-scene-image-generator/references/scene-matching.md",
+      "sha256": "4cb16099233baf16915f570ca6369fdf805251a43d74d98697205a31f8727812"
+    },
+    {
+      "path": "xinghe-scene-image-generator/references/scene-planning.md",
+      "sha256": "a235f5bcbad12e20f9e5b53a54f43f4ea7525f67b3f1dd84c29a47de41636a08"
+    },
+    {
+      "path": "xinghe-scene-image-generator/references/visual-system.md",
+      "sha256": "681f833ef1b469a094dcdd16eb5a301e3e9558862ef08c64363654d396ff4e16"
+    },
+    {
+      "path": "xinghe-wanneng-shengtu-3-0/SKILL.md",
+      "sha256": "a89eb34f1eb942d7c9fa0151d1ad05c9649b32e9beda20a3c6a4dd31f198f9f3"
+    },
+    {
+      "path": "xinghe-wanneng-shengtu-3-0/agents/openai.yaml",
+      "sha256": "60a26bbfb80753a596831cb1fff990d8c46252b710a254bc229a829e1502b7de"
+    },
+    {
+      "path": "xinghe-wanneng-shengtu-3-0/references/compliance.md",
+      "sha256": "b6b5070480fcd06d38db3135987a525bc20e542f20ba562559f342a8c3671a87"
+    },
+    {
+      "path": "xinghe-wanneng-shengtu-3-0/references/input-roles.md",
+      "sha256": "934bbb847282f8d6d809c1c4e3c6baab320de0a1db873fef148e4e502f0604ee"
+    },
+    {
+      "path": "xinghe-wanneng-shengtu-3-0/references/platform-defaults.md",
+      "sha256": "c445cecbc335226440abf2f3d73bf38f34b8d17fe553aeb9cc77be6e8fcaa979"
+    },
+    {
+      "path": "xinghe-wanneng-shengtu-3-0/references/qa-retry.md",
+      "sha256": "9bc92163fefc7837f8dab92dc6b6b9c7d700b4fa391a738440f0ab19620eb689"
+    },
+    {
+      "path": "xinghe-wanneng-shengtu-3-0/references/task-recipes.md",
+      "sha256": "f1fc7c1e72a06baebf972b589f8b2804ddc4caca231309afa29024efc812680e"
+    }
+  ]
+}

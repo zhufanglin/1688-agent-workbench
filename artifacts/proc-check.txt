@@ -1,0 +1,30 @@
+﻿=== 8131 监听进程 ===
+
+  TCP    127.0.0.1:8131         0.0.0.0:0              LISTENING       18776
+=== python 进程启动时间（含命令行）===
+PID=35808  START=09/15/2026 12:06:59
+     "C:\Users\30290\Desktop\电商部署\1688-agent-workbench\backend\.venv\Scripts\python.exe" -u "C:\Users\30290\Desktop\电商部署\creative-studio\run.py" --port 814
+PID=32300  START=09/15/2026 12:06:59
+     "C:\Users\30290\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\python.exe" -u "C:\Users\30290\Desktop\电商部署\creative-studio\run.py" --po
+PID=36732  START=09/15/2026 12:51:16
+     C:\Users\30290\Desktop\电商部署\1688-agent-workbench\backend\.venv\Scripts\python.exe -m pytest tests/test_listing_browser.py tests/test_listing_assist.py
+PID=36408  START=09/15/2026 12:51:16
+     "C:\Users\30290\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\python.exe" -m pytest tests/test_listing_browser.py tests/test_listing_a
+PID=36848  START=09/15/2026 12:54:34
+     C:\Users\30290\Desktop\电商部署\1688-agent-workbench\backend\.venv\Scripts\python.exe run_workbench.py
+PID=18776  START=09/15/2026 12:54:34
+     "C:\Users\30290\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\python.exe" run_workbench.py
+PID=27460  START=09/15/2026 13:02:49
+     C:\Users\30290\Desktop\电商部署\1688-agent-workbench\backend\.venv\Scripts\python.exe -m pytest tests/test_listing_browser.py -q -p no:cacheprovider --bas
+PID=30524  START=09/15/2026 13:02:50
+     "C:\Users\30290\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\python.exe" -m pytest tests/test_listing_browser.py -q -p no:cacheprovid
+PID=13836  START=09/15/2026 13:08:06
+     C:\Users\30290\Desktop\电商部署\1688-agent-workbench\backend\.venv\Scripts\python.exe scripts/probe_novice_e2e.py filln 17 默认运费模板
+PID=19436  START=09/15/2026 13:08:06
+     "C:\Users\30290\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\python.exe" scripts/probe_novice_e2e.py filln 17 默认运费模板
+=== 源文件改动时间 ===
+drivers.py  09/15/2026 12:30:17
+service.py  09/15/2026 12:27:44
+Run.jsx     09/15/2026 12:34:26
+
+

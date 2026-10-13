@@ -1,0 +1,1997 @@
+{
+  "root": "C:\\Users\\30290\\Desktop\\电商部署\\20260723包装类图片及基本订制参数",
+  "workbook_name": "包装定制基本参数.xlsx",
+  "categories": [
+    {
+      "row_number": 3,
+      "major": "礼盒类",
+      "name": "月饼礼盒",
+      "material": "根据需求定制",
+      "has_insert": "根据需求可配",
+      "minimum_order": 500,
+      "crafts": [
+        "烫金",
+        "烫银",
+        "UV",
+        "击凹",
+        "击凸",
+        "压纹",
+        "覆膜"
+      ],
+      "pricing": "具体需根据材质、规格、工艺、数量来定价",
+      "note": ""
+    },
+    {
+      "row_number": 4,
+      "major": "礼盒类",
+      "name": "茶叶礼盒",
+      "material": "",
+      "has_insert": "",
+      "minimum_order": 500,
+      "crafts": [],
+      "pricing": "",
+      "note": ""
+    },
+    {
+      "row_number": 5,
+      "major": "礼盒类",
+      "name": "面条礼盒",
+      "material": "",
+      "has_insert": "",
+      "minimum_order": 500,
+      "crafts": [],
+      "pricing": "",
+      "note": ""
+    },
+    {
+      "row_number": 6,
+      "major": "礼盒类",
+      "name": "酒类礼盒",
+      "material": "",
+      "has_insert": "",
+      "minimum_order": 500,
+      "crafts": [],
+      "pricing": "",
+      "note": ""
+    },
+    {
+      "row_number": 7,
+      "major": "礼盒类",
+      "name": "其它高端礼盒",
+      "material": "",
+      "has_insert": "",
+      "minimum_order": 500,
+      "crafts": [],
+      "pricing": "",
+      "note": ""
+    },
+    {
+      "row_number": 9,
+      "major": "彩盒类",
+      "name": "食品类包装盒",
+      "material": "",
+      "has_insert": "根据需求可配",
+      "minimum_order": 1000,
+      "crafts": [],
+      "pricing": "",
+      "note": ""
+    },
+    {
+      "row_number": 10,
+      "major": "彩盒类",
+      "name": "化妆品类包装盒",
+      "material": "",
+      "has_insert": "",
+      "minimum_order": 1000,
+      "crafts": [],
+      "pricing": "",
+      "note": ""
+    },
+    {
+      "row_number": 11,
+      "major": "彩盒类",
+      "name": "电子产品类包装盒",
+      "material": "",
+      "has_insert": "",
+      "minimum_order": 1000,
+      "crafts": [],
+      "pricing": "",
+      "note": ""
+    },
+    {
+      "row_number": 12,
+      "major": "彩盒类",
+      "name": "3C数码类包装盒",
+      "material": "",
+      "has_insert": "",
+      "minimum_order": 1000,
+      "crafts": [],
+      "pricing": "",
+      "note": ""
+    },
+    {
+      "row_number": 13,
+      "major": "彩盒类",
+      "name": "其它包装彩盒",
+      "material": "",
+      "has_insert": "",
+      "minimum_order": 1000,
+      "crafts": [],
+      "pricing": "",
+      "note": ""
+    },
+    {
+      "row_number": 16,
+      "major": "画册类",
+      "name": "企业宣传画册",
+      "material": "",
+      "has_insert": "",
+      "minimum_order": 500,
+      "crafts": [],
+      "pricing": "",
+      "note": ""
+    },
+    {
+      "row_number": 17,
+      "major": "画册类",
+      "name": "产品说明书",
+      "material": "",
+      "has_insert": "",
+      "minimum_order": 1000,
+      "crafts": [],
+      "pricing": "",
+      "note": ""
+    },
+    {
+      "row_number": 18,
+      "major": "画册类",
+      "name": "彩页（卡）",
+      "material": "",
+      "has_insert": "",
+      "minimum_order": 1000,
+      "crafts": [],
+      "pricing": "",
+      "note": ""
+    },
+    {
+      "row_number": 22,
+      "major": "其它类",
+      "name": "服装吊牌",
+      "material": "",
+      "has_insert": "",
+      "minimum_order": 1000,
+      "crafts": [],
+      "pricing": "",
+      "note": ""
+    },
+    {
+      "row_number": 23,
+      "major": "其它类",
+      "name": "单据",
+      "material": "",
+      "has_insert": "",
+      "minimum_order": 500,
+      "crafts": [],
+      "pricing": "",
+      "note": ""
+    },
+    {
+      "row_number": 24,
+      "major": "其它类",
+      "name": "不干胶标签",
+      "material": "",
+      "has_insert": "",
+      "minimum_order": 1000,
+      "crafts": [],
+      "pricing": "",
+      "note": ""
+    }
+  ],
+  "candidates": [
+    {
+      "key": "彩盒类图片/3C数码彩盒主图#12",
+      "display_name": "3C数码彩盒",
+      "major": "彩盒类",
+      "match": {
+        "row": {
+          "row_number": 12,
+          "major": "彩盒类",
+          "name": "3C数码类包装盒",
+          "material": "",
+          "has_insert": "",
+          "minimum_order": 1000,
+          "crafts": [],
+          "pricing": "",
+          "note": ""
+        },
+        "confidence": "exact",
+        "reason": "「3c数码盒」命中 数码、3c，对上 彩盒类 / 3C数码类包装盒（20 分）",
+        "label_used": "3c数码盒",
+        "score": 20,
+        "alternatives": []
+      },
+      "source_folder": "彩盒类图片/3C数码彩盒主图",
+      "main_sets": [
+        {
+          "folder": "彩盒类图片/3C数码彩盒主图/1",
+          "role": "main",
+          "labels": [
+            "3c数码盒",
+            "3C数码彩盒",
+            "彩盒类"
+          ],
+          "images": [
+            {
+              "relative_path": "彩盒类图片/3C数码彩盒主图/1/2021.11.22-3c数码盒定制01.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 424225,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/3C数码彩盒主图/1/2021.11.22-3c数码盒定制02.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 402984,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/3C数码彩盒主图/1/2021.11.22-3c数码盒定制03.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 413111,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/3C数码彩盒主图/1/2021.11.22-3c数码盒定制04.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 397763,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/3C数码彩盒主图/1/2021.11.22-3c数码盒定制05.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 277946,
+              "image_format": "JPEG"
+            }
+          ],
+          "notes": [],
+          "sequence": []
+        },
+        {
+          "folder": "彩盒类图片/3C数码彩盒主图/2",
+          "role": "main",
+          "labels": [
+            "数码盒",
+            "3C数码彩盒",
+            "彩盒类"
+          ],
+          "images": [
+            {
+              "relative_path": "彩盒类图片/3C数码彩盒主图/2/2021.11.24数码盒主图01.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 370265,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/3C数码彩盒主图/2/2021.11.24数码盒主图02.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 345905,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/3C数码彩盒主图/2/2021.11.24数码盒主图03.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 317046,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/3C数码彩盒主图/2/2021.11.24数码盒主图04.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 344228,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/3C数码彩盒主图/2/2021.11.24数码盒主图05.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 234097,
+              "image_format": "JPEG"
+            }
+          ],
+          "notes": [],
+          "sequence": []
+        },
+        {
+          "folder": "彩盒类图片/3C数码彩盒主图/3",
+          "role": "main",
+          "labels": [
+            "数码盒子",
+            "3C数码彩盒",
+            "彩盒类"
+          ],
+          "images": [
+            {
+              "relative_path": "彩盒类图片/3C数码彩盒主图/3/2021.11.17数码盒子01.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 332807,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/3C数码彩盒主图/3/2021.11.17数码盒子02.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 321922,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/3C数码彩盒主图/3/2021.11.17数码盒子03.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 355994,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/3C数码彩盒主图/3/2021.11.17数码盒子04.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 304944,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/3C数码彩盒主图/3/2021.11.17数码盒子05.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 267488,
+              "image_format": "JPEG"
+            }
+          ],
+          "notes": [],
+          "sequence": []
+        },
+        {
+          "folder": "彩盒类图片/3C数码彩盒主图/4",
+          "role": "main",
+          "labels": [
+            "数码盒子",
+            "3C数码彩盒",
+            "彩盒类"
+          ],
+          "images": [
+            {
+              "relative_path": "彩盒类图片/3C数码彩盒主图/4/2021.11.18数码盒子第二套01.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 332005,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/3C数码彩盒主图/4/2021.11.18数码盒子第二套02.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 295375,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/3C数码彩盒主图/4/2021.11.18数码盒子第二套03.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 244317,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/3C数码彩盒主图/4/2021.11.18数码盒子第二套04.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 324419,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/3C数码彩盒主图/4/2021.11.18数码盒子第二套05.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 195326,
+              "image_format": "JPEG"
+            }
+          ],
+          "notes": [],
+          "sequence": []
+        },
+        {
+          "folder": "彩盒类图片/3C数码彩盒主图/6",
+          "role": "main",
+          "labels": [
+            "科技感数码盒主",
+            "3C数码彩盒",
+            "彩盒类"
+          ],
+          "images": [
+            {
+              "relative_path": "彩盒类图片/3C数码彩盒主图/6/2021.11.20科技感数码盒主01.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 334276,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/3C数码彩盒主图/6/2021.11.20科技感数码盒主02.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 340945,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/3C数码彩盒主图/6/2021.11.20科技感数码盒主03.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 346344,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/3C数码彩盒主图/6/2021.11.20科技感数码盒主04.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 245164,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/3C数码彩盒主图/6/2021.11.20科技感数码盒主05.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 209410,
+              "image_format": "JPEG"
+            }
+          ],
+          "notes": [],
+          "sequence": []
+        },
+        {
+          "folder": "彩盒类图片/3C数码彩盒主图/7",
+          "role": "main",
+          "labels": [
+            "科技感数码盒",
+            "3C数码彩盒",
+            "彩盒类"
+          ],
+          "images": [
+            {
+              "relative_path": "彩盒类图片/3C数码彩盒主图/7/2021.11.19科技感数码盒主图01.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 312702,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/3C数码彩盒主图/7/2021.11.19科技感数码盒主图02.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 368074,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/3C数码彩盒主图/7/2021.11.19科技感数码盒主图03.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 215421,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/3C数码彩盒主图/7/2021.11.19科技感数码盒主图04.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 248048,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/3C数码彩盒主图/7/2021.11.19科技感数码盒主图05.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 244149,
+              "image_format": "JPEG"
+            }
+          ],
+          "notes": [],
+          "sequence": []
+        }
+      ],
+      "detail_groups": [],
+      "notes": [],
+      "questions": [
+        "「3C数码彩盒」有 6 套备选主图（1、2、3、4、6、7），需要指定用哪一套，或者每套各开一个链接。",
+        "「3C数码彩盒」没有详情页素材，上架前需要补齐或确认不要详情页。"
+      ],
+      "derived_from": [
+        "彩盒类图片/3C数码彩盒主图/1",
+        "彩盒类图片/3C数码彩盒主图/2",
+        "彩盒类图片/3C数码彩盒主图/3",
+        "彩盒类图片/3C数码彩盒主图/4",
+        "彩盒类图片/3C数码彩盒主图/6",
+        "彩盒类图片/3C数码彩盒主图/7"
+      ]
+    },
+    {
+      "key": "彩盒类图片/其它未分类彩盒图片/圣诞礼物彩盒#13",
+      "display_name": "圣诞礼物彩盒",
+      "major": "彩盒类",
+      "match": {
+        "row": {
+          "row_number": 13,
+          "major": "彩盒类",
+          "name": "其它包装彩盒",
+          "material": "",
+          "has_insert": "",
+          "minimum_order": 1000,
+          "crafts": [],
+          "pricing": "",
+          "note": ""
+        },
+        "confidence": "likely",
+        "reason": "「其它未分类彩盒」命中 彩盒、其它，对上 彩盒类 / 其它包装彩盒（5 分）",
+        "label_used": "其它未分类彩盒",
+        "score": 5,
+        "alternatives": [
+          "礼盒类 / 其它高端礼盒"
+        ]
+      },
+      "source_folder": "彩盒类图片/其它未分类彩盒图片/圣诞礼物彩盒",
+      "main_sets": [
+        {
+          "folder": "彩盒类图片/其它未分类彩盒图片/圣诞礼物彩盒",
+          "role": "main",
+          "labels": [
+            "圣诞盒子",
+            "圣诞礼物彩盒",
+            "其它未分类彩盒",
+            "彩盒类"
+          ],
+          "images": [
+            {
+              "relative_path": "彩盒类图片/其它未分类彩盒图片/圣诞礼物彩盒/2021.11.18圣诞盒子主图01.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 845853,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/其它未分类彩盒图片/圣诞礼物彩盒/2021.11.18圣诞盒子主图02.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 836059,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/其它未分类彩盒图片/圣诞礼物彩盒/2021.11.18圣诞盒子主图03.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 844509,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/其它未分类彩盒图片/圣诞礼物彩盒/2021.11.18圣诞盒子主图04.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 788231,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/其它未分类彩盒图片/圣诞礼物彩盒/2021.11.18圣诞盒子主图05.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 273945,
+              "image_format": "JPEG"
+            }
+          ],
+          "notes": [],
+          "sequence": []
+        }
+      ],
+      "detail_groups": [],
+      "notes": [],
+      "questions": [
+        "「圣诞礼物彩盒」的品类是推断的（likely）：「其它未分类彩盒」命中 彩盒、其它，对上 彩盒类 / 其它包装彩盒（5 分）。请确认。",
+        "「圣诞礼物彩盒」的备选品类：礼盒类 / 其它高端礼盒。",
+        "「圣诞礼物彩盒」没有详情页素材，上架前需要补齐或确认不要详情页。"
+      ],
+      "derived_from": [
+        "彩盒类图片/其它未分类彩盒图片/圣诞礼物彩盒"
+      ]
+    },
+    {
+      "key": "彩盒类图片/创意礼盒定制主图#unknown",
+      "display_name": "创意礼盒",
+      "major": "彩盒类",
+      "match": {
+        "row": null,
+        "confidence": "unclear",
+        "reason": "「创意礼盒」命中了 礼盒、创意，有 5 个品类同样匹配（4 分）",
+        "label_used": "创意礼盒",
+        "score": 4,
+        "alternatives": [
+          "礼盒类 / 月饼礼盒",
+          "礼盒类 / 茶叶礼盒",
+          "礼盒类 / 面条礼盒",
+          "礼盒类 / 酒类礼盒",
+          "礼盒类 / 其它高端礼盒"
+        ]
+      },
+      "source_folder": "彩盒类图片/创意礼盒定制主图",
+      "main_sets": [
+        {
+          "folder": "彩盒类图片/创意礼盒定制主图",
+          "role": "main",
+          "labels": [
+            "创意礼盒",
+            "创意礼盒",
+            "彩盒类"
+          ],
+          "images": [
+            {
+              "relative_path": "彩盒类图片/创意礼盒定制主图/2021.11.25创意礼盒定制01.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 548469,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/创意礼盒定制主图/2021.11.25创意礼盒定制02.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 564713,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/创意礼盒定制主图/2021.11.25创意礼盒定制03.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 690069,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/创意礼盒定制主图/2021.11.25创意礼盒定制04.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 584406,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/创意礼盒定制主图/2021.11.25创意礼盒定制05.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 323454,
+              "image_format": "JPEG"
+            }
+          ],
+          "notes": [],
+          "sequence": []
+        }
+      ],
+      "detail_groups": [],
+      "notes": [],
+      "questions": [
+        "「创意礼盒」的品类没定下来：「创意礼盒」命中了 礼盒、创意，有 5 个品类同样匹配（4 分）。品类决定起订量和工艺，必须你指定。",
+        "「创意礼盒」没有详情页素材，上架前需要补齐或确认不要详情页。"
+      ],
+      "derived_from": [
+        "彩盒类图片/创意礼盒定制主图"
+      ]
+    },
+    {
+      "key": "彩盒类图片/化妆品彩盒主图#10",
+      "display_name": "化妆品彩盒",
+      "major": "彩盒类",
+      "match": {
+        "row": {
+          "row_number": 10,
+          "major": "彩盒类",
+          "name": "化妆品类包装盒",
+          "material": "",
+          "has_insert": "",
+          "minimum_order": 1000,
+          "crafts": [],
+          "pricing": "",
+          "note": ""
+        },
+        "confidence": "exact",
+        "reason": "「化妆品彩盒」命中 化妆品、彩盒，对上 彩盒类 / 化妆品类包装盒（10 分）",
+        "label_used": "化妆品彩盒",
+        "score": 10,
+        "alternatives": [
+          "彩盒类 / 其它包装彩盒"
+        ]
+      },
+      "source_folder": "彩盒类图片/化妆品彩盒主图",
+      "main_sets": [
+        {
+          "folder": "彩盒类图片/化妆品彩盒主图/1",
+          "role": "main",
+          "labels": [
+            "化妆品彩盒",
+            "彩盒类"
+          ],
+          "images": [
+            {
+              "relative_path": "彩盒类图片/化妆品彩盒主图/1/2021.11.5.主图01.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 311627,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/化妆品彩盒主图/1/2021.11.5.主图05.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 303926,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/化妆品彩盒主图/1/2021.11.5主图02.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 231908,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/化妆品彩盒主图/1/2021.11.5主图03.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 243874,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/化妆品彩盒主图/1/2021.11.5主图4.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 389476,
+              "image_format": "JPEG"
+            }
+          ],
+          "notes": [],
+          "sequence": []
+        }
+      ],
+      "detail_groups": [],
+      "notes": [],
+      "questions": [
+        "「化妆品彩盒」没有详情页素材，上架前需要补齐或确认不要详情页。"
+      ],
+      "derived_from": [
+        "彩盒类图片/化妆品彩盒主图/1"
+      ]
+    },
+    {
+      "key": "彩盒类图片/食品类包装彩盒#9",
+      "display_name": "食品类包装彩盒 · 食品类包装盒",
+      "major": "彩盒类",
+      "match": {
+        "row": {
+          "row_number": 9,
+          "major": "彩盒类",
+          "name": "食品类包装盒",
+          "material": "",
+          "has_insert": "根据需求可配",
+          "minimum_order": 1000,
+          "crafts": [],
+          "pricing": "",
+          "note": ""
+        },
+        "confidence": "exact",
+        "reason": "「食品类包装彩盒」命中 食品、彩盒、包装，对上 彩盒类 / 食品类包装盒（14 分）",
+        "label_used": "食品类包装彩盒",
+        "score": 14,
+        "alternatives": [
+          "彩盒类 / 其它包装彩盒",
+          "彩盒类 / 化妆品类包装盒"
+        ]
+      },
+      "source_folder": "彩盒类图片/食品类包装彩盒",
+      "main_sets": [
+        {
+          "folder": "彩盒类图片/食品类包装彩盒/1",
+          "role": "main",
+          "labels": [
+            "各类包装礼盒",
+            "食品类包装彩盒",
+            "彩盒类"
+          ],
+          "images": [
+            {
+              "relative_path": "彩盒类图片/食品类包装彩盒/1/2021.11.25各类包装礼盒定制01.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 606439,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/食品类包装彩盒/1/2021.11.25各类包装礼盒定制02.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 510247,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/食品类包装彩盒/1/2021.11.25各类包装礼盒定制03.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 524963,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/食品类包装彩盒/1/2021.11.25各类包装礼盒定制04.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 511568,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/食品类包装彩盒/1/2021.11.25各类包装礼盒定制05.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 234861,
+              "image_format": "JPEG"
+            }
+          ],
+          "notes": [],
+          "sequence": []
+        },
+        {
+          "folder": "彩盒类图片/食品类包装彩盒/2",
+          "role": "main",
+          "labels": [
+            "食品类包装彩盒",
+            "彩盒类"
+          ],
+          "images": [
+            {
+              "relative_path": "彩盒类图片/食品类包装彩盒/2/2021.11.15主图03-02.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 305854,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/食品类包装彩盒/2/2021.11.15主图03-05.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 227817,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/食品类包装彩盒/2/2021.11.15主图03-1.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 329704,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/食品类包装彩盒/2/2021.11.15主图03-3.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 250685,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/食品类包装彩盒/2/2021.11.15主图03-4.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 328229,
+              "image_format": "JPEG"
+            }
+          ],
+          "notes": [],
+          "sequence": []
+        },
+        {
+          "folder": "彩盒类图片/食品类包装彩盒/4",
+          "role": "main",
+          "labels": [
+            "食品类包装彩盒",
+            "彩盒类"
+          ],
+          "images": [
+            {
+              "relative_path": "彩盒类图片/食品类包装彩盒/4/2021.11.15主图04-1.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 244328,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/食品类包装彩盒/4/2021.11.15主图04-2.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 306831,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/食品类包装彩盒/4/2021.11.15主图04-3.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 213377,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/食品类包装彩盒/4/2021.11.15主图04-4.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 300089,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/食品类包装彩盒/4/2021.11.15主图04-5.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 135903,
+              "image_format": "JPEG"
+            }
+          ],
+          "notes": [],
+          "sequence": []
+        },
+        {
+          "folder": "彩盒类图片/食品类包装彩盒/5",
+          "role": "main",
+          "labels": [
+            "问道盒子",
+            "食品类包装彩盒",
+            "彩盒类"
+          ],
+          "images": [
+            {
+              "relative_path": "彩盒类图片/食品类包装彩盒/5/2021.11.18问道盒子01.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 366901,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/食品类包装彩盒/5/2021.11.18问道盒子02.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 385228,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/食品类包装彩盒/5/2021.11.18问道盒子03.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 379285,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/食品类包装彩盒/5/2021.11.18问道盒子04.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 409615,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/食品类包装彩盒/5/2021.11.18问道盒子05.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 307070,
+              "image_format": "JPEG"
+            }
+          ],
+          "notes": [],
+          "sequence": []
+        }
+      ],
+      "detail_groups": [],
+      "notes": [],
+      "questions": [
+        "「食品类包装彩盒 · 食品类包装盒」有 4 套备选主图（1、2、4、5），需要指定用哪一套，或者每套各开一个链接。",
+        "「食品类包装彩盒 · 食品类包装盒」没有详情页素材，上架前需要补齐或确认不要详情页。"
+      ],
+      "derived_from": [
+        "彩盒类图片/食品类包装彩盒/1",
+        "彩盒类图片/食品类包装彩盒/2",
+        "彩盒类图片/食品类包装彩盒/4",
+        "彩盒类图片/食品类包装彩盒/5"
+      ]
+    },
+    {
+      "key": "彩盒类图片/食品类包装彩盒#4",
+      "display_name": "食品类包装彩盒 · 茶叶礼盒",
+      "major": "礼盒类",
+      "match": {
+        "row": {
+          "row_number": 4,
+          "major": "礼盒类",
+          "name": "茶叶礼盒",
+          "material": "",
+          "has_insert": "",
+          "minimum_order": 500,
+          "crafts": [],
+          "pricing": "",
+          "note": ""
+        },
+        "confidence": "exact",
+        "reason": "「茶叶盒」命中 茶叶，对上 礼盒类 / 茶叶礼盒（10 分）",
+        "label_used": "茶叶盒",
+        "score": 10,
+        "alternatives": []
+      },
+      "source_folder": "彩盒类图片/食品类包装彩盒",
+      "main_sets": [
+        {
+          "folder": "彩盒类图片/食品类包装彩盒/3",
+          "role": "main",
+          "labels": [
+            "茶叶盒",
+            "食品类包装彩盒",
+            "彩盒类"
+          ],
+          "images": [
+            {
+              "relative_path": "彩盒类图片/食品类包装彩盒/3/2021.11.18茶叶盒定制01.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 316104,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/食品类包装彩盒/3/2021.11.18茶叶盒定制02.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 331626,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/食品类包装彩盒/3/2021.11.18茶叶盒定制03.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 296839,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/食品类包装彩盒/3/2021.11.18茶叶盒定制04.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 265710,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/食品类包装彩盒/3/2021.11.18茶叶盒定制05.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 192121,
+              "image_format": "JPEG"
+            }
+          ],
+          "notes": [],
+          "sequence": []
+        }
+      ],
+      "detail_groups": [],
+      "notes": [],
+      "questions": [
+        "「食品类包装彩盒 · 茶叶礼盒」没有详情页素材，上架前需要补齐或确认不要详情页。",
+        "口径要你定：「彩盒类图片/食品类包装彩盒/3」的文件名叫「茶叶盒」，按它算成 礼盒类 / 茶叶礼盒（起订量 500），但目录归类是 彩盒类 / 食品类包装盒（起订量 1000）。按哪个走？"
+      ],
+      "derived_from": [
+        "彩盒类图片/食品类包装彩盒/3"
+      ]
+    },
+    {
+      "key": "彩盒类图片/高端礼盒主图#7",
+      "display_name": "高端礼盒",
+      "major": "礼盒类",
+      "match": {
+        "row": {
+          "row_number": 7,
+          "major": "礼盒类",
+          "name": "其它高端礼盒",
+          "material": "",
+          "has_insert": "",
+          "minimum_order": 500,
+          "crafts": [],
+          "pricing": "",
+          "note": ""
+        },
+        "confidence": "likely",
+        "reason": "「高端礼盒」命中 礼盒、高端，对上 礼盒类 / 其它高端礼盒（5 分）",
+        "label_used": "高端礼盒",
+        "score": 5,
+        "alternatives": [
+          "礼盒类 / 月饼礼盒",
+          "礼盒类 / 茶叶礼盒"
+        ]
+      },
+      "source_folder": "彩盒类图片/高端礼盒主图",
+      "main_sets": [
+        {
+          "folder": "彩盒类图片/高端礼盒主图/1",
+          "role": "main",
+          "labels": [
+            "高端礼盒",
+            "彩盒类"
+          ],
+          "images": [
+            {
+              "relative_path": "彩盒类图片/高端礼盒主图/1/2021.11.22高端礼盒01.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 451470,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/高端礼盒主图/1/2021.11.22高端礼盒02.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 377836,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/高端礼盒主图/1/2021.11.22高端礼盒03.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 371727,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/高端礼盒主图/1/2021.11.22高端礼盒04.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 405271,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/高端礼盒主图/1/2021.11.22高端礼盒05.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 332779,
+              "image_format": "JPEG"
+            }
+          ],
+          "notes": [],
+          "sequence": []
+        },
+        {
+          "folder": "彩盒类图片/高端礼盒主图/2",
+          "role": "main",
+          "labels": [
+            "高端礼盒",
+            "彩盒类"
+          ],
+          "images": [
+            {
+              "relative_path": "彩盒类图片/高端礼盒主图/2/2021.11.15主图.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 326019,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/高端礼盒主图/2/2021.11.15主图02.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 374102,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/高端礼盒主图/2/2021.11.15主图03.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 324552,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/高端礼盒主图/2/2021.11.15主图04.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 290062,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/高端礼盒主图/2/2021.11.15主图05.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 257541,
+              "image_format": "JPEG"
+            }
+          ],
+          "notes": [],
+          "sequence": []
+        },
+        {
+          "folder": "彩盒类图片/高端礼盒主图/3",
+          "role": "main",
+          "labels": [
+            "高端礼盒",
+            "彩盒类"
+          ],
+          "images": [
+            {
+              "relative_path": "彩盒类图片/高端礼盒主图/3/2021.11.15主图02-1.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 317244,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/高端礼盒主图/3/2021.11.15主图02-2.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 378953,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/高端礼盒主图/3/2021.11.15主图02-3.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 299188,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/高端礼盒主图/3/2021.11.15主图02-4.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 478163,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/高端礼盒主图/3/2021.11.15主图02-5.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 422154,
+              "image_format": "JPEG"
+            }
+          ],
+          "notes": [],
+          "sequence": []
+        },
+        {
+          "folder": "彩盒类图片/高端礼盒主图/4",
+          "role": "main",
+          "labels": [
+            "高端礼盒",
+            "彩盒类"
+          ],
+          "images": [
+            {
+              "relative_path": "彩盒类图片/高端礼盒主图/4/2021.11.16主图01.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 255365,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/高端礼盒主图/4/2021.11.16主图02.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 301954,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/高端礼盒主图/4/2021.11.16主图03.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 276765,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/高端礼盒主图/4/2021.11.16主图04.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 231787,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/高端礼盒主图/4/2021.11.16主图05.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 190272,
+              "image_format": "JPEG"
+            }
+          ],
+          "notes": [],
+          "sequence": []
+        },
+        {
+          "folder": "彩盒类图片/高端礼盒主图/5",
+          "role": "main",
+          "labels": [
+            "高端礼盒",
+            "彩盒类"
+          ],
+          "images": [
+            {
+              "relative_path": "彩盒类图片/高端礼盒主图/5/2021.11.8主图01.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 286843,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/高端礼盒主图/5/2021.11.8主图02.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 317999,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/高端礼盒主图/5/2021.11.8主图03.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 337351,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/高端礼盒主图/5/2021.11.8主图04.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 319631,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/高端礼盒主图/5/2021.11.8主图05.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 166570,
+              "image_format": "JPEG"
+            }
+          ],
+          "notes": [],
+          "sequence": []
+        }
+      ],
+      "detail_groups": [
+        {
+          "folder": "彩盒类图片/高端礼盒主图/高端礼盒详情页",
+          "role": "detail",
+          "labels": [
+            "高端礼盒",
+            "彩盒类"
+          ],
+          "images": [
+            {
+              "relative_path": "彩盒类图片/高端礼盒主图/高端礼盒详情页/2021.11_01.jpg",
+              "width": 750,
+              "height": 750,
+              "byte_size": 465164,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/高端礼盒主图/高端礼盒详情页/2021.11_02.jpg",
+              "width": 750,
+              "height": 750,
+              "byte_size": 559476,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/高端礼盒主图/高端礼盒详情页/2021.11_03.jpg",
+              "width": 750,
+              "height": 750,
+              "byte_size": 401451,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/高端礼盒主图/高端礼盒详情页/2021.11_04.jpg",
+              "width": 750,
+              "height": 750,
+              "byte_size": 440250,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/高端礼盒主图/高端礼盒详情页/2021.11_05.jpg",
+              "width": 750,
+              "height": 750,
+              "byte_size": 405273,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/高端礼盒主图/高端礼盒详情页/2021.11_06.jpg",
+              "width": 750,
+              "height": 750,
+              "byte_size": 423326,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/高端礼盒主图/高端礼盒详情页/2021.11_07.jpg",
+              "width": 750,
+              "height": 750,
+              "byte_size": 470913,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/高端礼盒主图/高端礼盒详情页/2021.11_08.jpg",
+              "width": 750,
+              "height": 750,
+              "byte_size": 496823,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/高端礼盒主图/高端礼盒详情页/2021.11_09.jpg",
+              "width": 750,
+              "height": 750,
+              "byte_size": 378293,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/高端礼盒主图/高端礼盒详情页/2021.11_10.jpg",
+              "width": 750,
+              "height": 750,
+              "byte_size": 605347,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/高端礼盒主图/高端礼盒详情页/2021.11_11.jpg",
+              "width": 750,
+              "height": 750,
+              "byte_size": 474023,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/高端礼盒主图/高端礼盒详情页/2021.11_12.jpg",
+              "width": 750,
+              "height": 750,
+              "byte_size": 421267,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/高端礼盒主图/高端礼盒详情页/2021.11_13.jpg",
+              "width": 750,
+              "height": 750,
+              "byte_size": 457131,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/高端礼盒主图/高端礼盒详情页/2021.11_14.jpg",
+              "width": 750,
+              "height": 507,
+              "byte_size": 436404,
+              "image_format": "JPEG"
+            }
+          ],
+          "notes": [],
+          "sequence": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ]
+        }
+      ],
+      "notes": [],
+      "questions": [
+        "「高端礼盒」的品类是推断的（likely）：「高端礼盒」命中 礼盒、高端，对上 礼盒类 / 其它高端礼盒（5 分）。请确认。",
+        "「高端礼盒」的备选品类：礼盒类 / 月饼礼盒、礼盒类 / 茶叶礼盒。",
+        "「高端礼盒」有 5 套备选主图（1、2、3、4、5），需要指定用哪一套，或者每套各开一个链接。"
+      ],
+      "derived_from": [
+        "彩盒类图片/高端礼盒主图/1",
+        "彩盒类图片/高端礼盒主图/2",
+        "彩盒类图片/高端礼盒主图/3",
+        "彩盒类图片/高端礼盒主图/4",
+        "彩盒类图片/高端礼盒主图/5"
+      ]
+    },
+    {
+      "key": "彩盒类图片/高端酒礼盒主图#6",
+      "display_name": "高端酒礼盒",
+      "major": "礼盒类",
+      "match": {
+        "row": {
+          "row_number": 6,
+          "major": "礼盒类",
+          "name": "酒类礼盒",
+          "material": "",
+          "has_insert": "",
+          "minimum_order": 500,
+          "crafts": [],
+          "pricing": "",
+          "note": ""
+        },
+        "confidence": "exact",
+        "reason": "「高端酒礼盒」命中 酒、礼盒、高端，对上 礼盒类 / 酒类礼盒（14 分）",
+        "label_used": "高端酒礼盒",
+        "score": 14,
+        "alternatives": [
+          "礼盒类 / 其它高端礼盒",
+          "礼盒类 / 月饼礼盒"
+        ]
+      },
+      "source_folder": "彩盒类图片/高端酒礼盒主图",
+      "main_sets": [
+        {
+          "folder": "彩盒类图片/高端酒礼盒主图",
+          "role": "main",
+          "labels": [
+            "高端礼盒",
+            "高端酒礼盒",
+            "彩盒类"
+          ],
+          "images": [
+            {
+              "relative_path": "彩盒类图片/高端酒礼盒主图/2021.11.23高端礼盒01.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 368348,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/高端酒礼盒主图/2021.11.23高端礼盒02.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 395099,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/高端酒礼盒主图/2021.11.23高端礼盒03.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 379263,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/高端酒礼盒主图/2021.11.23高端礼盒04.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 380965,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/高端酒礼盒主图/2021.11.23高端礼盒05.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 194636,
+              "image_format": "JPEG"
+            }
+          ],
+          "notes": [],
+          "sequence": []
+        }
+      ],
+      "detail_groups": [],
+      "notes": [],
+      "questions": [
+        "「高端酒礼盒」没有详情页素材，上架前需要补齐或确认不要详情页。"
+      ],
+      "derived_from": [
+        "彩盒类图片/高端酒礼盒主图"
+      ]
+    },
+    {
+      "key": "彩盒类图片/高端食品和定制主图#9",
+      "display_name": "高端食品",
+      "major": "彩盒类",
+      "match": {
+        "row": {
+          "row_number": 9,
+          "major": "彩盒类",
+          "name": "食品类包装盒",
+          "material": "",
+          "has_insert": "根据需求可配",
+          "minimum_order": 1000,
+          "crafts": [],
+          "pricing": "",
+          "note": ""
+        },
+        "confidence": "exact",
+        "reason": "「食品包装」命中 食品、包装，对上 彩盒类 / 食品类包装盒（14 分）",
+        "label_used": "食品包装",
+        "score": 14,
+        "alternatives": [
+          "彩盒类 / 化妆品类包装盒",
+          "彩盒类 / 电子产品类包装盒"
+        ]
+      },
+      "source_folder": "彩盒类图片/高端食品和定制主图",
+      "main_sets": [
+        {
+          "folder": "彩盒类图片/高端食品和定制主图",
+          "role": "main",
+          "labels": [
+            "食品包装",
+            "高端食品",
+            "彩盒类"
+          ],
+          "images": [
+            {
+              "relative_path": "彩盒类图片/高端食品和定制主图/2021.11.25食品包装定制主图01.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 469046,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/高端食品和定制主图/2021.11.25食品包装定制主图02.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 446791,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/高端食品和定制主图/2021.11.25食品包装定制主图03.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 456609,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/高端食品和定制主图/2021.11.25食品包装定制主图04.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 431254,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "彩盒类图片/高端食品和定制主图/2021.11.25食品包装定制主图05.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 229271,
+              "image_format": "JPEG"
+            }
+          ],
+          "notes": [],
+          "sequence": []
+        }
+      ],
+      "detail_groups": [],
+      "notes": [],
+      "questions": [
+        "「高端食品」没有详情页素材，上架前需要补齐或确认不要详情页。"
+      ],
+      "derived_from": [
+        "彩盒类图片/高端食品和定制主图"
+      ]
+    },
+    {
+      "key": "画册类图片#16",
+      "display_name": "画册类",
+      "major": "画册类",
+      "match": {
+        "row": {
+          "row_number": 16,
+          "major": "画册类",
+          "name": "企业宣传画册",
+          "material": "",
+          "has_insert": "",
+          "minimum_order": 500,
+          "crafts": [],
+          "pricing": "",
+          "note": ""
+        },
+        "confidence": "exact",
+        "reason": "「画册」命中 画册，对上 画册类 / 企业宣传画册（10 分）",
+        "label_used": "画册",
+        "score": 10,
+        "alternatives": []
+      },
+      "source_folder": "画册类图片",
+      "main_sets": [
+        {
+          "folder": "画册类图片/1",
+          "role": "main",
+          "labels": [
+            "画册",
+            "画册类"
+          ],
+          "images": [
+            {
+              "relative_path": "画册类图片/1/画册主图.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 314678,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "画册类图片/1/画册主图02.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 336027,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "画册类图片/1/画册主图03.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 236802,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "画册类图片/1/画册主图04.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 314147,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "画册类图片/1/画册主图05.jpg",
+              "width": 800,
+              "height": 800,
+              "byte_size": 205772,
+              "image_format": "JPEG"
+            }
+          ],
+          "notes": [],
+          "sequence": []
+        }
+      ],
+      "detail_groups": [
+        {
+          "folder": "画册类图片/画册类详情页/images",
+          "role": "detail",
+          "labels": [
+            "画册说明书折页",
+            "images",
+            "画册类"
+          ],
+          "images": [
+            {
+              "relative_path": "画册类图片/画册类详情页/images/画册说明书折页详情页_01.jpg",
+              "width": 750,
+              "height": 750,
+              "byte_size": 449136,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "画册类图片/画册类详情页/images/画册说明书折页详情页_02.jpg",
+              "width": 750,
+              "height": 750,
+              "byte_size": 420836,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "画册类图片/画册类详情页/images/画册说明书折页详情页_03.jpg",
+              "width": 750,
+              "height": 750,
+              "byte_size": 390205,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "画册类图片/画册类详情页/images/画册说明书折页详情页_04.jpg",
+              "width": 750,
+              "height": 750,
+              "byte_size": 444822,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "画册类图片/画册类详情页/images/画册说明书折页详情页_05.jpg",
+              "width": 750,
+              "height": 750,
+              "byte_size": 404604,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "画册类图片/画册类详情页/images/画册说明书折页详情页_06.jpg",
+              "width": 750,
+              "height": 750,
+              "byte_size": 422212,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "画册类图片/画册类详情页/images/画册说明书折页详情页_07.jpg",
+              "width": 750,
+              "height": 750,
+              "byte_size": 470110,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "画册类图片/画册类详情页/images/画册说明书折页详情页_08.jpg",
+              "width": 750,
+              "height": 750,
+              "byte_size": 495693,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "画册类图片/画册类详情页/images/画册说明书折页详情页_09.jpg",
+              "width": 750,
+              "height": 750,
+              "byte_size": 377508,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "画册类图片/画册类详情页/images/画册说明书折页详情页_10.jpg",
+              "width": 750,
+              "height": 750,
+              "byte_size": 602916,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "画册类图片/画册类详情页/images/画册说明书折页详情页_11.jpg",
+              "width": 750,
+              "height": 750,
+              "byte_size": 472821,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "画册类图片/画册类详情页/images/画册说明书折页详情页_12.jpg",
+              "width": 750,
+              "height": 750,
+              "byte_size": 420288,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "画册类图片/画册类详情页/images/画册说明书折页详情页_13.jpg",
+              "width": 750,
+              "height": 750,
+              "byte_size": 455645,
+              "image_format": "JPEG"
+            },
+            {
+              "relative_path": "画册类图片/画册类详情页/images/画册说明书折页详情页_14.jpg",
+              "width": 750,
+              "height": 507,
+              "byte_size": 433876,
+              "image_format": "JPEG"
+            }
+          ],
+          "notes": [],
+          "sequence": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ]
+        }
+      ],
+      "notes": [],
+      "questions": [],
+      "derived_from": [
+        "画册类图片/1"
+      ]
+    }
+  ],
+  "loose_groups": [
+    {
+      "folder": "彩盒类图片/彩盒详情页（使用时需更换产品信息处对应主图）/images",
+      "role": "detail",
+      "labels": [
+        "images",
+        "彩盒",
+        "彩盒类"
+      ],
+      "images": [
+        {
+          "relative_path": "彩盒类图片/彩盒详情页（使用时需更换产品信息处对应主图）/images/2021.11_01.jpg",
+          "width": 750,
+          "height": 750,
+          "byte_size": 482058,
+          "image_format": "JPEG"
+        },
+        {
+          "relative_path": "彩盒类图片/彩盒详情页（使用时需更换产品信息处对应主图）/images/2021.11_02.jpg",
+          "width": 750,
+          "height": 750,
+          "byte_size": 560854,
+          "image_format": "JPEG"
+        },
+        {
+          "relative_path": "彩盒类图片/彩盒详情页（使用时需更换产品信息处对应主图）/images/2021.11_03.jpg",
+          "width": 750,
+          "height": 750,
+          "byte_size": 463197,
+          "image_format": "JPEG"
+        },
+        {
+          "relative_path": "彩盒类图片/彩盒详情页（使用时需更换产品信息处对应主图）/images/2021.11_04.jpg",
+          "width": 750,
+          "height": 750,
+          "byte_size": 463116,
+          "image_format": "JPEG"
+        },
+        {
+          "relative_path": "彩盒类图片/彩盒详情页（使用时需更换产品信息处对应主图）/images/2021.11_05.jpg",
+          "width": 750,
+          "height": 750,
+          "byte_size": 406001,
+          "image_format": "JPEG"
+        },
+        {
+          "relative_path": "彩盒类图片/彩盒详情页（使用时需更换产品信息处对应主图）/images/2021.11_06.jpg",
+          "width": 750,
+          "height": 750,
+          "byte_size": 424531,
+          "image_format": "JPEG"
+        },
+        {
+          "relative_path": "彩盒类图片/彩盒详情页（使用时需更换产品信息处对应主图）/images/2021.11_07.jpg",
+          "width": 750,
+          "height": 750,
+          "byte_size": 473007,
+          "image_format": "JPEG"
+        },
+        {
+          "relative_path": "彩盒类图片/彩盒详情页（使用时需更换产品信息处对应主图）/images/2021.11_08.jpg",
+          "width": 750,
+          "height": 750,
+          "byte_size": 498515,
+          "image_format": "JPEG"
+        },
+        {
+          "relative_path": "彩盒类图片/彩盒详情页（使用时需更换产品信息处对应主图）/images/2021.11_09.jpg",
+          "width": 750,
+          "height": 750,
+          "byte_size": 378887,
+          "image_format": "JPEG"
+        },
+        {
+          "relative_path": "彩盒类图片/彩盒详情页（使用时需更换产品信息处对应主图）/images/2021.11_10.jpg",
+          "width": 750,
+          "height": 750,
+          "byte_size": 605660,
+          "image_format": "JPEG"
+        },
+        {
+          "relative_path": "彩盒类图片/彩盒详情页（使用时需更换产品信息处对应主图）/images/2021.11_11.jpg",
+          "width": 750,
+          "height": 750,
+          "byte_size": 474656,
+          "image_format": "JPEG"
+        },
+        {
+          "relative_path": "彩盒类图片/彩盒详情页（使用时需更换产品信息处对应主图）/images/2021.11_12.jpg",
+          "width": 750,
+          "height": 750,
+          "byte_size": 422388,
+          "image_format": "JPEG"
+        },
+        {
+          "relative_path": "彩盒类图片/彩盒详情页（使用时需更换产品信息处对应主图）/images/2021.11_13.jpg",
+          "width": 750,
+          "height": 750,
+          "byte_size": 458188,
+          "image_format": "JPEG"
+        },
+        {
+          "relative_path": "彩盒类图片/彩盒详情页（使用时需更换产品信息处对应主图）/images/2021.11_14.jpg",
+          "width": 750,
+          "height": 507,
+          "byte_size": 436210,
+          "image_format": "JPEG"
+        }
+      ],
+      "notes": [],
+      "sequence": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    }
+  ],
+  "questions": [
+    "详情页「彩盒类图片/彩盒详情页（使用时需更换产品信息处对应主图）/images」（14 张）不属于任何一个品类 —— 它所在那层的下面有多个品类，路径上看不出是给谁写的。请你指定归属。",
+    "参数表里这些品类在文件夹里没有素材：月饼礼盒、面条礼盒、电子产品类包装盒、产品说明书、彩页（卡）、服装吊牌、单据、不干胶标签。要上这些链接的话，需要先补图或生图。"
+  ],
+  "scanned_files": 152,
+  "skipped_files": []
+}

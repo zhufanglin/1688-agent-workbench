@@ -1,0 +1,14 @@
+{
+  "provider": "openai",
+  "model": "gpt-image-2.5",
+  "size": "1440x3120",
+  "prompt_sha256": "b47a0eb852e2663e21a0df95f94051c93ecf63024d2b6b8e9779f33ebd4fc593",
+  "images": [
+    {
+      "file": "input-0.jpg",
+      "mime": "image/jpeg",
+      "sha256": "9acb58d8bb7b9f9f985ebdd40d2794a94a839e85899deb242ee4f929bdc5bacb"
+    }
+  ],
+  "n": 1
+}

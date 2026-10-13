@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>上架填单示例 · 依据 20260723 素材包</title>
+<style>
+  :root{
+    --bg:#f7f6f3; --panel:#fff; --ink:#26251f; --ink2:#5f5e5a; --line:#e4e2dc;
+    --green:#0f6e56; --green-bg:#eaf5f1; --amber:#854f0b; --amber-bg:#fdf3e3;
+    --red:#a32d2d; --red-bg:#fbeceb; --blue:#185fa5; --blue-bg:#eaf1f9;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font:14px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+  .wrap{max-width:1040px;margin:0 auto;padding:32px 20px 72px}
+  h1{font-size:24px;margin:0 0 6px}
+  .sub{color:var(--ink2);margin:0 0 28px}
+  h2{font-size:18px;margin:36px 0 4px;padding-top:20px;border-top:2px solid var(--ink)}
+  h2 .tag{display:inline-block;background:var(--ink);color:#fff;border-radius:4px;
+    padding:1px 8px;font-size:13px;margin-right:8px;vertical-align:2px}
+  h3{font-size:15px;margin:22px 0 8px}
+  p{margin:6px 0}
+  small{color:var(--ink2)}
+  code{background:#eeede8;border-radius:3px;padding:1px 5px;
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12.5px}
+  table{width:100%;border-collapse:collapse;background:var(--panel);
+    border:1px solid var(--line);border-radius:8px;overflow:hidden;margin:10px 0 4px;font-size:13.5px}
+  th,td{padding:7px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+  th{background:#f0efea;font-weight:600;white-space:nowrap}
+  tr:last-child td{border-bottom:none}
+  td.fill{color:var(--green);font-weight:600}
+  td.na{color:var(--red)}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:12px 0}
+  .note{border-left:3px solid var(--amber);background:var(--amber-bg);
+    padding:10px 14px;border-radius:0 8px 8px 0;margin:12px 0}
+  .good{border-left:3px solid var(--green);background:var(--green-bg);
+    padding:10px 14px;border-radius:0 8px 8px 0;margin:12px 0}
+  .bad{border-left:3px solid var(--red);background:var(--red-bg);
+    padding:10px 14px;border-radius:0 8px 8px 0;margin:12px 0}
+  .steps{counter-reset:s;list-style:none;padding:0;margin:8px 0}
+  .steps li{counter-increment:s;position:relative;padding:0 0 0 30px;margin:7px 0}
+  .steps li::before{content:counter(s);position:absolute;left:0;top:2px;width:20px;height:20px;
+    border-radius:50%;background:var(--ink);color:#fff;font-size:12px;
+    display:grid;place-items:center;font-weight:700}
+  .pill{display:inline-block;background:#eeede8;border-radius:999px;padding:1px 9px;
+    font-size:12px;color:var(--ink2);margin-right:6px}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:760px){.two{grid-template-columns:1fr}}
+  .kbd{font-family:ui-monospace,Menlo,Consolas,monospace;background:var(--blue-bg);
+    color:var(--blue);border-radius:3px;padding:1px 6px;font-size:12.5px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>上架填单示例 —— 依据 <code>20260723包装类图片及基本订制参数</code></h1>
+<p class="sub">把素材包里的真实数据，落到工作台 <b>01 商品资料 / 02 选择任务 / 03 核对与执行</b> 三步上。
+绿色 = 可以直接照抄的值；红色 = 素材包里没有出处，必须由你定。</p>
+
+<h2><span class="tag">先看</span>素材包里到底有什么</h2>
+
+<div class="card">
+  <p><b>152 张图 = 22 套主图 + 3 套详情页</b></p>
+  <table>
+    <tr><th>位置</th><th>张数</th><th>规格</th><th>用途</th></tr>
+    <tr><td>彩盒类图片 / 画册类图片 的 22 个商品文件夹</td><td>110（22×5）</td>
+        <td><b>800×800 · 1:1 · ≤826KB</b></td><td>主图，全部满足平台硬门槛，<b>不用预处理</b></td></tr>
+    <tr><td>彩盒详情页（使用时需更换产品信息处对应主图）/images</td><td>14</td>
+        <td>750×750（末张 750×507）</td><td>详情图，逐屏插入</td></tr>
+    <tr><td>高端礼盒主图/高端礼盒详情页</td><td>14</td><td>同上</td><td>详情图</td></tr>
+    <tr><td>画册类图片/画册类详情页/images</td><td>14</td><td>同上</td><td>详情图</td></tr>
+  </table>
+  <p><small>详情图不适用主图那条「1:1 且 ≥800px」的规则 —— 750px 宽是正常的，别去放大它。</small></p>
+</div>
+
+<h3>参数表原文（含合并单元格的真相）</h3>
+<p>只看逐行会误读：<code>材质</code>、<code>单价</code> 是<b>整列合并</b>的，<code>是否配内托</code> 只覆盖礼盒类和彩盒类。</p>
+<table>
+  <tr><th>列</th><th>真实值</th><th>覆盖范围</th></tr>
+  <tr><td>材质</td><td>根据需求定制</td><td>全表（C3:C26 合并）</td></tr>
+  <tr><td>是否配内托</td><td>根据需求可配</td><td>礼盒类 + 彩盒类；画册类/其它类<b>为空</b></td></tr>
+  <tr><td>工艺</td><td>烫金、烫银、UV、击凹、击凸、压纹、覆膜等</td><td>礼盒类 + 彩盒类 + 画册类</td></tr>
+  <tr><td>单价</td><td class="na">「具体需根据材质、规格、工艺、数量来定价」</td><td>全表（G3:G26 合并）→ <b>参数表通篇没有价格</b></td></tr>
+</table>
+
+<table>
+  <tr><th>大类</th><th>分类包装</th><th>起订量</th></tr>
+  <tr><td>礼盒类</td><td>月饼礼盒 / 茶叶礼盒 / 面条礼盒 / 酒类礼盒 / 其它高端礼盒</td><td class="fill">500</td></tr>
+  <tr><td>彩盒类</td><td>食品类包装盒 / 化妆品类包装盒 / 电子产品类包装盒 / 3C数码类包装盒 / 其它包装彩盒</td><td class="fill">1000</td></tr>
+  <tr><td>画册类</td><td>企业宣传画册 <b>500</b> / 产品说明书 <b>1000</b> / 彩页（卡）<b>1000</b></td><td class="fill">500 或 1000</td></tr>
+  <tr><td>其它类</td><td>服装吊牌 1000 / 单据 <b>500</b> / 不干胶标签 1000</td><td class="fill">500 或 1000</td></tr>
+</table>
+
+<div class="bad">
+  <b>素材覆盖 ≠ 参数表分类。</b> 参数表列了 16 个分类，素材包只够撑 22 套：
+  其它类的 3 个分类（服装吊牌 / 单据 / 不干胶标签）<b>一张图都没有</b>；
+  画册类只有 1 套（<code>画册类图片/1</code>）；
+  礼盒类的月饼 / 茶叶 / 面条礼盒也没有专属素材，只能共用 <code>高端礼盒主图/</code> 或 <code>创意礼盒定制主图/</code>。
+</div>
+
+<h2><span class="tag">01</span>商品资料 —— 用「3C数码彩盒主图 / 1」举例</h2>
+<p>点「展开上传」后从上到下填。这一套材料最全（5 主图 + 共用详情页），拿它跑通，其余 21 套照抄。</p>
+
+<div class="two">
+  <div class="card">
+    <h3>1. 商品照片</h3>
+    <ol class="steps">
+      <li>「选择照片」多选
+        <code>2021.11.22-3c数码盒定制01.jpg</code> ~
+        <code>05.jpg</code>（5 张，<b>按 01→05 的顺序点</b>）</li>
+      <li>依次点每张图，让它变成绿角标 <span class="pill">主图 1</span>…<span class="pill">主图 5</span></li>
+      <li>再「选择照片」补 <code>彩盒详情页…/images/2021.11_01.jpg</code> ~ <code>_14.jpg</code>（14 张）</li>
+      <li>对这 14 张逐个勾「<b>用作详情图</b>」，顺序就是详情页上的版面顺序（01→14）</li>
+    </ol>
+    <p><small>主图位一共只有 5 个；平台弹层单次最多收 4 张，5 张分两批传。
+      一张图只能占一边 —— 既不是主图也不是详情图的，不会进草稿。</small></p>
+  </div>
+
+  <div class="card">
+    <h3>2. 商品资料</h3>
+    <table>
+      <tr><th>界面字段</th><th>本套填什么</th></tr>
+      <tr><td>商品类目（下拉）</td>
+          <td>关键词输 <code>纸盒</code> → 点「查平台类目」→ 在返回的<b>完整路径</b>里选
+              <code>包装 &gt; 纸类包装容器 &gt; 纸盒</code><br>
+              <small>只能从平台查出来的路径里选，不要手打</small></td></tr>
+      <tr><td>商品标题</td>
+          <td class="fill">3C数码包装盒定制 彩盒印刷 免费打样 1000起订<br>
+              <small>也可以用「AI 润色」或「看图帮我填」，AI 只给候选</small></td></tr>
+      <tr><td>商品编号（内部）</td><td class="fill">YC-3C-01</td></tr>
+      <tr><td>店铺名称</td><td class="fill">羊诚印刷制品</td></tr>
+      <tr><td>属性名 / 属性值</td><td class="fill">材质 / 根据需求定制</td></tr>
+      <tr><td>起订量</td><td class="fill">1000 <small>（参数表：彩盒类 = 1000）</small></td></tr>
+      <tr><td>单价（两位小数）</td><td class="na">29.90 <small>← 举个格式例子，参数表没有价</small></td></tr>
+      <tr><td>库存</td><td class="na">10000</td></tr>
+      <tr><td>运费模板 / 发货地 / 发货时效</td>
+          <td>全国包邮模板 / 广东省深圳市 / 48小时发货<br>
+              <small>这三项<b>只做资料留存，不写进草稿</b></small></td></tr>
+      <tr><td>商品描述</td>
+          <td class="fill">纸盒定制，材质按需求定制；工艺可做烫金、烫银、UV、击凹、击凸、压纹、覆膜等。</td></tr>
+    </table>
+    <p><small><b>会真的写进草稿的</b>：标题、主图、详情图、单价/价格阶梯、库存，以及下面第 4 节填了的那几项。
+      <b>只做留存不写草稿的</b>：商品编号、店铺名称、商品描述、运费模板、发货地、发货时效、属性名/属性值 —— 平台的草稿表单上没有对应的位置。</small></p>
+  </div>
+</div>
+
+<div class="card">
+  <h3>3. 平台绑定（可留空）</h3>
+  <p><b>留空就行。</b>留空 = 执行时让执行器自己走「新建商品」，保存那一下平台分配草稿号，再自动记回这条资料任务。
+     <b>不需要先去 1688 手工建一条草稿。</b></p>
+  <p>只有当你要写<b>已有</b>那条草稿时才填编号：打开那条草稿 → 点「读取已打开的草稿」→ 从列表里挑一条。
+     整条网址直接粘进去也行，会把编号和类目编号一起认出来。
+     <b>带 <code>operator=new</code> 的地址是「修改类目」留下的空白表单页，不是能写入的草稿。</b></p>
+</div>
+
+<div class="card">
+  <h3>4. 要写进草稿的字段</h3>
+  <p>纸盒这张表单上是「长(cm) / 宽(cm) / 高(cm) / 重量(g)」四栏，<b>只收正整数</b>（不填就留空，不会替你猜）。</p>
+  <table>
+    <tr><th>字段</th><th>本套示例</th></tr>
+    <tr><td>长(cm) / 宽(cm) / 高(cm) / 重量(g)</td><td class="na">20 / 15 / 8 / 150 <small>← 参数表没给尺寸重量，只能你自己量</small></td></tr>
+    <tr><td>颜色规格 / 高度规格</td><td>留空 —— 这是消费品表单的栏位，在纸盒这张表单上<b>不存在</b>，填了也不写</td></tr>
+  </table>
+</div>
+
+<h2><span class="tag">02</span>选择任务</h2>
+<p>01 提交后会显示「资料任务已建立：<code>&lt;task_id&gt;</code>（校验 VALID）」并自动选中。回到 <b>02 / 选择任务</b>：</p>
+<ul>
+  <li>点刚建的那张卡片（卡片上写着标题、类目、日期）。</li>
+  <li>卡片显示 <b>资料就绪</b> = 可以往下走；显示 <b>资料需补充</b> = 回 01 补，右栏会把缺项列出来。</li>
+  <li>没有 <code>platform_binding</code> 时会提示"执行器取不到草稿编号" —— 这就是上面说的<b>平台绑定留空</b>的正常状态，选「新建一条草稿」即可。</li>
+</ul>
+
+<h2><span class="tag">03</span>核对与执行</h2>
+<div class="card">
+  <table>
+    <tr><th>界面字段</th><th>本套填什么</th></tr>
+    <tr><td>这次写到哪里</td><td>● <b>新建一条草稿</b>（保存时平台分配编号）</td></tr>
+    <tr><td>商品类型</td><td><b>现货</b><br><small>它决定平台渲染哪一套发布表单。选「加工定制」是另一张表单，字段不一样</small></td></tr>
+    <tr><td>类目属性（可留空）</td>
+        <td>选填，只填有依据的。示例：<code>原产国/地区 = 中国</code>、<code>加工定制 = 是</code>
+            <br><small>买家按属性筛选，填了更容易被搜到；这类目全是选填，留空不影响保存</small></td></tr>
+    <tr><td>标题</td><td><b>留空</b> → 用资料里那个标题</td></tr>
+    <tr><td>本次要覆盖的字段</td><td>留空即采用资料值。只有这次要改的才填，例如 <code>单价 = 29.90</code></td></tr>
+    <tr><td>价格阶梯</td>
+        <td class="fill">1000 件 → 5.80；3000 件 → 4.90；5000 件 → 4.20<br>
+            <small><b>纸盒这张表单没有「可售数量」这一栏，价格就是这张阶梯表 —— 不填这里，价格写不进去。</b>
+            「1000 件起、量大价优」就该填在这。档位数量要递增，单价两位小数，半填的档不会被执行。</small></td></tr>
+    <tr><td>买家保障发货时间</td>
+        <td class="na">不选 / 或由你定，例如 <b>7天发货</b>
+            <br><small>11 档：当日发 · 24/48/72小时发货 · 4/5/6/7/10/15/20天发货。
+            这是发布前的必填项（平台原文"第1行的发货时间为必填项"），草稿态不保存、每次重跑都要填。
+            它是对买家的承诺，<b>系统不会替你猜</b>。纸盒要排产，别随手选「当日发」。</small></td></tr>
+    <tr><td>勾选项</td>
+        <td>☑ 执行完成后保存草稿（本流程不会发布商品）<br>
+            ☐ 替换草稿已有的主图 <small>（只在写已有草稿时需要；删除不可撤销）</small><br>
+            ☑ 我已确认：本次只操作草稿，不会点击"我要发布"</td></tr>
+    <tr><td>动作顺序</td><td><b>预演（不打开浏览器）</b> → <b>申请执行（生成确认单）</b> → 核对确认单摘要 → 点执行</td></tr>
+  </table>
+</div>
+
+<div class="good">
+  <b>执行完看什么：</b>状态为「全部通过」= 可执行步骤全过；「部分完成（其余需人工）」= 有 blocked 项要人定；
+  「需要人工接管（请勿重跑）」= 撞到风控或验证码，<b>去浏览器里接手，不要重跑</b>。
+  回执里会列出每一步的实际结果，以及新草稿的编号。
+</div>
+
+<h2><span class="tag">全量</span>22 套的类目、起订量、标题</h2>
+<p>这三列都能从素材包直接算出来，不用自己想。标题来自上架清单 G 列（同品类多套必须差异化，照抄别改成一样的，否则容易被判重复铺货）。</p>
+<table>
+  <tr><th>#</th><th>商品文件夹</th><th>类目</th><th>起订量</th><th>标题</th></tr>
+  <tr><td>1</td><td>彩盒类图片/3C数码彩盒主图/1</td><td>3C数码类包装盒</td><td>1000</td><td>3C数码包装盒定制 彩盒印刷 免费打样 1000起订</td></tr>
+  <tr><td>2</td><td>彩盒类图片/3C数码彩盒主图/2</td><td>3C数码类包装盒</td><td>1000</td><td>数码产品包装盒定制 彩盒印刷 可印LOGO 1000起订</td></tr>
+  <tr><td>3</td><td>彩盒类图片/3C数码彩盒主图/3</td><td>3C数码类包装盒</td><td>1000</td><td>电子产品包装盒定制 彩盒印刷 48小时出样 1000起订</td></tr>
+  <tr><td>4</td><td>彩盒类图片/3C数码彩盒主图/4</td><td>3C数码类包装盒</td><td>1000</td><td>数码配件包装盒定制 彩盒印刷 支持小批量 1000起订</td></tr>
+  <tr><td>5</td><td>彩盒类图片/3C数码彩盒主图/6</td><td>3C数码类包装盒</td><td>1000</td><td>科技感数码包装盒定制 彩盒印刷 源头工厂直供 1000起订</td></tr>
+  <tr><td>6</td><td>彩盒类图片/3C数码彩盒主图/7</td><td>3C数码类包装盒</td><td>1000</td><td>科技感电子产品包装盒定制 彩盒印刷 加急生产 1000起订</td></tr>
+  <tr><td>7</td><td>彩盒类图片/化妆品彩盒主图/1</td><td>化妆品类包装盒</td><td>1000</td><td>化妆品包装盒定制 彩盒印刷 免费设计 1000起订</td></tr>
+  <tr><td>8</td><td>彩盒类图片/食品类包装彩盒/1</td><td>食品类包装盒</td><td>1000</td><td>食品包装盒定制 彩盒印刷 免费寄样 1000起订</td></tr>
+  <tr><td>9</td><td>彩盒类图片/食品类包装彩盒/2</td><td>食品类包装盒</td><td>1000</td><td>食品礼盒包装定制 彩盒印刷 食品级材质 1000起订</td></tr>
+  <tr><td>10</td><td>彩盒类图片/食品类包装彩盒/3</td><td>食品类包装盒</td><td>1000</td><td>茶叶包装盒定制 彩盒印刷 支持定制尺寸 1000起订</td></tr>
+  <tr><td>11</td><td>彩盒类图片/食品类包装彩盒/4</td><td>食品类包装盒</td><td>1000</td><td>食品包装彩盒定制 彩盒印刷 环保材质 1000起订</td></tr>
+  <tr><td>12</td><td>彩盒类图片/食品类包装彩盒/5</td><td>食品类包装盒</td><td>1000</td><td>茶叶礼盒定制 彩盒印刷 可印LOGO 1000起订</td></tr>
+  <tr><td>13</td><td>彩盒类图片/高端礼盒主图/1</td><td>其它高端礼盒</td><td>500</td><td>高端礼盒定制 彩盒印刷 免费打样 500起订</td></tr>
+  <tr><td>14</td><td>彩盒类图片/高端礼盒主图/2</td><td>其它高端礼盒</td><td>500</td><td>礼品包装盒定制 彩盒印刷 烫金烫银 500起订</td></tr>
+  <tr><td>15</td><td>彩盒类图片/高端礼盒主图/3</td><td>其它高端礼盒</td><td>500</td><td>高档礼盒定制 彩盒印刷 特种纸可选 500起订</td></tr>
+  <tr><td>16</td><td>彩盒类图片/高端礼盒主图/4</td><td>其它高端礼盒</td><td>500</td><td>定制礼盒包装 彩盒印刷 内衬可配 500起订</td></tr>
+  <tr><td>17</td><td>彩盒类图片/高端礼盒主图/5</td><td>其它高端礼盒</td><td>500</td><td>商务礼品盒定制 彩盒印刷 源头工厂 500起订</td></tr>
+  <tr><td>18</td><td>彩盒类图片/高端酒礼盒主图</td><td>酒类礼盒</td><td>500</td><td>酒类包装盒定制 彩盒印刷 高端定制 500起订</td></tr>
+  <tr><td>19</td><td>彩盒类图片/高端食品和定制主图</td><td>食品类包装盒</td><td>1000</td><td>食品包装定制 彩盒印刷 源头工厂 免费设计 1000起订</td></tr>
+  <tr><td>20</td><td>彩盒类图片/创意礼盒定制主图</td><td>其它高端礼盒</td><td>500</td><td>创意礼盒定制 彩盒印刷 异形可做 500起订</td></tr>
+  <tr><td>21</td><td>彩盒类图片/其它未分类彩盒图片/圣诞礼物彩盒</td><td>其它高端礼盒</td><td>500</td><td>圣诞礼物包装盒定制 彩盒印刷 节日定制 500起订</td></tr>
+  <tr><td>22</td><td>画册类图片/1</td><td>企业宣传画册</td><td>500</td><td>企业宣传画册印刷 源头工厂 免费设计 500起订</td></tr>
+</table>
+
+<div class="note">
+  <b>第 22 套（画册）暂时上不了。</b>「企业宣传画册」不在平台的「常用类目」里（当前只有
+  其他纸类包装容器 / 纸盒 / 文旅礼品包装纸盒 / 纸袋 / 其他礼品包装），
+  而"搜索选类目"那条路还没接进新建流程 —— 前 21 套能跑通，第 22 套会在申请阶段就被拦下（零副作用，连浏览器都没碰）。
+</div>
+
+<h2><span class="tag">重点</span>素材包给不了的，必须你来定</h2>
+<table>
+  <tr><th>要填的地方</th><th>为什么素材包给不了</th></tr>
+  <tr><td><b>单价 / 价格阶梯</b></td>
+      <td>参数表的单价列整列写的是「具体需根据材质、规格、工艺、数量来定价」——
+          <b>通篇没有数字</b>。价格只能你报</td></tr>
+  <tr><td><b>长 / 宽 / 高 / 重量</b></td>
+      <td>参数表没有尺寸重量列。主图上是设计稿尺寸，不是实物装箱尺寸，不能拿来当件重尺用</td></tr>
+  <tr><td><b>买家保障发货时间</b></td>
+      <td>它是商家的承诺，不是能从素材推导的事实。11 档由你选，系统绝不代填</td></tr>
+  <tr><td><b>发货地址</b></td>
+      <td>记进草稿不落库，重开草稿会回落成"请选择发货地址"，发布前必须补</td></tr>
+  <tr><td><b>首张主图的比例</b></td>
+      <td>本次 22 套全是 800×800（1:1）无需处理；换素材时要你自己确认</td></tr>
+  <tr><td><b>库存</b></td>
+      <td>不是平台必填，但现货不写库存就是空着卖</td></tr>
+</table>
+
+<h2><span class="tag">已验</span>这批素材的真实战绩</h2>
+<div class="good">
+  按这套数据跑批量，<b>21/21 全部 PASSED、已发布 0</b>（草稿真的建出来了，一条都没发布）。
+  执行一次约 150 秒；主图走「包装盒定制新款」相册（默认的「我的相册」已 500/500 满）。
+  <br><br>
+  <b>两个已知道的坑，照着填就能绕开：</b>
+  <br>① 主图顺序：<code>化妆品彩盒主图/1</code> 和 <code>食品类包装彩盒/2</code> 这两个文件夹，
+  按文件名排序与编号顺序<b>不一致</b>（拼成 01→05 会乱），要按清单 E 列的提示手挑。
+  首图决定搜索结果里的展示位。
+  <br>② <code>彩盒详情页（使用时需更换产品信息处对应主图）</code> 这个模板自带提示：
+  用到它的商品，要把模板里"产品信息"那个位置的图换成自己的主图。
+</div>
+
+<p style="margin-top:36px;color:#5f5e5a;font-size:12.5px">
+  数据来源：<code>20260723包装类图片及基本订制参数/包装定制基本参数.xlsx</code>（材质/内托/起订量/工艺）
+  + <code>包装类商品手动上架清单.xlsx</code>（主图顺序/详情页模板/建议标题）
+  + 素材包 152 张图的实测像素与体积。均为只读读取，未修改任何素材。
+</p>
+
+</div>
+</body>
+</html>

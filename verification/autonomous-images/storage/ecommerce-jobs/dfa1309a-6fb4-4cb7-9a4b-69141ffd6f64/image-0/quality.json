@@ -1,0 +1,129 @@
+{
+  "fields": [
+    {
+      "id": "mooncake_main_title",
+      "expected": "中秋花韵月饼",
+      "kind": "overlay",
+      "rect": [
+        203.0,
+        39.0,
+        831.0,
+        148.0
+      ],
+      "observed": "中秋花韵月饼",
+      "confidence": 0.9961068232854208,
+      "status": "matched",
+      "ocr_rows": [
+        {
+          "box": [
+            [
+              204.0,
+              40.0
+            ],
+            [
+              830.0,
+              40.0
+            ],
+            [
+              830.0,
+              147.0
+            ],
+            [
+              204.0,
+              147.0
+            ]
+          ],
+          "text": "中秋花韵月饼",
+          "confidence": 0.9961068232854208
+        }
+      ]
+    },
+    {
+      "id": "mooncake_desc_01",
+      "expected": "油润金黄 花型精致",
+      "kind": "overlay",
+      "rect": [
+        316.0,
+        168.0,
+        712.0,
+        216.0
+      ],
+      "observed": "油润金黄 花型精致",
+      "confidence": 0.9632158345646329,
+      "status": "matched",
+      "ocr_rows": [
+        {
+          "box": [
+            [
+              317.0,
+              169.0
+            ],
+            [
+              711.0,
+              169.0
+            ],
+            [
+              711.0,
+              215.0
+            ],
+            [
+              317.0,
+              215.0
+            ]
+          ],
+          "text": "油润金黄 花型精致",
+          "confidence": 0.9632158345646329
+        }
+      ]
+    }
+  ],
+  "matched_count": 2,
+  "field_count": 2,
+  "unassigned_rows": [],
+  "visual_review_required": true,
+  "scope": "Vision-assigned unique OCR line indices",
+  "matched_ids": [
+    "mooncake_main_title",
+    "mooncake_desc_01"
+  ],
+  "product_status": "consistent",
+  "layout_status": "consistent",
+  "issues": [],
+  "passed": true,
+  "vision_review": {
+    "product_status": "consistent",
+    "layout_status": "consistent",
+    "issues": [],
+    "text": [
+      {
+        "id": "mooncake_main_title",
+        "box": [
+          0.19921875,
+          0.0390625,
+          0.810546875,
+          0.1435546875
+        ],
+        "observed": "中秋花韵月饼",
+        "legible": true,
+        "ocr_indices": [
+          0
+        ]
+      },
+      {
+        "id": "mooncake_desc_01",
+        "box": [
+          0.3095703125,
+          0.1650390625,
+          0.6943359375,
+          0.2099609375
+        ],
+        "observed": "油润金黄 花型精致",
+        "legible": true,
+        "ocr_indices": [
+          1
+        ]
+      }
+    ]
+  },
+  "notice": "自动模型审核与OCR通过不等于真实商品百分百还原或人工验收。"
+}

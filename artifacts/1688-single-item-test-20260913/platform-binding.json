@@ -1,0 +1,51 @@
+{
+  "platform": "1688",
+  "mode": "form_test_only",
+  "product_id": "TEST-FIGURE-001",
+  "store": {
+    "id": null,
+    "name": null,
+    "selection_rule": "用户当前登录并核实的店铺"
+  },
+  "category": {
+    "id": null,
+    "candidate_keywords": [
+      "动漫人偶",
+      "模型摆件"
+    ],
+    "verified": false,
+    "observed_page_id": "122962005",
+    "observed_page_name_path": "玩具公仔、玩偶、娃娃玩偶",
+    "observed_evidence": "执行器在草稿页读取 .module-cat-namer 得到（见 listing-browser-run-evidence.json 的 read_page 步骤）"
+  },
+  "shipping_template": {
+    "id": null,
+    "name": null,
+    "selection_rule": "优先从当前店铺既有模板选择，须核对收费地区及计费方式"
+  },
+  "save_draft_ready": true,
+  "publish_ready": false,
+  "blockers": [
+    "真实店铺名称和ID未核实",
+    "平台叶子类目及发布必填属性未核实（类目属性仍需人工填写）",
+    "发货地址与买家保障发货时间在草稿态不落库，归发布前人工处理",
+    "交易数据为测试值"
+  ],
+  "field_map": {
+    "_note": "人工确认过的平台专属字段。价格与库存从 product.json 的 skus 自动带出，不在这里重复。类目属性、发货地址、发货时间不在可代填范围内。",
+    "_confirmed_at": "2026-09-14",
+    "color_spec": "青绿色",
+    "height_spec": "25cm",
+    "length_cm": 20,
+    "width_cm": 15,
+    "height_cm": 25,
+    "weight_g": 300
+  },
+  "draft": {
+    "id": "6aa66093e4b0b49e2e8873c4",
+    "url": "https://offer-new.1688.com/popular/publish.htm?draftId=6aa66093e4b0b49e2e8873c4",
+    "url_pitfall": "不要用地址栏里带 operator=new 的版本：带上它会渲染「新建商品」的空白表单，即使 URL 里带着 draftId（主图槽位全空、规格为空）。执行器检测到该参数会直接拒绝执行。",
+    "evidence": "用户提供的当前页面URL含draftId；执行器已用 CDP 打开该草稿并完成填写与读回核对（见 listing-browser-run-evidence.json）",
+    "programmatically_verified": true
+  }
+}

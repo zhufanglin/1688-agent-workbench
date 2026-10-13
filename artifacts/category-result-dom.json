@@ -1,0 +1,519 @@
+{
+  "structure": {
+    "tree": [
+      {
+        "depth": 0,
+        "tag": "DIV",
+        "cls": "cat-selection-search",
+        "visible": true,
+        "children": 3,
+        "text": "搜索复制已发布商品草稿箱(7)"
+      },
+      {
+        "depth": 1,
+        "tag": "SPAN",
+        "cls": "next-search next-search-normal next-normal next-medium cat-search",
+        "visible": true,
+        "children": 1,
+        "text": "搜索"
+      },
+      {
+        "depth": 2,
+        "tag": "SPAN",
+        "cls": "next-input-group",
+        "visible": true,
+        "children": 2,
+        "text": "搜索"
+      },
+      {
+        "depth": 3,
+        "tag": "SPAN",
+        "cls": "next-input-group next-search-left",
+        "visible": true,
+        "children": 1,
+        "text": ""
+      },
+      {
+        "depth": 3,
+        "tag": "SPAN",
+        "cls": "next-input-group-addon next-after",
+        "visible": true,
+        "children": 1,
+        "text": "搜索"
+      },
+      {
+        "depth": 1,
+        "tag": "IMG",
+        "cls": "search-icon",
+        "visible": true,
+        "children": 0,
+        "text": ""
+      },
+      {
+        "depth": 1,
+        "tag": "SPAN",
+        "cls": "search-rightText",
+        "visible": true,
+        "children": 2,
+        "text": "复制已发布商品草稿箱(7)"
+      },
+      {
+        "depth": 2,
+        "tag": "BUTTON",
+        "cls": "next-btn next-medium next-btn-normal next-btn-text right-btn",
+        "visible": true,
+        "children": 1,
+        "text": "复制已发布商品"
+      },
+      {
+        "depth": 3,
+        "tag": "SPAN",
+        "cls": "next-btn-helper",
+        "visible": true,
+        "children": 0,
+        "text": "复制已发布商品"
+      },
+      {
+        "depth": 2,
+        "tag": "A",
+        "cls": "",
+        "visible": true,
+        "children": 1,
+        "text": "草稿箱(7)"
+      },
+      {
+        "depth": 0,
+        "tag": "DIV",
+        "cls": "cat-selection-pop",
+        "visible": false,
+        "children": 1,
+        "text": "收纳清洁用具：收纳清洁用具>收纳防尘>纸巾盒、纸巾抽、卷纸器包装：包装>纸类包装容器>纸盒包装>礼品"
+      },
+      {
+        "depth": 1,
+        "tag": "DIV",
+        "cls": "search-select",
+        "visible": true,
+        "children": 5,
+        "text": "收纳清洁用具：收纳清洁用具>收纳防尘>纸巾盒、纸巾抽、卷纸器包装：包装>纸类包装容器>纸盒包装>礼品"
+      },
+      {
+        "depth": 2,
+        "tag": "DIV",
+        "cls": "search-select-row",
+        "visible": true,
+        "children": 2,
+        "text": "收纳清洁用具：收纳清洁用具>收纳防尘>纸巾盒、纸巾抽、卷纸器"
+      },
+      {
+        "depth": 3,
+        "tag": "P",
+        "cls": "",
+        "visible": true,
+        "children": 1,
+        "text": "收纳清洁用具："
+      },
+      {
+        "depth": 3,
+        "tag": "P",
+        "cls": "search-select-item",
+        "visible": true,
+        "children": 1,
+        "text": "收纳清洁用具>收纳防尘>纸巾盒、纸巾抽、卷纸器"
+      },
+      {
+        "depth": 2,
+        "tag": "DIV",
+        "cls": "search-select-row",
+        "visible": true,
+        "children": 5,
+        "text": "包装：包装>纸类包装容器>纸盒包装>礼品包装>文旅礼品包装纸盒包装>物流包装>纸箱包装>物流包装>飞"
+      },
+      {
+        "depth": 3,
+        "tag": "P",
+        "cls": "",
+        "visible": true,
+        "children": 1,
+        "text": "包装："
+      },
+      {
+        "depth": 3,
+        "tag": "P",
+        "cls": "search-select-item",
+        "visible": true,
+        "children": 1,
+        "text": "包装>纸类包装容器>纸盒"
+      },
+      {
+        "depth": 3,
+        "tag": "P",
+        "cls": "search-select-item",
+        "visible": true,
+        "children": 1,
+        "text": "包装>礼品包装>文旅礼品包装纸盒"
+      },
+      {
+        "depth": 3,
+        "tag": "P",
+        "cls": "search-select-item",
+        "visible": true,
+        "children": 1,
+        "text": "包装>物流包装>纸箱"
+      },
+      {
+        "depth": 3,
+        "tag": "P",
+        "cls": "search-select-item",
+        "visible": true,
+        "children": 1,
+        "text": "包装>物流包装>飞机盒"
+      },
+      {
+        "depth": 2,
+        "tag": "DIV",
+        "cls": "search-select-row",
+        "visible": true,
+        "children": 2,
+        "text": "机械及行业设备：机械及行业设备>包装设备>包装成型机>纸盒成型机"
+      },
+      {
+        "depth": 3,
+        "tag": "P",
+        "cls": "",
+        "visible": true,
+        "children": 1,
+        "text": "机械及行业设备："
+      },
+      {
+        "depth": 3,
+        "tag": "P",
+        "cls": "search-select-item",
+        "visible": true,
+        "children": 1,
+        "text": "机械及行业设备>包装设备>包装成型机>纸盒成型机"
+      },
+      {
+        "depth": 2,
+        "tag": "DIV",
+        "cls": "search-select-row",
+        "visible": true,
+        "children": 2,
+        "text": "日用餐厨饮具：日用餐厨饮具>餐具>一次性餐盒"
+      },
+      {
+        "depth": 3,
+        "tag": "P",
+        "cls": "",
+        "visible": true,
+        "children": 1,
+        "text": "日用餐厨饮具："
+      },
+      {
+        "depth": 3,
+        "tag": "P",
+        "cls": "search-select-item",
+        "visible": true,
+        "children": 1,
+        "text": "日用餐厨饮具>餐具>一次性餐盒"
+      },
+      {
+        "depth": 2,
+        "tag": "DIV",
+        "cls": "search-select-row",
+        "visible": true,
+        "children": 2,
+        "text": "办公、文化：办公、文化>婚庆用品>喜糖盒"
+      },
+      {
+        "depth": 3,
+        "tag": "P",
+        "cls": "",
+        "visible": true,
+        "children": 1,
+        "text": "办公、文化："
+      },
+      {
+        "depth": 3,
+        "tag": "P",
+        "cls": "search-select-item",
+        "visible": true,
+        "children": 1,
+        "text": "办公、文化>婚庆用品>喜糖盒"
+      },
+      {
+        "depth": 0,
+        "tag": "DIV",
+        "cls": "publish-history",
+        "visible": true,
+        "children": 1,
+        "text": "常用类目：其他纸类包装容器纸盒文旅礼品包装纸盒纸袋其他礼品包装"
+      },
+      {
+        "depth": 1,
+        "tag": "DIV",
+        "cls": "publish-history-box",
+        "visible": true,
+        "children": 3,
+        "text": "常用类目：其他纸类包装容器纸盒文旅礼品包装纸盒纸袋其他礼品包装"
+      },
+      {
+        "depth": 2,
+        "tag": "SPAN",
+        "cls": "",
+        "visible": true,
+        "children": 0,
+        "text": "常用类目："
+      },
+      {
+        "depth": 2,
+        "tag": "DIV",
+        "cls": "publish-history-container",
+        "visible": true,
+        "children": 1,
+        "text": "其他纸类包装容器纸盒文旅礼品包装纸盒纸袋其他礼品包装"
+      },
+      {
+        "depth": 3,
+        "tag": "DIV",
+        "cls": "publish-history-container-display",
+        "visible": true,
+        "children": 5,
+        "text": "其他纸类包装容器纸盒文旅礼品包装纸盒纸袋其他礼品包装"
+      },
+      {
+        "depth": 2,
+        "tag": "SPAN",
+        "cls": "publish-history-item expand ",
+        "visible": true,
+        "children": 1,
+        "text": ""
+      },
+      {
+        "depth": 0,
+        "tag": "DIV",
+        "cls": "cat-selection-panel",
+        "visible": true,
+        "children": 1,
+        "text": "办公、文化鞋童装内衣服饰配件、饰品玩具女装食品酒水宠物及园艺汽车用品灯饰照明男装电子元器件传媒、广电"
+      },
+      {
+        "depth": 1,
+        "tag": "DIV",
+        "cls": "next-cascader",
+        "visible": true,
+        "children": 1,
+        "text": "办公、文化鞋童装内衣服饰配件、饰品玩具女装食品酒水宠物及园艺汽车用品灯饰照明男装电子元器件传媒、广电"
+      },
+      {
+        "depth": 2,
+        "tag": "DIV",
+        "cls": "next-cascader-inner",
+        "visible": true,
+        "children": 3,
+        "text": "办公、文化鞋童装内衣服饰配件、饰品玩具女装食品酒水宠物及园艺汽车用品灯饰照明男装电子元器件传媒、广电"
+      },
+      {
+        "depth": 3,
+        "tag": "DIV",
+        "cls": "next-cascader-menu-wrapper",
+        "visible": true,
+        "children": 1,
+        "text": "办公、文化鞋童装内衣服饰配件、饰品玩具女装食品酒水宠物及园艺汽车用品灯饰照明男装电子元器件传媒、广电"
+      },
+      {
+        "depth": 3,
+        "tag": "DIV",
+        "cls": "next-cascader-menu-wrapper",
+        "visible": true,
+        "children": 1,
+        "text": "物流包装礼品包装智慧包装胶带食品包装绿色环保包装酒水饮料包装鞋服包装饰品包装美妆日化包装日用包装数码"
+      },
+      {
+        "depth": 3,
+        "tag": "DIV",
+        "cls": "next-cascader-menu-wrapper",
+        "visible": true,
+        "children": 1,
+        "text": "纸筒、纸管纸桶纸盒纸袋纸杯纸浆模塑纸罐纸碗其他纸类包装容器"
+      }
+    ]
+  },
+  "items": [
+    {
+      "tag": "SPAN",
+      "cls": "category-publish-module-wrapper-title-icon",
+      "text": "*",
+      "selected": true,
+      "parent": "category-publish-module-wrapper-title"
+    },
+    {
+      "tag": "A",
+      "cls": "recommand-cat",
+      "text": "其他纸类包装容器",
+      "selected": false,
+      "parent": "publish-history-container-display"
+    },
+    {
+      "tag": "A",
+      "cls": "recommand-cat",
+      "text": "纸盒",
+      "selected": false,
+      "parent": "publish-history-container-display"
+    },
+    {
+      "tag": "A",
+      "cls": "recommand-cat",
+      "text": "文旅礼品包装纸盒",
+      "selected": false,
+      "parent": "publish-history-container-display"
+    },
+    {
+      "tag": "A",
+      "cls": "recommand-cat",
+      "text": "纸袋",
+      "selected": false,
+      "parent": "publish-history-container-display"
+    },
+    {
+      "tag": "A",
+      "cls": "recommand-cat",
+      "text": "其他礼品包装",
+      "selected": false,
+      "parent": "publish-history-container-display"
+    },
+    {
+      "tag": "SPAN",
+      "cls": "next-menu-item-text",
+      "text": "复合包装制品",
+      "selected": false,
+      "parent": "next-menu-item-inner"
+    },
+    {
+      "tag": "SPAN",
+      "cls": "next-menu-item-text",
+      "text": "包装产品代理加盟",
+      "selected": false,
+      "parent": "next-menu-item-inner"
+    },
+    {
+      "tag": "SPAN",
+      "cls": "next-menu-item-text",
+      "text": "复合包装材料",
+      "selected": false,
+      "parent": "next-menu-item-inner"
+    },
+    {
+      "tag": "SPAN",
+      "cls": "next-menu-item-text",
+      "text": "包装印刷加工",
+      "selected": false,
+      "parent": "next-menu-item-inner"
+    },
+    {
+      "tag": "SPAN",
+      "cls": "next-menu-item-text",
+      "text": "包装产品定制",
+      "selected": false,
+      "parent": "next-menu-item-inner"
+    },
+    {
+      "tag": "SPAN",
+      "cls": "next-menu-item-text",
+      "text": "其他用途纸",
+      "selected": false,
+      "parent": "next-menu-item-inner"
+    },
+    {
+      "tag": "SPAN",
+      "cls": "next-menu-item-text",
+      "text": "其他纸业",
+      "selected": false,
+      "parent": "next-menu-item-inner"
+    },
+    {
+      "tag": "SPAN",
+      "cls": "next-menu-item-text",
+      "text": "纸及纸品代理加盟",
+      "selected": false,
+      "parent": "next-menu-item-inner"
+    },
+    {
+      "tag": "SPAN",
+      "cls": "next-menu-item-text",
+      "text": "包装项目合作",
+      "selected": false,
+      "parent": "next-menu-item-inner"
+    },
+    {
+      "tag": "SPAN",
+      "cls": "next-menu-item-text",
+      "text": "纸及纸品项目合作",
+      "selected": false,
+      "parent": "next-menu-item-inner"
+    },
+    {
+      "tag": "SPAN",
+      "cls": "next-menu-item-text",
+      "text": "纸筒、纸管",
+      "selected": false,
+      "parent": "next-menu-item-inner"
+    },
+    {
+      "tag": "SPAN",
+      "cls": "next-menu-item-text",
+      "text": "纸桶",
+      "selected": false,
+      "parent": "next-menu-item-inner"
+    },
+    {
+      "tag": "SPAN",
+      "cls": "next-menu-item-text",
+      "text": "纸盒",
+      "selected": false,
+      "parent": "next-menu-item-inner"
+    },
+    {
+      "tag": "SPAN",
+      "cls": "next-menu-item-text",
+      "text": "纸袋",
+      "selected": false,
+      "parent": "next-menu-item-inner"
+    },
+    {
+      "tag": "SPAN",
+      "cls": "next-menu-item-text",
+      "text": "纸杯",
+      "selected": false,
+      "parent": "next-menu-item-inner"
+    },
+    {
+      "tag": "SPAN",
+      "cls": "next-menu-item-text",
+      "text": "纸浆模塑",
+      "selected": false,
+      "parent": "next-menu-item-inner"
+    },
+    {
+      "tag": "SPAN",
+      "cls": "next-menu-item-text",
+      "text": "纸罐",
+      "selected": false,
+      "parent": "next-menu-item-inner"
+    },
+    {
+      "tag": "SPAN",
+      "cls": "next-menu-item-text",
+      "text": "纸碗",
+      "selected": false,
+      "parent": "next-menu-item-inner"
+    },
+    {
+      "tag": "SPAN",
+      "cls": "next-menu-item-text",
+      "text": "其他纸类包装容器",
+      "selected": false,
+      "parent": "next-menu-item-inner"
+    }
+  ]
+}

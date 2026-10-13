@@ -1,0 +1,82 @@
+{
+    "product_status": "mismatch",
+    "layout_status": "consistent",
+    "issues": [
+        "文案copy_body_1存在错字：实际显示为「整枚囤整饱满，暖金外皮萤润光亮」，与预期「整枚圆整饱满，暖金外皮莹润光亮」不一致",
+        "文案copy_body_3存在错字：实际显示为「周侧花围边，烘烤色泽均匀自然」，与预期「周侧花瓣围边，烘烤色泽均匀自然」相比缺失「瓣」字",
+        "文案copy_body_4存在缺字：实际文字内容缺字，未完整显示预期的「桌台轻置，适配赏月团聚温馨场景」，缺失部分字符",
+        "文案copy_body_5存在多处错字：实际显示为「暖意融融，烘花佳节团圆温围」，与预期「暖意融融，烘托佳节团圆氛围」存在多处用字错误"
+    ],
+    "text": [
+        {
+            "id": "copy_title_1",
+            "box": [107.07, 59.84, 279, 95.21],
+            "observed": "花好月圆",
+            "legible": true,
+            "ocr_indices": [0]
+        },
+        {
+            "id": "copy_body_1",
+            "box": [103.97, 98, 384.83, 379],
+            "observed": "整枚囤整饱满，暖金外皮萤润光亮",
+            "legible": true,
+            "ocr_indices": [1, 2]
+        },
+        {
+            "id": "copy_title_2",
+            "box": [110.17, 828.75, 414.31, 904.23],
+            "observed": "压纹精巧",
+            "legible": true,
+            "ocr_indices": [3]
+        },
+        {
+            "id": "copy_body_2",
+            "box": [103.97, 954.56, 386.38, 1039.48],
+            "observed": "顶面浮雕莲纹，线条清晰层次分明",
+            "legible": true,
+            "ocr_indices": [4, 5]
+        },
+        {
+            "id": "copy_title_3",
+            "box": [108.62, 1431.05, 409.66, 1511.25],
+            "observed": "润亮饼身",
+            "legible": true,
+            "ocr_indices": [6]
+        },
+        {
+            "id": "copy_body_3",
+            "box": [105.52, 1560, 384.83, 1641.77],
+            "observed": "周侧花围边，烘烤色泽均匀自然",
+            "legible": true,
+            "ocr_indices": [7, 8]
+        },
+        {
+            "id": "copy_title_4",
+            "box": [110.17, 2020.77, 409.66, 2096.25],
+            "observed": "相伴闲时",
+            "legible": true,
+            "ocr_indices": [9]
+        },
+        {
+            "id": "copy_body_4",
+            "box": [103.97, 2146.57, 415.86, 2229.92],
+            "observed": "桌台轻置，适配月团聚温馨场景",
+            "legible": true,
+            "ocr_indices": [10, 11]
+        },
+        {
+            "id": "copy_title_5",
+            "box": [107.07, 2608.91, 412.76, 2692.26],
+            "observed": "中秋佳点",
+            "legible": true,
+            "ocr_indices": [12]
+        },
+        {
+            "id": "copy_body_5",
+            "box": [103.97, 2736.29, 414.31, 2821.21],
+            "observed": "暖意融融，烘花佳节团圆温围",
+            "legible": true,
+            "ocr_indices": [14, 15]
+        }
+    ]
+}

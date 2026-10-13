@@ -1,0 +1,208 @@
+{
+  "category": "包装纸类包装容器纸盒修改类目",
+  "count": 20,
+  "items": [
+    {
+      "id": "2176",
+      "label": "品牌",
+      "labelRaw": "品牌",
+      "starText": null,
+      "starClass": null,
+      "classHint": "nak-decorate decorate-cat-prop",
+      "requiredByStar": false,
+      "value": []
+    },
+    {
+      "id": "678",
+      "label": "货号",
+      "labelRaw": "货号",
+      "starText": null,
+      "starClass": null,
+      "classHint": "nak-decorate decorate-cat-prop",
+      "requiredByStar": false,
+      "value": []
+    },
+    {
+      "id": "244",
+      "label": "风格",
+      "labelRaw": "风格",
+      "starText": null,
+      "starClass": null,
+      "classHint": "nak-decorate decorate-cat-prop",
+      "requiredByStar": false,
+      "value": []
+    },
+    {
+      "id": "2360",
+      "label": "用途范围",
+      "labelRaw": "用途范围",
+      "starText": "",
+      "starClass": "nk-icon nk-icon-recom field-name-icon",
+      "classHint": "nak-decorate decorate-cat-prop",
+      "requiredByStar": false,
+      "value": []
+    },
+    {
+      "id": "5870",
+      "label": "是否可印logo",
+      "labelRaw": "是否可印logo",
+      "starText": null,
+      "starClass": null,
+      "classHint": "nak-decorate decorate-cat-prop",
+      "requiredByStar": false,
+      "value": []
+    },
+    {
+      "id": "894",
+      "label": "工艺",
+      "labelRaw": "工艺",
+      "starText": "",
+      "starClass": "nk-icon nk-icon-recom field-name-icon",
+      "classHint": "nak-decorate decorate-cat-prop",
+      "requiredByStar": false,
+      "value": []
+    },
+    {
+      "id": "569",
+      "label": "层数",
+      "labelRaw": "层数",
+      "starText": null,
+      "starClass": null,
+      "classHint": "nak-decorate decorate-cat-prop",
+      "requiredByStar": false,
+      "value": []
+    },
+    {
+      "id": "889",
+      "label": "产地",
+      "labelRaw": "产地",
+      "starText": null,
+      "starClass": null,
+      "classHint": "nak-decorate decorate-cat-prop",
+      "requiredByStar": false,
+      "value": []
+    },
+    {
+      "id": "5871",
+      "label": "纸盒类型",
+      "labelRaw": "纸盒类型",
+      "starText": "",
+      "starClass": "nk-icon nk-icon-recom field-name-icon",
+      "classHint": "nak-decorate decorate-cat-prop",
+      "requiredByStar": false,
+      "value": []
+    },
+    {
+      "id": "991",
+      "label": "内部尺寸",
+      "labelRaw": "内部尺寸",
+      "starText": "",
+      "starClass": "nk-icon nk-icon-recom field-name-icon",
+      "classHint": "nak-decorate decorate-cat-prop",
+      "requiredByStar": false,
+      "value": []
+    },
+    {
+      "id": "5901",
+      "label": "纸张克重",
+      "labelRaw": "纸张克重",
+      "starText": null,
+      "starClass": null,
+      "classHint": "nak-decorate decorate-cat-prop",
+      "requiredByStar": false,
+      "value": []
+    },
+    {
+      "id": "901",
+      "label": "误差",
+      "labelRaw": "误差",
+      "starText": null,
+      "starClass": null,
+      "classHint": "nak-decorate decorate-cat-prop",
+      "requiredByStar": false,
+      "value": []
+    },
+    {
+      "id": "898",
+      "label": "主要下游平台",
+      "labelRaw": "主要下游平台",
+      "starText": null,
+      "starClass": null,
+      "classHint": "nak-decorate decorate-cat-prop",
+      "requiredByStar": false,
+      "value": []
+    },
+    {
+      "id": "900",
+      "label": "是否跨境出口专供货源",
+      "labelRaw": "是否跨境出口专供货源",
+      "starText": null,
+      "starClass": null,
+      "classHint": "nak-decorate decorate-cat-prop",
+      "requiredByStar": false,
+      "value": []
+    },
+    {
+      "id": "899",
+      "label": "主要销售地区",
+      "labelRaw": "主要销售地区",
+      "starText": null,
+      "starClass": null,
+      "classHint": "nak-decorate decorate-cat-prop",
+      "requiredByStar": false,
+      "value": []
+    },
+    {
+      "id": "904",
+      "label": "日生产量",
+      "labelRaw": "日生产量",
+      "starText": null,
+      "starClass": null,
+      "classHint": "nak-decorate decorate-cat-prop",
+      "requiredByStar": false,
+      "value": []
+    },
+    {
+      "id": "897",
+      "label": "自重",
+      "labelRaw": "自重",
+      "starText": null,
+      "starClass": null,
+      "classHint": "nak-decorate decorate-cat-prop",
+      "requiredByStar": false,
+      "value": []
+    },
+    {
+      "id": "54",
+      "label": "外部尺寸",
+      "labelRaw": "外部尺寸",
+      "starText": "",
+      "starClass": "nk-icon nk-icon-recom field-name-icon",
+      "classHint": "nak-decorate decorate-cat-prop",
+      "requiredByStar": false,
+      "value": []
+    },
+    {
+      "id": "909",
+      "label": "有可授权的自有品牌",
+      "labelRaw": "有可授权的自有品牌",
+      "starText": null,
+      "starClass": null,
+      "classHint": "nak-decorate decorate-cat-prop",
+      "requiredByStar": false,
+      "value": []
+    },
+    {
+      "id": "902",
+      "label": "原产国/地区",
+      "labelRaw": "原产国/地区",
+      "starText": null,
+      "starClass": null,
+      "classHint": "nak-decorate decorate-cat-prop",
+      "requiredByStar": false,
+      "value": [
+        "中国"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "arm": "A-current",
+  "skill": null,
+  "image_model": "gpt-image-2.5",
+  "vision_model": "doubao-seed-2-0-lite-260428",
+  "provider": "openai",
+  "source_sha256": "9acb58d8bb7b9f9f985ebdd40d2794a94a839e85899deb242ee4f929bdc5bacb",
+  "max_iterations": 0,
+  "scope": "isolated strategy test, not production integration"
+}

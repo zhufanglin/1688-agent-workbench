@@ -1,0 +1,31 @@
+{
+  "href": "https://www.1688.com/",
+  "title": "阿里1688首页",
+  "inputs": [
+    {
+      "tag": "INPUT",
+      "type": "hidden",
+      "name": "spm",
+      "id": "",
+      "cls": "",
+      "placeholder": ""
+    },
+    {
+      "tag": "INPUT",
+      "type": "file",
+      "name": "",
+      "id": "",
+      "cls": "overlay--ArN7epSI",
+      "placeholder": ""
+    },
+    {
+      "tag": "INPUT",
+      "type": "checkbox",
+      "name": "",
+      "id": "",
+      "cls": "insight-checkbox",
+      "placeholder": ""
+    }
+  ],
+  "shadows": 2514
+}

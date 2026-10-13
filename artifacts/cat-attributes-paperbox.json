@@ -1,0 +1,148 @@
+{
+  "categoryPath": "包装纸类包装容器纸盒修改类目",
+  "items": [
+    {
+      "id": "2176",
+      "name": "品牌",
+      "kind": "input",
+      "required": false,
+      "value": [
+        "abuson/阿布森"
+      ]
+    },
+    {
+      "id": "678",
+      "name": "货号",
+      "kind": "input",
+      "required": false,
+      "value": []
+    },
+    {
+      "id": "244",
+      "name": "风格",
+      "kind": "select",
+      "required": false,
+      "value": []
+    },
+    {
+      "id": "2360",
+      "name": "用途范围",
+      "kind": "select",
+      "required": false,
+      "value": []
+    },
+    {
+      "id": "5870",
+      "name": "是否可印logo",
+      "kind": "select",
+      "required": false,
+      "value": []
+    },
+    {
+      "id": "894",
+      "name": "工艺",
+      "kind": "select",
+      "required": false,
+      "value": []
+    },
+    {
+      "id": "569",
+      "name": "层数",
+      "kind": "input",
+      "required": false,
+      "value": []
+    },
+    {
+      "id": "889",
+      "name": "产地",
+      "kind": "input",
+      "required": false,
+      "value": []
+    },
+    {
+      "id": "5871",
+      "name": "纸盒类型",
+      "kind": "select",
+      "required": false,
+      "value": []
+    },
+    {
+      "id": "991",
+      "name": "内部尺寸",
+      "kind": "input",
+      "required": false,
+      "value": []
+    },
+    {
+      "id": "5901",
+      "name": "纸张克重",
+      "kind": "select",
+      "required": false,
+      "value": []
+    },
+    {
+      "id": "901",
+      "name": "误差",
+      "kind": "input",
+      "required": false,
+      "value": []
+    },
+    {
+      "id": "898",
+      "name": "主要下游平台",
+      "kind": "checkbox",
+      "required": false,
+      "value": []
+    },
+    {
+      "id": "900",
+      "name": "是否跨境出口专供货源",
+      "kind": "select",
+      "required": false,
+      "value": []
+    },
+    {
+      "id": "899",
+      "name": "主要销售地区",
+      "kind": "checkbox",
+      "required": false,
+      "value": []
+    },
+    {
+      "id": "904",
+      "name": "日生产量",
+      "kind": "input",
+      "required": false,
+      "value": []
+    },
+    {
+      "id": "897",
+      "name": "自重",
+      "kind": "input",
+      "required": false,
+      "value": []
+    },
+    {
+      "id": "54",
+      "name": "外部尺寸",
+      "kind": "select",
+      "required": false,
+      "value": []
+    },
+    {
+      "id": "909",
+      "name": "有可授权的自有品牌",
+      "kind": "select",
+      "required": false,
+      "value": []
+    },
+    {
+      "id": "902",
+      "name": "原产国/地区",
+      "kind": "select",
+      "required": false,
+      "value": []
+    }
+  ],
+  "total": 20
+}

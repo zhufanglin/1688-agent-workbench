@@ -1,0 +1,19 @@
+.image25-card.image-result-card { padding: 14px; border-radius: 12px; }
+.image-result-card > strong { display: block; font-size: 14px; }
+.image-generation-progress { width: min(360px, 100%); min-width: min(280px, 100%); margin: 14px 0 10px; }
+.image-generation-track { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 5px; }
+.image-generation-track > span { height: 5px; border-radius: 4px; background: #e8edf8; position: relative; overflow: hidden; }
+.image-generation-track > .is-done { background: #3154dc; }
+.image-generation-track > .is-current { background: #dce5ff; }
+.image-generation-track > .is-current::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, transparent, #3154dc, transparent); animation: image-stage-loading 1.6s ease-in-out infinite; }
+.image-generation-steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 5px; list-style: none; padding: 0; margin: 8px 0 0; font-size: 11px; color: var(--muted); }
+.image-generation-steps li { text-align: center; }
+.image-generation-steps [aria-current='step'] { color: #3154dc; font-weight: 600; }
+.image-result-card .image-generation-detail { margin: 8px 0 0; font-size: 11px; color: var(--muted); }
+@keyframes image-stage-loading { from { transform: translateX(-100%); } to { transform: translateX(100%); } }
+@media (prefers-reduced-motion: reduce) { .image-generation-track > .is-current::after { animation: none; background: #3154dc; opacity: .65; } }
+.image-result-card .image-result-hint { margin: 6px 0 12px; color: var(--muted); font-size: 12px; }
+.image-result-card figure { margin: 12px 0 0; padding-top: 12px; border-top: 1px solid var(--border); }
+.image-result-card figure h4 { margin: 0 0 8px; font-size: 12px; font-weight: 600; }
+.image-result-card figure img { display: block; max-width: 100%; max-height: 480px; object-fit: contain; border-radius: 8px; }
+.image-result-card figure figcaption { margin-top: 6px; font-size: 12px; color: var(--muted); line-height: 1.5; }

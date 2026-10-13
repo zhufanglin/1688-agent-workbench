@@ -1,0 +1,16 @@
+{
+  "day": "2026-09-18",
+  "used_today": 7,
+  "tier": 1,
+  "blocked_pending": false,
+  "blocked_total": 2,
+  "last_blocked_at": "",
+  "last_probe_at": "",
+  "last_probe_kind": "",
+  "recovery_used_today": 0,
+  "history": [
+    {
+      "event": "loads"
+    }
+  ]
+}

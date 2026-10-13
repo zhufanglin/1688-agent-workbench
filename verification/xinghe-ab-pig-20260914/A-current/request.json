@@ -1,0 +1,15 @@
+{
+  "model_id": "configured-default",
+  "request_id": "pig-ab-A-current",
+  "generation_mode": "reference",
+  "reference_file_id": "test-original",
+  "brief": "做一张淘宝商品详情长图",
+  "image_type": "detail",
+  "style": "auto",
+  "confirmed_facts": [],
+  "sku_label": null,
+  "max_iterations": 0,
+  "size": "1440x3120",
+  "configuration_revision": null,
+  "conversation_id": null
+}

@@ -1,0 +1,14 @@
+﻿PID=8024 PPID=24020
+  CMD="C:\Users\30290\Desktop\电商部署\1688-agent-workbench\backend\.venv\Scripts\python.exe" -u "C:\Users\30290\Desktop\电商部署\creative-studio\run.py" --port 8142
+PID=22960 PPID=8024
+  CMD="C:\Users\30290\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\python.exe" -u "C:\Users\30290\Desktop\电商部署\creative-studio\run.py" --port 8142
+PID=32856 PPID=3472
+  CMD=C:\Users\30290\Desktop\电商部署\1688-agent-workbench\backend\.venv\Scripts\python.exe run_workbench.py
+PID=33596 PPID=32856
+  CMD="C:\Users\30290\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\python.exe" run_workbench.py
+---
+8131 owner:
+
+  TCP    127.0.0.1:8131         0.0.0.0:0              LISTENING       33596
+
+

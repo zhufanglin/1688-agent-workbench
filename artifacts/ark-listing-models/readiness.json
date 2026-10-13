@@ -1,0 +1,47 @@
+{
+  "api_key_configured": true,
+  "official_endpoint": true,
+  "executes_model": false,
+  "roles": [
+    {
+      "role": "planner",
+      "model_id": "glm-5-3-flash-260828",
+      "display_name": "GLM-5.3-Flash",
+      "protocol": "chat_completions",
+      "connectivity": "unchecked",
+      "verified_at": null,
+      "last_probe": {
+        "status": "SUCCEEDED",
+        "scope": "synthetic_text_only",
+        "verified_at": "2026-09-13T05:19:21.017662+00:00",
+        "completed_at": "2026-09-13T05:19:21.017662+00:00",
+        "usage": {
+          "input_tokens": 28,
+          "output_tokens": 80,
+          "total_tokens": 108
+        },
+        "latency_ms": 5728
+      }
+    },
+    {
+      "role": "reviewer",
+      "model_id": "deepseek-v4-pro-ga-260813",
+      "display_name": "DeepSeek-V4-Pro正式版",
+      "protocol": "chat_completions",
+      "connectivity": "unchecked",
+      "verified_at": null,
+      "last_probe": {
+        "status": "SUCCEEDED",
+        "scope": "synthetic_text_only",
+        "verified_at": "2026-09-13T05:19:22.599836+00:00",
+        "completed_at": "2026-09-13T05:19:22.599836+00:00",
+        "usage": {
+          "input_tokens": 20,
+          "output_tokens": 2,
+          "total_tokens": 22
+        },
+        "latency_ms": 1542
+      }
+    }
+  ]
+}

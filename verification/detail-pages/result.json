@@ -1,0 +1,17 @@
+{
+  "visual_acceptance": "pending",
+  "date": "2026-09-10",
+  "build": "passed",
+  "review": "3 findings fixed and rechecked",
+  "focused_regression_passed": 37,
+  "new_paid_image_calls": 0,
+  "live_browser": {
+    "preview_height": 3000,
+    "hero": "waiting_confirmation",
+    "preview_width": 1000,
+    "draft_saved": true,
+    "reload_restored": true,
+    "original_reused": "东方树叶"
+  },
+  "detail_tests_final_passed": 4
+}

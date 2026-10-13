@@ -1,0 +1,20 @@
+{
+  "parent": "C:\\Users\\30290\\Desktop\\电商部署\\1688-agent-workbench\\verification\\xinghe-ab-pig-20260914\\B-xinghe",
+  "skill": {
+    "name": "xinghe-ecommerce-detail-ark",
+    "version": "ark-planning-v1",
+    "content_sha256": "5fa52e53761cb24f341bf9210d68d3df4d3794aef0d1f62aa8f21298070701ca"
+  },
+  "image_model": "gpt-image-2.5",
+  "max_corrections": 1,
+  "references": [
+    {
+      "path": "C:\\Users\\30290\\Desktop\\电商部署\\1688-agent-workbench\\verification\\xinghe-ab-pig-20260914\\B-xinghe\\result.png",
+      "sha256": "44348920e1ea4d05e77d177e7254bf8cde0dcbd89bbfd8d03bdcb652c83da026"
+    },
+    {
+      "path": "C:\\Users\\30290\\Desktop\\电商部署\\1688-agent-workbench\\verification\\xinghe-ab-pig-20260914\\B-xinghe\\original.jpg",
+      "sha256": "9acb58d8bb7b9f9f985ebdd40d2794a94a839e85899deb242ee4f929bdc5bacb"
+    }
+  ]
+}

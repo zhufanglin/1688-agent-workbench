@@ -1,0 +1,4 @@
+interface:
+  display_name: "星河场景图生成4.0 · 方舟版"
+  short_description: "保留原版商品视觉设计规则，接入项目火山方舟与人工审批的适配副本"
+  default_prompt: "Use $xinghe-scene-image-generator-ark for this product image task through the project Ark approval workflow."

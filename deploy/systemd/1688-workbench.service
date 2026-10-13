@@ -1,0 +1,47 @@
+[Unit]
+Description=1688 agent workbench (FastAPI + 受控浏览器执行器)
+# 说明文档在仓库里：deploy/README-部署.md
+# **不要写成 `Documentation=file:///…README-部署.md`** —— 文件名带中文，
+# systemd 会判为 "Invalid URL, ignoring" 并持续刷 journal（实测）。
+After=network-online.target
+Wants=network-online.target
+# 反复起不来时别无限重启刷日志。
+# 注意这两个键属于 [Unit] 段 —— 写进 [Service] 会被 systemd 忽略并打警告，
+# 表现成"配了限流但根本没生效"。
+StartLimitIntervalSec=300
+StartLimitBurst=10
+
+[Service]
+Type=simple
+User=1688agent
+Group=1688agent
+WorkingDirectory=/opt/1688-agent/backend
+
+# 配置从 backend/.env 读（Settings 的 env_file 是相对工作目录的路径，
+# 所以 WorkingDirectory 必须是 backend/ —— 别改成仓库根目录）。
+Environment=PYTHONUNBUFFERED=1
+Environment=PYTHONIOENCODING=utf-8
+
+# 只监听回环，前面挂 nginx 做 HTTPS。
+# 想临时直连排查就改这里，但别长期对公网绑 0.0.0.0。
+Environment=WORKBENCH_HOST=127.0.0.1
+Environment=WORKBENCH_PORT=8131
+
+ExecStartPre=/opt/1688-agent/backend/.venv/bin/python /opt/1688-agent/deploy/run_server.py --check
+ExecStart=/opt/1688-agent/backend/.venv/bin/python /opt/1688-agent/deploy/run_server.py
+
+Restart=always
+RestartSec=3
+# 反复起不来时别无限重启刷日志
+
+# 上传/生成的图片都在 data 里，给足写空间；顺便和 systemd 的沙箱隔开
+ReadWritePaths=/opt/1688-agent/backend/data /opt/1688-agent/backend/.env
+NoNewPrivileges=true
+PrivateTmp=true
+
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=1688-workbench
+
+[Install]
+WantedBy=multi-user.target

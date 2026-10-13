@@ -1,0 +1,58 @@
+[
+  {
+    "id": "user-a4d399ad1510496cacd0dcc4b0804cd8",
+    "name": "初音玩偶 · 细节特写",
+    "subtitle": "微距细节",
+    "image": "examples/user-8ea9c235094640e58566053dece65176.png",
+    "template_id": "detail-macro",
+    "skill_id": "main-image",
+    "asset_type": "detail",
+    "size": "1440x3120",
+    "model_id": "image25",
+    "brief": "一张初音未来玩偶商品图",
+    "source_job_id": "a4d399ad1510496cacd0dcc4b0804cd8",
+    "source_output_id": "8ea9c235094640e58566053dece65176"
+  },
+  {
+    "id": "user-a5c0967d15d541b9964cc0c551d2cd97",
+    "name": "初音玩偶 · 萌趣海报",
+    "subtitle": "商品海报",
+    "image": "examples/user-89a319b9f31c4f919c3ae380735cfd44.jpg",
+    "template_id": "poster-banner",
+    "skill_id": "ad-creative",
+    "asset_type": "hero",
+    "size": "1440x3120",
+    "model_id": "seedream-5-lite",
+    "brief": "一张初音未来玩偶商品图",
+    "source_job_id": "a5c0967d15d541b9964cc0c551d2cd97",
+    "source_output_id": "89a319b9f31c4f919c3ae380735cfd44"
+  },
+  {
+    "id": "user-7996bdb18a2143f1b0bc10254c2f0b56",
+    "name": "软乎乎的小猪日常",
+    "subtitle": "社媒封面",
+    "image": "examples/user-49603fbfe13a4c61b3f6b8e0cc87631f.jpg",
+    "template_id": "social-media",
+    "skill_id": "social-post",
+    "asset_type": "single",
+    "size": "2048x2048",
+    "model_id": "seedream-5-lite",
+    "brief": "做一张小红书作品封面商品图",
+    "source_job_id": "7996bdb18a2143f1b0bc10254c2f0b56",
+    "source_output_id": "49603fbfe13a4c61b3f6b8e0cc87631f"
+  },
+  {
+    "id": "user-a0f0d10678624489b558d2bd3368d1b0",
+    "name": "茶饮 · 清透质感",
+    "subtitle": "创意商品图",
+    "image": "examples/user-20b26bcda2014d87857a0faf7b1df0c1.jpg",
+    "template_id": "creative-concept",
+    "skill_id": "detail-page",
+    "asset_type": "feature",
+    "size": "1440x3120",
+    "model_id": "seedream-5-lite",
+    "brief": "做一张京东商品图",
+    "source_job_id": "a0f0d10678624489b558d2bd3368d1b0",
+    "source_output_id": "20b26bcda2014d87857a0faf7b1df0c1"
+  }
+]

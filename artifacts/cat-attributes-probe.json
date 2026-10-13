@@ -1,0 +1,15 @@
+{
+  "categoryPath": "玩具公仔、玩偶、娃娃玩偶修改类目",
+  "items": [
+    {
+      "label": "*材质",
+      "required": true,
+      "values": [
+        "PVC"
+      ],
+      "control": "select"
+    }
+  ],
+  "labelCount": 1,
+  "error": null
+}

@@ -1,0 +1,11 @@
+{
+  "task_id": "eb56dcf8e11068af8c9e0cb97e260a6d2d810822abf554bc20e79d4f4c7537ea",
+  "mode": "offline_only",
+  "issues": [
+    "media[0]: 图片不存在、损坏或无法安全读取"
+  ],
+  "store_connected": false,
+  "browser_executed": false,
+  "published": false,
+  "status": "BLOCKED"
+}

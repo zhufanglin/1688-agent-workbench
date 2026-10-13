@@ -1,0 +1,94 @@
+{
+  "task_id": "ccddca8e-7efa-576a-9e12-f061fdaa2fb8",
+  "status": "completed",
+  "elapsed_seconds": 82.25,
+  "model": "doubao-seedream-5-0-260128",
+  "requested_size": "1440x3120",
+  "reference_images": 2,
+  "recorded_image_calls": 1,
+  "actual_cost_cny": null,
+  "cost_note": "接口未返回实际结算费用；以服务商账单为准",
+  "outputs": [
+    {
+      "path": "C:\\Users\\30290\\Desktop\\电商部署\\1688-agent-workbench\\verification\\detail-pages\\umbrella-long-v3.jpg",
+      "dimensions": [
+        1440,
+        3120
+      ],
+      "latency_ms": 64145,
+      "usage": {
+        "input_tokens": null,
+        "input_tokens_details": null,
+        "output_tokens": 17550,
+        "total_tokens": 17550,
+        "output_tokens_details": null,
+        "generated_images": 1,
+        "visual_quality": {
+          "status": "reviewed",
+          "plan": {
+            "output_text": "{\"identity_rules\":\"商品为收拢状态的折叠伞，可见部分包括银灰伞布、黑色伞内层、银灰色束带、深棕黑色伞柄、顶部圆形按键（含上下三角图案）、黑色腕绳，不可见撑开结构，仅保留实拍的收拢形态细节，去除手部、杂物等无关元素，确保所有商品细节符合真实实拍状态，不添加、修改或补全不可见结构\",\"art_direction\":\"1440×3120电商长图，分四个自然过渡区域：首屏（约32%）为雨后城市街角场景，湿路面映暖橱窗灯光，远景柔焦蓝灰街道，右侧前景为置于深色路沿的完整收拢折叠伞（银灰布面侧逆光），左侧预留标题区（对应指定文案title与intro），背景自然延伸无空白面板；中段（约20%）为伞柄近景，构图偏左，清晰呈现黑色按键与腕绳，右侧搭配呼应首屏城市光影的柔焦暗部，预留伞柄相关文案（details、details-copy）；下段（约20%）为银灰伞布与束带的特写，从右侧入镜呈现真实褶皱与黑色内层，背景为暖米白窗边柔光，预留收拢状态相关文案（close、close-copy）；收束段（约28%）为温暖玄关窗边场景，收拢伞置于桌面，窗外为模糊雨后街景，产品较首屏缩小形成前后层次，右侧预留收尾文案（scene、summary）；整体配色为深蓝灰、银灰、暖米白及少量琥珀灯光，无白底目录、等高分段或相同矩形框，以自然光影过渡区域，严格遵循指定文案区域位置与规范，不添加营销类文字或参数\"}",
+            "model": "doubao-seed-2-0-mini-260428",
+            "response_id": "resp_0217890446900851671218e8484143d9389dc42eb9b9f1feaca87",
+            "latency_ms": 10373,
+            "usage": {
+              "input_tokens": 4777,
+              "input_tokens_details": {
+                "cache_write_tokens": null,
+                "cached_tokens": 0
+              },
+              "output_tokens": 379,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 5156,
+              "compute_units": null
+            },
+            "actual_cost_cny": null
+          },
+          "review": {
+            "output_text": "{\"product_status\":\"mismatch\",\"issues\":[\"1. 长图中中间左侧的伞柄按钮图案与原图不符：原图按钮为带斜杠的圆形（禁止/关闭类图案），中间左侧伞柄按钮为三角形内带横线的图案，存在明显修改；2. 长图中多出现未在原图出现的多余伞：中间右侧空白区域无伞，不符合要求，且图中存在与原图伞结构、形态不符的改动，如收拢形态的细节、部件位置，其中一把伞的内层结构也被错误修改，与原图银灰伞布、黑色伞内层的结构细节不一致。\"],\"protected_boxes\":[{\"box\":[0.505,0.175,0.765,0.365]},{\"box\":[0.045,0.405,0.365,0.665]},{\"box\":[0.595,0.745,0.775,0.985]}],\"text_boxes\":[{\"id\":\"title\",\"box\":[0.07,0.08,0.48,0.17]},{\"id\":\"intro\",\"box\":[0.07,0.19,0.49,0.25]},{\"id\":\"details\",\"box\":[0.53,0.32,0.94,0.38]},{\"id\":\"details-copy\",\"box\":[0.53,0.4,0.94,0.45]},{\"id\":\"close\",\"box\":[0.07,0.49,0.46,0.54]},{\"id\":\"close-copy\",\"box\":[0.07,0.56,0.46,0.61]},{\"id\":\"scene\",\"box\":[0.07,0.68,0.49,0.74]},{\"id\":\"summary\",\"box\":[0.5,0.85,0.94,0.92]}]}",
+            "model": "doubao-seed-2-0-mini-260428",
+            "response_id": "resp_0217890447622851671218e8484143d9389dc42eb9b9f1f917420",
+            "latency_ms": 5526,
+            "usage": {
+              "input_tokens": 3296,
+              "input_tokens_details": {
+                "cache_write_tokens": null,
+                "cached_tokens": 0
+              },
+              "output_tokens": 444,
+              "output_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "total_tokens": 3740,
+              "compute_units": null
+            },
+            "actual_cost_cny": null
+          },
+          "product_status": "mismatch",
+          "issues": [
+            "1. 长图中中间左侧的伞柄按钮图案与原图不符：原图按钮为带斜杠的圆形（禁止/关闭类图案），中间左侧伞柄按钮为三角形内带横线的图案，存在明显修改；2. 长图中多出现未在原图出现的多余伞：中间右侧空白区域无伞，不符合要求，且图中存在与原图伞结构、形态不符的改动，如收拢形态的细节、部件位置，其中一把伞的内层结构也被错误修改，与原图银灰伞布、黑色伞内层的结构细节不一致。"
+          ],
+          "error": "商品或排版审核未通过，原图已保留；不自动重新生成"
+        },
+        "text_quality": {
+          "status": "needs_review",
+          "packaging_status": "unverified",
+          "regions": [],
+          "product_review": {
+            "status": "reviewed",
+            "product_status": "mismatch",
+            "issues": [
+              "1. 长图中中间左侧的伞柄按钮图案与原图不符：原图按钮为带斜杠的圆形（禁止/关闭类图案），中间左侧伞柄按钮为三角形内带横线的图案，存在明显修改；2. 长图中多出现未在原图出现的多余伞：中间右侧空白区域无伞，不符合要求，且图中存在与原图伞结构、形态不符的改动，如收拢形态的细节、部件位置，其中一把伞的内层结构也被错误修改，与原图银灰伞布、黑色伞内层的结构细节不一致。"
+            ],
+            "error": "商品或排版审核未通过，原图已保留；不自动重新生成"
+          },
+          "layout": {
+            "status": "needs_review",
+            "error": "商品或排版审核未通过，原图已保留；不自动重新生成"
+          }
+        }
+      }
+    }
+  ]
+}

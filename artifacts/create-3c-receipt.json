@@ -1,0 +1,231 @@
+{
+  "run_id": "c33de408-b0e7-4ee1-b5fc-44e3b2a2d400",
+  "request_id": "create-3c-0915-181554",
+  "task_id": null,
+  "driver": "cdp",
+  "status": "FAILED",
+  "mode": "browser",
+  "draft_id": "",
+  "category_id": null,
+  "confirmation_id": "47b0a868-a410-49c3-b77e-3a3d5c3fa4f3",
+  "title_readback": null,
+  "replaced_main_image_url": null,
+  "browser_executed": false,
+  "platform_saved": false,
+  "published": false,
+  "publish_requested": false,
+  "steps": [
+    {
+      "name": "create_draft",
+      "label": "新建草稿",
+      "status": "blocked",
+      "detail": "未预期的执行错误：Runtime.evaluate 超时（20.0s）"
+    },
+    {
+      "name": "read_page",
+      "label": "读取发布页",
+      "status": "blocked",
+      "detail": "未预期的执行错误：Runtime.evaluate 超时（20.0s）"
+    },
+    {
+      "name": "title",
+      "label": "填写标题并读回",
+      "status": "blocked",
+      "detail": "未预期的执行错误：Runtime.evaluate 超时（20.0s）"
+    },
+    {
+      "name": "main_image",
+      "label": "上传主图",
+      "status": "blocked",
+      "detail": "未预期的执行错误：Runtime.evaluate 超时（20.0s）"
+    },
+    {
+      "name": "detail_image",
+      "label": "上传详情图",
+      "status": "blocked",
+      "detail": "未预期的执行错误：Runtime.evaluate 超时（20.0s）"
+    },
+    {
+      "name": "category_attributes",
+      "label": "核对类目属性",
+      "status": "blocked",
+      "detail": "未预期的执行错误：Runtime.evaluate 超时（20.0s）"
+    },
+    {
+      "name": "single_sku",
+      "label": "填写单个SKU",
+      "status": "blocked",
+      "detail": "未预期的执行错误：Runtime.evaluate 超时（20.0s）"
+    },
+    {
+      "name": "dimensions",
+      "label": "填写件重尺",
+      "status": "blocked",
+      "detail": "未预期的执行错误：Runtime.evaluate 超时（20.0s）"
+    },
+    {
+      "name": "compare",
+      "label": "逐项比对",
+      "status": "blocked",
+      "detail": "未预期的执行错误：Runtime.evaluate 超时（20.0s）"
+    },
+    {
+      "name": "save_draft",
+      "label": "保存草稿",
+      "status": "blocked",
+      "detail": "未预期的执行错误：Runtime.evaluate 超时（20.0s）"
+    }
+  ],
+  "evidence": [],
+  "plan": {
+    "draft_id": "",
+    "category_id": null,
+    "category_name": "包装 > 纸类包装容器 > 纸盒",
+    "create_draft": true,
+    "platform_category": "包装 > 纸类包装容器 > 纸盒",
+    "product_type": "现货",
+    "title": "3C数码包装盒定制 彩盒印刷 源头工厂 免费设计 1000起订",
+    "main_images": [
+      {
+        "path": "/opt/20260723包装类图片及基本订制参数/彩盒类图片/3C数码彩盒主图/1/2021.11.22-3c数码盒定制01.jpg",
+        "sha256": null
+      },
+      {
+        "path": "/opt/20260723包装类图片及基本订制参数/彩盒类图片/3C数码彩盒主图/1/2021.11.22-3c数码盒定制02.jpg",
+        "sha256": null
+      },
+      {
+        "path": "/opt/20260723包装类图片及基本订制参数/彩盒类图片/3C数码彩盒主图/1/2021.11.22-3c数码盒定制03.jpg",
+        "sha256": null
+      },
+      {
+        "path": "/opt/20260723包装类图片及基本订制参数/彩盒类图片/3C数码彩盒主图/1/2021.11.22-3c数码盒定制04.jpg",
+        "sha256": null
+      },
+      {
+        "path": "/opt/20260723包装类图片及基本订制参数/彩盒类图片/3C数码彩盒主图/1/2021.11.22-3c数码盒定制05.jpg",
+        "sha256": null
+      }
+    ],
+    "main_images_dropped": 0,
+    "media_not_written": [],
+    "detail_images": [],
+    "detail_image_mode": "keep",
+    "category_attributes": [
+      {
+        "id": "902",
+        "name": "原产国/地区",
+        "value": "中国",
+        "options_known": true,
+        "free_input": false
+      }
+    ],
+    "category_template": {
+      "file": "paper-box.json",
+      "category_path": [
+        "包装",
+        "纸类包装容器",
+        "纸盒"
+      ],
+      "attribute_count": 20
+    },
+    "material_verified": false,
+    "mapping": {
+      "price": "9999.00",
+      "stock": 1000,
+      "price_tiers": [
+        {
+          "quantity": 1000,
+          "price": "9999.00"
+        },
+        {
+          "quantity": 5000,
+          "price": "8888.00"
+        }
+      ],
+      "length_cm": 20,
+      "width_cm": 15,
+      "height_cm": 8,
+      "weight_g": 120
+    },
+    "mapping_from_material": [],
+    "mapping_overridden": [
+      "height_cm",
+      "length_cm",
+      "price",
+      "price_tiers",
+      "stock",
+      "weight_g",
+      "width_cm"
+    ],
+    "mapping_notes": [],
+    "steps": [
+      "create_draft",
+      "read_page",
+      "title",
+      "main_image",
+      "detail_image",
+      "category_attributes",
+      "single_sku",
+      "dimensions",
+      "compare",
+      "save_draft"
+    ],
+    "save_draft": true,
+    "publish": false,
+    "main_image_mode": "keep",
+    "replaces_main_image": false,
+    "blocked_reasons": []
+  },
+  "blocked_reasons": [],
+  "red_lines": {
+    "publish": "默认不发布：发布是单独开关，要显式打开并单独确认，且进内容指纹；表单有一步没通过就不发",
+    "price_source": "价格与库存必须由调用方显式提供，不从模型猜测",
+    "category_attributes": "平台类目属性、发货地址、发货时间不由执行器决定",
+    "detail_images": "详情图只按资料插入，不删除也不清空草稿已有的详情内容",
+    "draft_only": "只操作草稿；保存草稿需要显式确认不发布",
+    "reload_before_run": "写已有草稿前会重新加载草稿页，这一页上未保存的手工改动会丢失（新建草稿不受影响）",
+    "create_draft": "新建草稿只走 1688 自己的类目选择页，必须指明平台类目与商品类型；不复制、不克隆已有商品"
+  },
+  "manual_checklist": [
+    {
+      "key": "send_address",
+      "label": "发货地址",
+      "reason": "1688 草稿态不保存该字段，重开草稿会回到“请选择发货地址”",
+      "required_before_publish": true,
+      "state": "not_reported_now",
+      "detail": null,
+      "page_signal": null
+    },
+    {
+      "key": "buyer_protection_delivery_time",
+      "label": "买家保障发货时间",
+      "reason": "发布前必填（平台原文：第1行的发货时间为必填项）；1688 草稿态不保存该字段，保存后重开仍为空。它是对买家的承诺，不由执行器替你决定 —— 可选值（实测读出）：当日发 / 24小时发货 / 48小时发货 / 72小时发货 / 4天发货 / 5天发货 / 6天发货 / 7天发货 / 10天发货 / 15天发货 / 20天发货",
+      "required_before_publish": true,
+      "state": "not_reported_now",
+      "detail": null,
+      "page_signal": null
+    },
+    {
+      "key": "category_attributes",
+      "label": "类目属性",
+      "reason": "属性参与搜索召回（买家按属性筛选时能否搜到你）；计划里给了值就自动填，没给就人工补",
+      "required_before_publish": true,
+      "state": "executor_blocked",
+      "detail": "未预期的执行错误：Runtime.evaluate 超时（20.0s）",
+      "page_signal": null
+    },
+    {
+      "key": "primary_image_ratio",
+      "label": "首张主图比例",
+      "reason": "非 1:1 的主图会被平台前端校验拦截保存",
+      "required_before_publish": true,
+      "state": "executor_blocked",
+      "detail": "未预期的执行错误：Runtime.evaluate 超时（20.0s）",
+      "page_signal": null
+    }
+  ],
+  "publish_ready": false,
+  "publish_note": "默认只写草稿。开启发布后会点击平台底部的「同意协议条款，我要发布」——那是不可逆动作，而且发布前请逐项清理下面的人工清单，不要只依赖草稿页是否报错。",
+  "message": "执行中止：未预期的执行错误：Runtime.evaluate 超时（20.0s）"
+}

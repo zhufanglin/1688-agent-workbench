@@ -1,0 +1,275 @@
+======================================================================
+候选： https://offer-new.1688.com/select.htm
+{
+  "url": "https://offer-new.1688.com/select.htm",
+  "title": "选择商品类目 - 卖家工作台",
+  "common_cats": true,
+  "has_confirm": true,
+  "body": "1688商家工作台 1688首页 买家中心 商家客户端 羊诚印刷制品 类目发品 * 选择商品类型 现货 加工定制 * 选择商品类目 搜索 复制已发布商品草稿箱(2) 常用类目： 其他纸类包装容器纸盒文旅礼品包装纸盒纸袋其他礼品包装 办公、文化 鞋 童装 内衣 服饰配件、饰品 玩具 女装 食品酒水 宠物及园艺 汽车用品 灯饰照明 男装 电子元器件 传媒、广电 安全、防护 包装 数码、电脑 电工电气 纺织、皮革 箱包皮具 机械及行业设备 五金、工具 化工 橡塑 建材 环保 仪器仪表 居家日用品 日用餐厨饮具 收纳清洁用具 家纺家饰 美容护肤/彩妆 家用电器 家装建材 交通运输 能源 农业 汽摩及配",
+  "items": [
+    {
+      "text": "1688商家工作台",
+      "tag": "div",
+      "cls": "logo",
+      "x": 101,
+      "y": 32
+    },
+    {
+      "text": "1688商家工作台",
+      "tag": "a",
+      "cls": "",
+      "x": 101,
+      "y": 32
+    },
+    {
+      "text": "1688首页",
+      "tag": "a",
+      "cls": "",
+      "x": 832,
+      "y": 32
+    },
+    {
+      "text": "买家中心",
+      "tag": "a",
+      "cls": "",
+      "x": 901,
+      "y": 32
+    },
+    {
+      "text": "商家客户端",
+      "tag": "a",
+      "cls": "",
+      "x": 975,
+      "y": 32
+    },
+    {
+      "text": "羊诚印刷制品",
+      "tag": "a",
+      "cls": "home-link",
+      "x": 1096,
+      "y": 32
+    },
+    {
+      "text": "类目发品",
+      "tag": "span",
+      "cls": "scene-tab__text",
+      "x": 595,
+      "y": 121
+    },
+    {
+      "text": "*",
+      "tag": "span",
+      "cls": "category-publish-module-wrappe",
+      "x": 60,
+      "y": 190
+    },
+    {
+      "text": "现货加工定制",
+      "tag": "div",
+      "cls": "publish-type",
+      "x": 595,
+      "y": 227
+    },
+    {
+      "text": "现货加工定制",
+      "tag": "div",
+      "cls": "publish-type-content",
+      "x": 595,
+      "y": 227
+    },
+    {
+      "text": "现货加工定制",
+      "tag": "div",
+      "cls": "ant-radio-group ant-radio-grou",
+      "x": 148,
+      "y": 227
+    },
+    {
+      "text": "现货",
+      "tag": "span",
+      "cls": "",
+      "x": 104,
+      "y": 227
+    },
+    {
+      "text": "加工定制",
+      "tag": "span",
+      "cls": "",
+      "x": 186,
+      "y": 227
+    },
+    {
+      "text": "*",
+      "tag": "span",
+      "cls": "category-publish-module-wrappe",
+      "x": 60,
+      "y": 267
+    },
+    {
+      "text": "搜索",
+      "tag": "span",
+      "cls": "next-search next-search-normal",
+      "x": 337,
+      "y": 307
+    },
+    {
+      "text": "搜索",
+      "tag": "span",
+      "cls": "next-input-group",
+      "x": 337,
+      "y": 307
+    },
+    {
+      "text": "搜索",
+      "tag": "span",
+      "cls": "next-input-group-addon next-af",
+      "x": 573,
+      "y": 307
+    },
+    {
+      "text": "搜索",
+      "tag": "span",
+      "cls": "next-search-btn-text",
+      "x": 581,
+      "y": 307
+    },
+    {
+      "text": "复制已发布商品",
+      "tag": "span
+======================================================================
+候选： https://offer-new.1688.com/select.htm?operator=new&contextPath=%2Fpopular
+{
+  "url": "https://offer-new.1688.com/select.htm?operator=new&contextPath=%2Fpopular",
+  "title": "选择商品类目 - 卖家工作台",
+  "common_cats": true,
+  "has_confirm": true,
+  "body": "1688商家工作台 1688首页 买家中心 商家客户端 羊诚印刷制品 类目发品 * 选择商品类型 现货 加工定制 * 选择商品类目 搜索 复制已发布商品草稿箱(2) 常用类目： 其他纸类包装容器纸盒文旅礼品包装纸盒纸袋其他礼品包装 办公、文化 鞋 童装 内衣 服饰配件、饰品 玩具 女装 食品酒水 宠物及园艺 汽车用品 灯饰照明 男装 电子元器件 传媒、广电 安全、防护 包装 数码、电脑 电工电气 纺织、皮革 箱包皮具 机械及行业设备 五金、工具 化工 橡塑 建材 环保 仪器仪表 居家日用品 日用餐厨饮具 收纳清洁用具 家纺家饰 美容护肤/彩妆 家用电器 家装建材 交通运输 能源 农业 汽摩及配",
+  "items": [
+    {
+      "text": "1688商家工作台",
+      "tag": "div",
+      "cls": "logo",
+      "x": 101,
+      "y": 32
+    },
+    {
+      "text": "1688商家工作台",
+      "tag": "a",
+      "cls": "",
+      "x": 101,
+      "y": 32
+    },
+    {
+      "text": "1688首页",
+      "tag": "a",
+      "cls": "",
+      "x": 832,
+      "y": 32
+    },
+    {
+      "text": "买家中心",
+      "tag": "a",
+      "cls": "",
+      "x": 901,
+      "y": 32
+    },
+    {
+      "text": "商家客户端",
+      "tag": "a",
+      "cls": "",
+      "x": 975,
+      "y": 32
+    },
+    {
+      "text": "羊诚印刷制品",
+      "tag": "a",
+      "cls": "home-link",
+      "x": 1096,
+      "y": 32
+    },
+    {
+      "text": "类目发品",
+      "tag": "span",
+      "cls": "scene-tab__text",
+      "x": 595,
+      "y": 121
+    },
+    {
+      "text": "*",
+      "tag": "span",
+      "cls": "category-publish-module-wrappe",
+      "x": 60,
+      "y": 190
+    },
+    {
+      "text": "现货加工定制",
+      "tag": "div",
+      "cls": "publish-type",
+      "x": 595,
+      "y": 227
+    },
+    {
+      "text": "现货加工定制",
+      "tag": "div",
+      "cls": "publish-type-content",
+      "x": 595,
+      "y": 227
+    },
+    {
+      "text": "现货加工定制",
+      "tag": "div",
+      "cls": "ant-radio-group ant-radio-grou",
+      "x": 148,
+      "y": 227
+    },
+    {
+      "text": "现货",
+      "tag": "span",
+      "cls": "",
+      "x": 104,
+      "y": 227
+    },
+    {
+      "text": "加工定制",
+      "tag": "span",
+      "cls": "",
+      "x": 186,
+      "y": 227
+    },
+    {
+      "text": "*",
+      "tag": "span",
+      "cls": "category-publish-module-wrappe",
+      "x": 60,
+      "y": 267
+    },
+    {
+      "text": "搜索",
+      "tag": "span",
+      "cls": "next-search next-search-normal",
+      "x": 337,
+      "y": 307
+    },
+    {
+      "text": "搜索",
+      "tag": "span",
+      "cls": "next-input-group",
+      "x": 337,
+      "y": 307
+    },
+    {
+      "text": "搜索",
+      "tag": "span",
+      "cls": "next-input-group-addon next-af",
+      "x": 573,
+      "y": 307
+    },
+    {
+      "text": "搜索",
+      "tag": "span",
+      "cls": "next-search-btn-text",
+      "x": 581,
+      "y": 307
+    },
+    {
+      "

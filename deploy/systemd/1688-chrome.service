@@ -1,0 +1,45 @@
+[Unit]
+Description=1688 执行器用的真 Chrome（Xvfb 虚拟屏 + CDP + VNC）
+# 说明文档在仓库里：deploy/README-部署.md
+# **不要写成 `Documentation=file:///…README-部署.md`** —— 文件名带中文，
+# systemd 会判为 "Invalid URL, ignoring" 并在 journal 里每 5 秒刷一条
+# （实测）。它只是文档字段，删掉比修它省事。
+After=network-online.target
+Wants=network-online.target
+# 浏览器先起，工作台后起 —— 工作台启动时会去探 CDP 端口，
+# 顺序反了它只会退回 offline（不是故障，但白等一次）。
+Before=1688-workbench.service
+
+StartLimitIntervalSec=300
+StartLimitBurst=10
+[Service]
+Type=simple
+User=1688agent
+Group=1688agent
+
+# 服务器没有显示器，所以：Xvfb 造一块虚拟屏，x11vnc 把它露出来给人看。
+# Chrome 必须是真的那条（google-chrome-stable）：内置 Chromium/Chrome-for-Testing
+# 会被淘宝/1688 风控拦，滑块验证过不去（实测结论，写在 launch_1688_browser.py 里）。
+Environment=CHROME_DISPLAY=:99
+Environment=CHROME_SCREEN=1440x900x24
+Environment=CHROME_CDP_PORT=9222
+Environment=CHROME_VNC_PORT=5900
+Environment=CHROME_PROFILE_DIR=/var/lib/1688-agent/chrome-profile
+Environment=CHROME_BIN=/usr/bin/google-chrome-stable
+
+ExecStart=/opt/1688-agent/backend/.venv/bin/python /opt/1688-agent/deploy/scripts/start-chrome.py
+
+Restart=always
+RestartSec=5
+
+NoNewPrivileges=true
+# Chrome 要写自己的 profile 目录；X11 socket 和 /tmp 也需要可写
+ReadWritePaths=/var/lib/1688-agent /tmp/.X11-unix
+PrivateTmp=false
+
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=1688-chrome
+
+[Install]
+WantedBy=multi-user.target

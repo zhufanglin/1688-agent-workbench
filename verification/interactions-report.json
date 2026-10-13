@@ -1,0 +1,46 @@
+{
+  "errors": [],
+  "pipeline": {
+    "selected": true,
+    "detail": "人工确认"
+  },
+  "paused": true,
+  "resumed": true,
+  "sidebarCollapsed": true,
+  "taskCreated": true,
+  "sorted": true,
+  "paginated": true,
+  "emptyVisible": true,
+  "listingRoute": {
+    "title": "上架准备",
+    "activeNav": "上架准备"
+  },
+  "listingBatchModal": true,
+  "listingBatchCreated": true,
+  "listingDetail": true,
+  "listingImpactModal": true,
+  "listingSubmitted": true,
+  "pendingBefore": 3,
+  "modalVisible": true,
+  "pendingAfter": 2,
+  "fileBefore": 5,
+  "fileAfter": 5,
+  "uploadVisible": true,
+  "deleteModal": true,
+  "fileDeleted": true,
+  "connectionError": true,
+  "refreshedTitle": "1688 账号及店铺连接",
+  "recovered": {
+    "visible": true,
+    "title": "1688 账号及店铺连接"
+  },
+  "mobileNav": {
+    "open": true,
+    "overflow": false
+  },
+  "noJavaScript": {
+    "text": "1688 专项 Agent 工作台\n\n前端资源暂未完成加载。任务数据不会因此自动提交到 1688 或产生费用，请刷新页面或联系系统管理员。\n\n任务看板 · 制造业工作台 · 选品与采购 · 人工确认 · 文件中心\n请启用 JavaScript 以使用任务操作功能。业务数据不会在此页面中自动提交到外部系统。",
+    "bodyVisible": true,
+    "horizontalOverflow": false
+  }
+}

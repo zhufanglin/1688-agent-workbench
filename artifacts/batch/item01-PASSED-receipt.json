@@ -1,0 +1,1060 @@
+{
+  "run_id": "d387c077-2b31-4941-a9b5-b079d4615a73",
+  "request_id": "batch-01-彩盒类图片-3C数码彩盒主图-1-0916-002034",
+  "task_id": null,
+  "driver": "cdp",
+  "status": "PASSED",
+  "mode": "browser",
+  "draft_id": "6aa970e5e4b0bcd2179a41d8",
+  "category_id": null,
+  "confirmation_id": "cbf27e6d-d01b-415c-8003-6f1a515856e7",
+  "title_readback": null,
+  "replaced_main_image_url": null,
+  "browser_executed": true,
+  "platform_saved": true,
+  "published": false,
+  "publish_requested": false,
+  "steps": [
+    {
+      "name": "create_draft",
+      "label": "新建草稿",
+      "status": "passed",
+      "detail": "已在「现货」下打开 包装 > 纸类包装容器 > 纸盒 的发布表单（页面显示：包装纸类包装容器纸盒）；草稿号等保存时由平台分配"
+    },
+    {
+      "name": "read_page",
+      "label": "读取发布页",
+      "status": "passed",
+      "detail": "草稿 None，页面状态 complete，页面类目 包装纸类包装容器纸盒；类目路径与资料一致"
+    },
+    {
+      "name": "title",
+      "label": "填写标题并读回",
+      "status": "passed",
+      "detail": "写入 26 字，读回一致"
+    },
+    {
+      "name": "main_image",
+      "label": "上传主图",
+      "status": "passed",
+      "detail": "已上传 5 张主图并插入空的主图槽"
+    },
+    {
+      "name": "detail_image",
+      "label": "上传详情图",
+      "status": "passed",
+      "detail": "已插入 14 张详情图（分 1 批）；详情区图数 0 → 14（预览 14 / TinyMCE 快照 0）；先把详情区从老版编辑器迁到了新版"
+    },
+    {
+      "name": "category_attributes",
+      "label": "核对类目属性",
+      "status": "passed",
+      "detail": "原产国/地区=中国"
+    },
+    {
+      "name": "single_sku",
+      "label": "填写单个SKU",
+      "status": "passed",
+      "detail": "1000 件 → 9999.00"
+    },
+    {
+      "name": "dimensions",
+      "label": "填写件重尺",
+      "status": "skipped",
+      "detail": "未提供已确认的件重尺数值"
+    },
+    {
+      "name": "compare",
+      "label": "逐项比对",
+      "status": "passed",
+      "detail": "页面读回与写入一致"
+    },
+    {
+      "name": "save_draft",
+      "label": "保存草稿",
+      "status": "passed",
+      "detail": "已点击保存草稿（本步骤不发布）；新草稿编号 6aa970e5e4b0bcd2179a41d8；这次运行没有绑定资料任务，草稿编号无法自动记账，请手工留存"
+    }
+  ],
+  "evidence": [
+    "00-新建草稿表单.png",
+    "01-页面已读取.png",
+    "02-主图处理完成.png",
+    "02b-详情图处理完成.png",
+    "02c-类目属性处理完成.png",
+    "03-逐项比对.png",
+    "04-保存草稿后.png"
+  ],
+  "plan": {
+    "draft_id": "",
+    "category_id": null,
+    "category_name": "包装 > 纸类包装容器 > 纸盒",
+    "create_draft": true,
+    "platform_category": "包装 > 纸类包装容器 > 纸盒",
+    "product_type": "现货",
+    "title": "3C数码包装盒定制 彩盒印刷 免费打样 1000起订",
+    "main_images": [
+      {
+        "path": "/opt/20260723包装类图片及基本订制参数/彩盒类图片/3C数码彩盒主图/1/2021.11.22-3c数码盒定制01.jpg",
+        "sha256": null
+      },
+      {
+        "path": "/opt/20260723包装类图片及基本订制参数/彩盒类图片/3C数码彩盒主图/1/2021.11.22-3c数码盒定制02.jpg",
+        "sha256": null
+      },
+      {
+        "path": "/opt/20260723包装类图片及基本订制参数/彩盒类图片/3C数码彩盒主图/1/2021.11.22-3c数码盒定制03.jpg",
+        "sha256": null
+      },
+      {
+        "path": "/opt/20260723包装类图片及基本订制参数/彩盒类图片/3C数码彩盒主图/1/2021.11.22-3c数码盒定制04.jpg",
+        "sha256": null
+      },
+      {
+        "path": "/opt/20260723包装类图片及基本订制参数/彩盒类图片/3C数码彩盒主图/1/2021.11.22-3c数码盒定制05.jpg",
+        "sha256": null
+      }
+    ],
+    "main_images_dropped": 0,
+    "media_not_written": [],
+    "detail_images": [
+      {
+        "path": "/opt/20260723包装类图片及基本订制参数/彩盒类图片/彩盒详情页（使用时需更换产品信息处对应主图）/images/2021.11_01.jpg",
+        "sha256": null
+      },
+      {
+        "path": "/opt/20260723包装类图片及基本订制参数/彩盒类图片/彩盒详情页（使用时需更换产品信息处对应主图）/images/2021.11_02.jpg",
+        "sha256": null
+      },
+      {
+        "path": "/opt/20260723包装类图片及基本订制参数/彩盒类图片/彩盒详情页（使用时需更换产品信息处对应主图）/images/2021.11_03.jpg",
+        "sha256": null
+      },
+      {
+        "path": "/opt/20260723包装类图片及基本订制参数/彩盒类图片/彩盒详情页（使用时需更换产品信息处对应主图）/images/2021.11_04.jpg",
+        "sha256": null
+      },
+      {
+        "path": "/opt/20260723包装类图片及基本订制参数/彩盒类图片/彩盒详情页（使用时需更换产品信息处对应主图）/images/2021.11_05.jpg",
+        "sha256": null
+      },
+      {
+        "path": "/opt/20260723包装类图片及基本订制参数/彩盒类图片/彩盒详情页（使用时需更换产品信息处对应主图）/images/2021.11_06.jpg",
+        "sha256": null
+      },
+      {
+        "path": "/opt/20260723包装类图片及基本订制参数/彩盒类图片/彩盒详情页（使用时需更换产品信息处对应主图）/images/2021.11_07.jpg",
+        "sha256": null
+      },
+      {
+        "path": "/opt/20260723包装类图片及基本订制参数/彩盒类图片/彩盒详情页（使用时需更换产品信息处对应主图）/images/2021.11_08.jpg",
+        "sha256": null
+      },
+      {
+        "path": "/opt/20260723包装类图片及基本订制参数/彩盒类图片/彩盒详情页（使用时需更换产品信息处对应主图）/images/2021.11_09.jpg",
+        "sha256": null
+      },
+      {
+        "path": "/opt/20260723包装类图片及基本订制参数/彩盒类图片/彩盒详情页（使用时需更换产品信息处对应主图）/images/2021.11_10.jpg",
+        "sha256": null
+      },
+      {
+        "path": "/opt/20260723包装类图片及基本订制参数/彩盒类图片/彩盒详情页（使用时需更换产品信息处对应主图）/images/2021.11_11.jpg",
+        "sha256": null
+      },
+      {
+        "path": "/opt/20260723包装类图片及基本订制参数/彩盒类图片/彩盒详情页（使用时需更换产品信息处对应主图）/images/2021.11_12.jpg",
+        "sha256": null
+      },
+      {
+        "path": "/opt/20260723包装类图片及基本订制参数/彩盒类图片/彩盒详情页（使用时需更换产品信息处对应主图）/images/2021.11_13.jpg",
+        "sha256": null
+      },
+      {
+        "path": "/opt/20260723包装类图片及基本订制参数/彩盒类图片/彩盒详情页（使用时需更换产品信息处对应主图）/images/2021.11_14.jpg",
+        "sha256": null
+      }
+    ],
+    "detail_images_dropped": 0,
+    "detail_image_mode": "keep",
+    "category_attributes": [
+      {
+        "id": "902",
+        "name": "原产国/地区",
+        "value": "中国",
+        "options_known": true,
+        "free_input": false
+      }
+    ],
+    "category_template": {
+      "file": "paper-box.json",
+      "category_path": [
+        "包装",
+        "纸类包装容器",
+        "纸盒"
+      ],
+      "attribute_count": 20
+    },
+    "publish_path": null,
+    "attribute_catalog": [
+      {
+        "name": "品牌",
+        "kind": "input",
+        "required": false,
+        "free_input": false,
+        "options": []
+      },
+      {
+        "name": "货号",
+        "kind": "input",
+        "required": false,
+        "free_input": false,
+        "options": []
+      },
+      {
+        "name": "风格",
+        "kind": "select",
+        "required": false,
+        "free_input": true,
+        "options": [
+          "日式",
+          "经典时尚",
+          "创意定制",
+          "喜糖",
+          "时尚简约",
+          "定制卡盒",
+          "中性包装白盒",
+          "奢华",
+          "现代科技风",
+          "绿色环保",
+          "INS",
+          "中性包装纸盒",
+          "折叠盒",
+          "双插盒",
+          "瓦楞盒",
+          "扣抵盒",
+          "天地盖盒",
+          "甜美",
+          "上下盖",
+          "上盖下扣",
+          "白卡纸飞机盒",
+          "扣底盒",
+          "ins风",
+          "双开门礼盒",
+          "礼品盒",
+          "中性包装牛皮盒",
+          "定制百盒",
+          "彩箱",
+          "简约风",
+          "现货通用纸盒",
+          "飞机盒彩盒",
+          "盒中盒",
+          "中性包装盒",
+          "盲盒",
+          "撕拉盒",
+          "台湾黄纸箱",
+          "拉链盒",
+          "渐变盒,口红,迷你盒",
+          "可爱童趣",
+          "创意定制抽拉悬浮盒",
+          "通用包装盒",
+          "手提白卡纸盒",
+          "纸盒定制",
+          "传统中式",
+          "八角罐",
+          "浪漫",
+          "红包盒",
+          "天地盖上下盖新款时尚",
+          "简约大气",
+          "奢华/简约",
+          "创意/简约/国风/潮牌/ins"
+        ]
+      },
+      {
+        "name": "用途范围",
+        "kind": "select",
+        "required": false,
+        "free_input": true,
+        "options": []
+      },
+      {
+        "name": "是否可印logo",
+        "kind": "select",
+        "required": false,
+        "free_input": false,
+        "options": [
+          "是",
+          "否"
+        ]
+      },
+      {
+        "name": "工艺",
+        "kind": "select",
+        "required": false,
+        "free_input": true,
+        "options": [
+          "丝网印刷",
+          "凸印",
+          "凹印",
+          "烫银",
+          "胶印",
+          "印刷压痕",
+          "烫金模切",
+          "烫印",
+          "白卡印刷覆膜",
+          "烫金银",
+          "压痕",
+          "局部UV",
+          "压纹",
+          "印刷",
+          "糊盒",
+          "烫金烫银",
+          "覆膜",
+          "覆哑膜",
+          "烫金 烫银 UV印刷 击凸 浮调 压纹",
+          "胶印/淋膜/过油/光膜",
+          "烫印 uv",
+          "彩印 UV 烫金",
+          "烫金",
+          "四色印刷",
+          "过胶",
+          "四色水印",
+          "小白盒",
+          "烫金logo",
+          "丝印",
+          "逆向UV",
+          "牛皮纸三层",
+          "凹凸",
+          "胶印+烫金",
+          "透明可视窗口",
+          "彩印",
+          "柔印",
+          "印刷裱纸",
+          "触感膜",
+          "激凸",
+          "粘盒",
+          "逆向磨砂",
+          "植绒",
+          "覆亚膜",
+          "光膜",
+          "烫金凹凸",
+          "亮膜",
+          "哑膜",
+          "纸浆模塑",
+          "纳米",
+          "起鼓",
+          "无印刷",
+          "UV逆向",
+          "磨砂UV",
+          "专色印刷",
+          "双面印刷",
+          "裱糊",
+          "激光雕刻",
+          "磨砂",
+          "过哑胶",
+          "过光膜",
+          "骑马钉",
+          "胶装",
+          "击凸",
+          "UV",
+          "胶印+哑膜+烫金",
+          "防刮花膜",
+          "捞浆",
+          "3D,剪纸,立体,胶印,烫金",
+          "手绘，3D，剪纸，立体，胶印,烫金",
+          "裱坑",
+          "模切",
+          "蝴蝶结+丝带",
+          "胶印+彩印+哑膜+开窗贴膜",
+          "印刷复膜",
+          "胶印+彩印+哑膜",
+          "烫字,印刷",
+          "V槽",
+          "烫字",
+          "覆膜,彩印,UV",
+          "印花覆膜",
+          "烫金UV",
+          "烫金,UV,击凸",
+          "压印",
+          "四色印刷，彩印定制",
+          "UV印刷",
+          "干压",
+          "彩色印刷+覆膜+开窗贴膜（可选择）+烫金（可选择）",
+          "UV,覆膜",
+          "胶印过膜局部UV",
+          "白卡/银卡，胶印/uv印刷，覆膜，烫金银，压纹，激凸",
+          "印刷，过膜，烫金/银，UV",
+          "胶印,凸印,UV印刷,凹印,烫金(烫银),其它",
+          "烫印、凹凸印、UV、开窗、贴窗、丝印白墨等",
+          "起凸",
+          "过胶，压纹，组装，不干胶",
+          "烫金 烫银 UV印刷 击凸 浮雕",
+          "烫金 UV 烫银 凹凸 压纹",
+          "印刷工艺、印后表面处理工艺、成型工艺等",
+          "光面油"
+        ]
+      },
+      {
+        "name": "层数",
+        "kind": "input",
+        "required": false,
+        "free_input": false,
+        "options": []
+      },
+      {
+        "name": "产地",
+        "kind": "input",
+        "required": false,
+        "free_input": false,
+        "options": []
+      },
+      {
+        "name": "纸盒类型",
+        "kind": "select",
+        "required": false,
+        "free_input": true,
+        "options": []
+      },
+      {
+        "name": "内部尺寸",
+        "kind": "input",
+        "required": false,
+        "free_input": false,
+        "options": []
+      },
+      {
+        "name": "纸张克重",
+        "kind": "select",
+        "required": false,
+        "free_input": true,
+        "options": [
+          "230",
+          "1200",
+          "300",
+          "70g-250g",
+          "210-350",
+          "1000",
+          "157",
+          "250-450",
+          "337",
+          "26.2",
+          "350~400",
+          "250-400",
+          "674",
+          "157-2000",
+          "210-800",
+          "620克",
+          "80~1200",
+          "300~400",
+          "140G E坑",
+          "250",
+          "350",
+          "210-600",
+          "350+140克E坑",
+          "50克至2500克",
+          "240克",
+          "230-300",
+          "210克/250克/300克/350克/375克/400克",
+          "k636A",
+          "250克+加硬E瓦",
+          "70-350"
+        ]
+      },
+      {
+        "name": "误差",
+        "kind": "input",
+        "required": false,
+        "free_input": false,
+        "options": []
+      },
+      {
+        "name": "主要下游平台",
+        "kind": "checkbox",
+        "required": false,
+        "free_input": false,
+        "options": []
+      },
+      {
+        "name": "是否跨境出口专供货源",
+        "kind": "select",
+        "required": false,
+        "free_input": false,
+        "options": []
+      },
+      {
+        "name": "主要销售地区",
+        "kind": "checkbox",
+        "required": false,
+        "free_input": false,
+        "options": []
+      },
+      {
+        "name": "日生产量",
+        "kind": "input",
+        "required": false,
+        "free_input": false,
+        "options": []
+      },
+      {
+        "name": "自重",
+        "kind": "input",
+        "required": false,
+        "free_input": false,
+        "options": []
+      },
+      {
+        "name": "外部尺寸",
+        "kind": "select",
+        "required": false,
+        "free_input": true,
+        "options": [
+          "135*135*139",
+          "175*95*58",
+          "180*100*40",
+          "195*105*68",
+          "200*140*40",
+          "210*110*70",
+          "230*130*80",
+          "260*150*90",
+          "290*170*95",
+          "350*190*115",
+          "11*10*6.5",
+          "110*100*65",
+          "395*110*280",
+          "20*20*8.5",
+          "360*180*240",
+          "220*110*25",
+          "103*96*70",
+          "16.5*12.5*6.5",
+          "32*19.5*21",
+          "320*195*210",
+          "90*90*60",
+          "9.7*7*20cm",
+          "97*70*200",
+          "5*5*5",
+          "101*35*24",
+          "215*155*75",
+          "70*70*80",
+          "280*200*60",
+          "230*230*55",
+          "200*180*80",
+          "40*40*35",
+          "170*90*16",
+          "27*27*94",
+          "38.5*9*6",
+          "23.5*23.5*22",
+          "42.5*28.5*15.7",
+          "37.5*14.5*26.5",
+          "183*26*57",
+          "150*105*46",
+          "280*130*35",
+          "20*40*90",
+          "135*46*35",
+          "150*150*150",
+          "210*105*50",
+          "300*200*170",
+          "165*95*95",
+          "26.5*12*6",
+          "22*15*3",
+          "31.5*21.5*11.5",
+          "310*175*285",
+          "305*140*250",
+          "355*140*280",
+          "190*50*50",
+          "650*650*100",
+          "30*22*10",
+          "35*35*19",
+          "100*100*100",
+          "315*265*105",
+          "24.5*11*27",
+          "350*300*35",
+          "290*195*80",
+          "377*385*118",
+          "170*65*170",
+          "120*75*4",
+          "540*400*140",
+          "125*55*28",
+          "30.5*14*24.5",
+          "35.5*14*28",
+          "10*10*7cm",
+          "289*95*25",
+          "33*22.5*11.5",
+          "330*225*115",
+          "173*120*63",
+          "137*86*14",
+          "3*3cm",
+          "4*4CM",
+          "5*5CM",
+          "6*6cm",
+          "11.3*9*6.4",
+          "30x20x10cm",
+          "58*36*15",
+          "6寸",
+          "8寸",
+          "10寸",
+          "7.8*6*2.5英寸",
+          "21*30*2",
+          "210*300*20",
+          "20*13*10",
+          "260mm*230mm*90mm",
+          "38*25*11cm",
+          "28*18*17",
+          "342*83*35",
+          "440*340*40",
+          "179*95*30",
+          "24x12x12cm",
+          "80*80*220",
+          "400*10*150",
+          "300*190*145",
+          "115*115*30"
+        ]
+      },
+      {
+        "name": "有可授权的自有品牌",
+        "kind": "select",
+        "required": false,
+        "free_input": false,
+        "options": []
+      },
+      {
+        "name": "原产国/地区",
+        "kind": "select",
+        "required": false,
+        "free_input": false,
+        "options": [
+          "阿富汗",
+          "阿尔巴尼亚",
+          "阿尔及利亚",
+          "安道尔",
+          "安哥拉",
+          "安提瓜和巴布达",
+          "阿根廷",
+          "亚美尼亚",
+          "澳大利亚",
+          "奥地利",
+          "阿塞拜疆",
+          "巴哈马",
+          "巴林",
+          "孟加拉国",
+          "巴巴多斯",
+          "白俄罗斯",
+          "比利时",
+          "伯利兹",
+          "贝宁",
+          "不丹",
+          "玻利维亚",
+          "波黑",
+          "博茨瓦纳",
+          "巴西",
+          "文莱",
+          "保加利亚",
+          "布基纳法索",
+          "布隆迪",
+          "柬埔寨",
+          "喀麦隆",
+          "加拿大",
+          "佛得角",
+          "中非",
+          "乍得",
+          "智利",
+          "中国",
+          "哥伦比亚",
+          "科摩罗",
+          "刚果（布）",
+          "刚果（金）",
+          "哥斯达黎加",
+          "科特迪瓦",
+          "克罗地亚",
+          "古巴",
+          "塞浦路斯",
+          "捷克",
+          "丹麦",
+          "吉布提",
+          "多米尼克",
+          "多米尼加",
+          "东帝汶",
+          "厄瓜多尔",
+          "埃及",
+          "萨尔瓦多",
+          "赤道几内亚",
+          "厄立特里亚",
+          "爱沙尼亚",
+          "斯威士兰",
+          "埃塞俄比亚",
+          "斐济",
+          "芬兰",
+          "法国",
+          "加蓬",
+          "冈比亚",
+          "格鲁吉亚",
+          "德国",
+          "加纳",
+          "希腊",
+          "格林纳达",
+          "危地马拉",
+          "几内亚",
+          "几内亚比绍",
+          "圭亚那",
+          "海地",
+          "洪都拉斯",
+          "匈牙利",
+          "冰岛",
+          "印度",
+          "印尼",
+          "伊朗",
+          "伊拉克",
+          "爱尔兰",
+          "以色列",
+          "意大利",
+          "牙买加",
+          "日本",
+          "约旦",
+          "哈萨克斯坦",
+          "肯尼亚",
+          "基里巴斯",
+          "科威特",
+          "吉尔吉斯斯坦",
+          "老挝",
+          "拉脱维亚",
+          "黎巴嫩",
+          "莱索托",
+          "利比里亚",
+          "利比亚",
+          "列支敦士登"
+        ]
+      }
+    ],
+    "material_verified": false,
+    "mapping": {
+      "price": "9999.00",
+      "stock": 1000,
+      "price_tiers": [
+        {
+          "quantity": 1000,
+          "price": "9999.00"
+        }
+      ]
+    },
+    "mapping_from_material": [],
+    "mapping_overridden": [
+      "price",
+      "price_tiers",
+      "stock"
+    ],
+    "mapping_notes": [],
+    "steps": [
+      "create_draft",
+      "read_page",
+      "title",
+      "main_image",
+      "detail_image",
+      "category_attributes",
+      "single_sku",
+      "dimensions",
+      "compare",
+      "save_draft"
+    ],
+    "save_draft": true,
+    "publish": false,
+    "main_image_mode": "keep",
+    "replaces_main_image": false,
+    "blocked_reasons": []
+  },
+  "blocked_reasons": [],
+  "red_lines": {
+    "publish": "默认不发布：发布是单独开关，要显式打开并单独确认，且进内容指纹；表单有一步没通过就不发",
+    "price_source": "价格与库存必须由调用方显式提供，不从模型猜测",
+    "category_attributes": "平台类目属性、发货地址、发货时间不由执行器决定",
+    "detail_images": "详情图只按资料插入，不删除也不清空草稿已有的详情内容",
+    "draft_only": "只操作草稿；保存草稿需要显式确认不发布",
+    "reload_before_run": "写已有草稿前会重新加载草稿页，这一页上未保存的手工改动会丢失（新建草稿不受影响）",
+    "create_draft": "新建草稿只走 1688 自己的类目选择页，必须指明平台类目与商品类型；不复制、不克隆已有商品"
+  },
+  "manual_checklist": [
+    {
+      "key": "send_address",
+      "label": "发货地址",
+      "reason": "1688 草稿态不保存该字段，重开草稿会回到“请选择发货地址”",
+      "required_before_publish": true,
+      "state": "not_reported_now",
+      "detail": null,
+      "page_signal": null
+    },
+    {
+      "key": "buyer_protection_delivery_time",
+      "label": "买家保障发货时间",
+      "reason": "发布前必填（平台原文：第1行的发货时间为必填项）；1688 草稿态不保存该字段，保存后重开仍为空。它是对买家的承诺，不由执行器替你决定 —— 可选值（实测读出）：当日发 / 24小时发货 / 48小时发货 / 72小时发货 / 4天发货 / 5天发货 / 6天发货 / 7天发货 / 10天发货 / 15天发货 / 20天发货",
+      "required_before_publish": true,
+      "state": "page_reported",
+      "detail": "第1行的发货时间为必填项",
+      "page_signal": "第1行的发货时间为必填项"
+    },
+    {
+      "key": "category_attributes",
+      "label": "类目属性",
+      "reason": "属性参与搜索召回（买家按属性筛选时能否搜到你）；计划里给了值就自动填，没给就人工补",
+      "required_before_publish": true,
+      "state": "not_reported_now",
+      "detail": null,
+      "page_signal": null
+    },
+    {
+      "key": "primary_image_ratio",
+      "label": "首张主图比例",
+      "reason": "非 1:1 的主图会被平台前端校验拦截保存",
+      "required_before_publish": true,
+      "state": "not_reported_now",
+      "detail": null,
+      "page_signal": null
+    }
+  ],
+  "publish_ready": false,
+  "publish_note": "默认只写草稿。开启发布后会点击平台底部的「同意协议条款，我要发布」——那是不可逆动作，而且发布前请逐项清理下面的人工清单，不要只依赖草稿页是否报错。",
+  "message": "填写与读回一致；未执行发布",
+  "created_draft": {
+    "product_type": "现货",
+    "platform_category": "包装 > 纸类包装容器 > 纸盒",
+    "page_category": "包装纸类包装容器纸盒"
+  },
+  "page_category": {
+    "id": "1033008",
+    "name": "包装纸类包装容器纸盒"
+  },
+  "main_images": {
+    "requested": 5,
+    "uploaded": 5,
+    "mode": "keep"
+  },
+  "detail_images": {
+    "mode": "keep",
+    "requested": 14,
+    "inserted": 14,
+    "before_image_count": 0,
+    "after_image_count": 14,
+    "batches": 1
+  },
+  "category_attributes": {
+    "template": {
+      "file": "paper-box.json",
+      "category_path": [
+        "包装",
+        "纸类包装容器",
+        "纸盒"
+      ],
+      "attribute_count": 20
+    },
+    "attempted": 1,
+    "written": [
+      "原产国/地区=中国"
+    ],
+    "unchanged": [],
+    "problems": [],
+    "unverifiable": [],
+    "catalog_observed": [
+      {
+        "id": "2176",
+        "name": "品牌",
+        "raw": "品牌0/50",
+        "required": false,
+        "control": "input",
+        "current": ""
+      },
+      {
+        "id": "678",
+        "name": "货号",
+        "raw": "货号0/50",
+        "required": false,
+        "control": "input",
+        "current": ""
+      },
+      {
+        "id": "244",
+        "name": "风格",
+        "raw": "风格",
+        "required": false,
+        "control": "select",
+        "current": ""
+      },
+      {
+        "id": "2360",
+        "name": "用途范围",
+        "raw": "用途范围",
+        "required": false,
+        "control": "select",
+        "current": ""
+      },
+      {
+        "id": "5870",
+        "name": "是否可印logo",
+        "raw": "是否可印logo请选择",
+        "required": false,
+        "control": "select",
+        "current": ""
+      },
+      {
+        "id": "894",
+        "name": "工艺",
+        "raw": "工艺",
+        "required": false,
+        "control": "select",
+        "current": ""
+      },
+      {
+        "id": "569",
+        "name": "层数",
+        "raw": "层数0/50",
+        "required": false,
+        "control": "input",
+        "current": ""
+      },
+      {
+        "id": "889",
+        "name": "产地",
+        "raw": "产地0/50",
+        "required": false,
+        "control": "input",
+        "current": ""
+      },
+      {
+        "id": "5871",
+        "name": "纸盒类型",
+        "raw": "纸盒类型",
+        "required": false,
+        "control": "select",
+        "current": ""
+      },
+      {
+        "id": "991",
+        "name": "内部尺寸",
+        "raw": "内部尺寸0/50mm",
+        "required": false,
+        "control": "input",
+        "current": ""
+      },
+      {
+        "id": "5901",
+        "name": "纸张克重",
+        "raw": "纸张克重gsm",
+        "required": false,
+        "control": "select",
+        "current": ""
+      },
+      {
+        "id": "901",
+        "name": "误差",
+        "raw": "误差0/50",
+        "required": false,
+        "control": "input",
+        "current": ""
+      },
+      {
+        "id": "898",
+        "name": "主要下游平台",
+        "raw": "主要下游平台设置",
+        "required": false,
+        "control": "other",
+        "current": ""
+      },
+      {
+        "id": "900",
+        "name": "是否跨境出口专供货源",
+        "raw": "是否跨境出口专供货源请选",
+        "required": false,
+        "control": "select",
+        "current": ""
+      },
+      {
+        "id": "899",
+        "name": "主要销售地区",
+        "raw": "主要销售地区设置",
+        "required": false,
+        "control": "other",
+        "current": ""
+      },
+      {
+        "id": "904",
+        "name": "日生产量",
+        "raw": "日生产量0/50",
+        "required": false,
+        "control": "input",
+        "current": ""
+      },
+      {
+        "id": "897",
+        "name": "自重",
+        "raw": "自重0/50",
+        "required": false,
+        "control": "input",
+        "current": ""
+      },
+      {
+        "id": "54",
+        "name": "外部尺寸",
+        "raw": "外部尺寸mm",
+        "required": false,
+        "control": "select",
+        "current": ""
+      },
+      {
+        "id": "909",
+        "name": "有可授权的自有品牌",
+        "raw": "有可授权的自有品牌请选择",
+        "required": false,
+        "control": "select",
+        "current": ""
+      },
+      {
+        "id": "902",
+        "name": "原产国/地区",
+        "raw": "原产国/地区请选择",
+        "required": false,
+        "control": "select",
+        "current": ""
+      }
+    ]
+  },
+  "readback": {
+    "title": "3C数码包装盒定制 彩盒印刷 免费打样 1000起订",
+    "main_image_count": 5,
+    "main_images": [
+      "4vwjxKBWl7L1chua_!!2200736595738-0-cib.jpg",
+      "F710aKPiFrK1chua_!!2200736595738-0-cib.jpg",
+      "s8iJTaHMKFI1chua_!!2200736595738-0-cib.jpg",
+      "fkJZGIQtgNK1chua_!!2200736595738-0-cib.jpg",
+      "mNRvuS0aSNE1chua_!!2200736595738-0-cib.jpg"
+    ],
+    "color_spec": null,
+    "height_spec": null,
+    "sku_inputs": [
+      "1",
+      "库存上限",
+      ""
+    ],
+    "dimension_inputs": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "errors": [
+      "以下 * 属性为必填项",
+      "必填项不能为空",
+      "第1行的发货时间为必填项",
+      "重量不能为空"
+    ]
+  },
+  "price_ladder_readback": [
+    [
+      "1000",
+      "9999"
+    ]
+  ],
+  "page_errors": [
+    "以下 * 属性为必填项",
+    "必填项不能为空",
+    "第1行的发货时间为必填项",
+    "重量不能为空"
+  ],
+  "created_draft_id": "6aa970e5e4b0bcd2179a41d8",
+  "draft_bound_to_task": false
+}

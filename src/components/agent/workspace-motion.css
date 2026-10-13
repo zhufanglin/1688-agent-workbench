@@ -1,0 +1,28 @@
+/* Match the business workbench's .18s controls and .22s page-in rhythm. */
+.ai-workspace button, .ai-workspace a { transition: background-color .18s ease, color .18s ease, border-color .18s ease, box-shadow .18s ease, transform .18s ease; }
+.ai-workspace button:active:not(:disabled) { transform: translateY(1px) scale(.99); }
+.ai-workspace button:focus-visible, .ai-workspace a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+@media (hover: hover) and (pointer: fine) {
+  .ai-history-row .ai-conversation-images {
+    opacity: 0; max-height: 0; padding-top: 0; padding-bottom: 0; overflow: hidden; pointer-events: none; transform: translateY(-3px);
+    transition: opacity .18s ease, max-height .22s ease, padding .22s ease, transform .18s ease;
+  }
+  .ai-history-row:hover .ai-conversation-images, .ai-history-row:focus-within .ai-conversation-images {
+    opacity: 1; max-height: 40px; padding-top: 7px; padding-bottom: 7px; pointer-events: auto; transform: translateY(0);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .ai-workspace .agent-conversation-scroll { animation: page-in .22s ease both; }
+  .ai-workspace .ai-images { animation: none; }
+  .ai-workspace .agent-message { animation: none; }
+  .ai-workspace .ai-add-menu, .ai-workspace .ai-search-dialog[open] { animation-duration: .22s; animation-timing-function: ease; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ai-workspace *, .ai-workspace *::before, .ai-workspace *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+.agent-new-messages{position:sticky;bottom:8px;align-self:center;margin:8px auto;padding:9px 16px;border:1px solid var(--border);border-radius:22px;background:var(--surface);color:var(--accent);box-shadow:0 4px 18px #0002;z-index:3}
+.agent-action-symbol{display:grid;place-items:center}.agent-inline-images img{aspect-ratio:1;object-fit:contain;background:var(--surface)}
+@media(prefers-reduced-motion:no-preference){.agent-action-symbol{animation:chat-icon-in .18s ease both}@keyframes chat-icon-in{from{opacity:0;transform:scale(.65) rotate(-20deg)}to{opacity:1;transform:none}}}
+.agent-memory-picker{font-size:12px;padding:7px 4px;max-height:220px;overflow:auto}.agent-memory-picker summary,.agent-memory-sources summary{cursor:pointer;color:var(--accent)}.agent-memory-picker label{display:flex;gap:8px;align-items:center;margin:8px 0}.agent-memory-picker select{min-width:0;flex:1;padding:6px;border:1px solid var(--border);border-radius:8px;background:var(--surface)}.agent-memory-picker p,.agent-memory-sources p{overflow-wrap:anywhere}.agent-memory-picker>div{padding:8px;border-top:1px solid var(--border)}
+/* Source links highlight one message without adding another nested card. */
+.agent-message.agent-source-highlight { outline: 2px solid #8aa6ff; outline-offset: 6px; border-radius: 16px; background: #f3f6ff; }

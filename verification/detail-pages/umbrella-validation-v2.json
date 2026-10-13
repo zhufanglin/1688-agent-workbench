@@ -1,0 +1,149 @@
+{
+  "task_id": "181272b7-161a-5508-88dc-3241e0461631",
+  "status": "completed",
+  "elapsed_seconds": 68.44,
+  "model": "doubao-seedream-5-0-260128",
+  "requested_size": "1440x3120",
+  "reference_images": 2,
+  "recorded_image_calls": 1,
+  "actual_cost_cny": null,
+  "cost_note": "接口未返回实际结算费用；以服务商账单为准",
+  "outputs": [
+    {
+      "path": "C:\\Users\\30290\\Desktop\\电商部署\\1688-agent-workbench\\verification\\detail-pages\\umbrella-long-v2.jpg",
+      "dimensions": [
+        1440,
+        3120
+      ],
+      "latency_ms": 65624,
+      "usage": {
+        "input_tokens": null,
+        "input_tokens_details": null,
+        "output_tokens": 17550,
+        "total_tokens": 17550,
+        "output_tokens_details": null,
+        "generated_images": 1,
+        "text_quality": {
+          "version": 2,
+          "status": "needs_review",
+          "packaging_status": "unverified",
+          "repair_passes": 0,
+          "paid_calls": 0,
+          "regions": [],
+          "layout": {
+            "status": "needs_review",
+            "method": "interior low-texture search",
+            "faces_detected": null,
+            "candidate_count": 0,
+            "limitation": "非语义人物/服装分割；仍需人工检查画面与商品真实性",
+            "error": "没有足够的安全留白，未覆盖画面"
+          },
+          "fingerprint": "8405c325113e8937a58da0c56408ae29245047112476b5b93129546bfd854da7",
+          "original_file_id": "75a4defc-c710-43fd-8a40-3afe9614b6fe",
+          "contract": {
+            "regions": [
+              {
+                "id": "title",
+                "text": "折叠伞",
+                "box": [
+                  0.07,
+                  0.08,
+                  0.48,
+                  0.17
+                ],
+                "color": "#18221b",
+                "force_render": false
+              },
+              {
+                "id": "intro",
+                "text": "银灰质感，简约出行",
+                "box": [
+                  0.07,
+                  0.19,
+                  0.49,
+                  0.25
+                ],
+                "color": "#18221b",
+                "force_render": false
+              },
+              {
+                "id": "details",
+                "text": "伞柄近赏",
+                "box": [
+                  0.53,
+                  0.32,
+                  0.94,
+                  0.38
+                ],
+                "color": "#18221b",
+                "force_render": false
+              },
+              {
+                "id": "details-copy",
+                "text": "按键与腕绳",
+                "box": [
+                  0.53,
+                  0.4,
+                  0.94,
+                  0.45
+                ],
+                "color": "#18221b",
+                "force_render": false
+              },
+              {
+                "id": "close",
+                "text": "收拢形态",
+                "box": [
+                  0.07,
+                  0.49,
+                  0.46,
+                  0.54
+                ],
+                "color": "#18221b",
+                "force_render": false
+              },
+              {
+                "id": "close-copy",
+                "text": "银灰伞布与束带",
+                "box": [
+                  0.07,
+                  0.56,
+                  0.46,
+                  0.61
+                ],
+                "color": "#18221b",
+                "force_render": false
+              },
+              {
+                "id": "scene",
+                "text": "出门随行",
+                "box": [
+                  0.07,
+                  0.68,
+                  0.49,
+                  0.74
+                ],
+                "color": "#18221b",
+                "force_render": false
+              },
+              {
+                "id": "summary",
+                "text": "看见每一处细节",
+                "box": [
+                  0.5,
+                  0.85,
+                  0.94,
+                  0.92
+                ],
+                "color": "#18221b",
+                "force_render": false
+              }
+            ],
+            "layout_mode": "adaptive",
+            "layout_style": "editorial"
+          }
+        }
+      }
+    }
+  ]
+}

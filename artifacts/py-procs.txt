@@ -1,0 +1,12 @@
+﻿PID=8024 START=09/14/2026 22:06:58
+  CMD="C:\Users\30290\Desktop\电商部署\1688-agent-workbench\backend\.venv\Scripts\python.exe" -u "C:\Users\30290\Desktop\电商部署\creative-studio\run.py" --port 8142
+
+PID=22960 START=09/14/2026 22:06:58
+  CMD="C:\Users\30290\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\python.exe" -u "C:\Users\30290\Desktop\电商部署\creative-studio\run.py" --port 8142
+
+PID=19372 START=09/15/2026 00:23:31
+  CMD=C:\Users\30290\Desktop\电商部署\1688-agent-workbench\backend\.venv\Scripts\python.exe run_workbench.py
+
+PID=24320 START=09/15/2026 00:23:31
+  CMD="C:\Users\30290\AppData\Roaming\uv\python\cpython-3.12.13-windows-x86_64-none\python.exe" run_workbench.py
+

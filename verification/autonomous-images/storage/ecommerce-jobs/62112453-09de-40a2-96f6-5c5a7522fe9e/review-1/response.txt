@@ -1,0 +1,73 @@
+{
+    "product_status": "consistent",
+    "layout_status": "consistent",
+    "issues": ["部分文案存在多处印刷错讹汉字：包括“测”错写为“澗”、“瓣”错写为形近错字、“参”“装”等字存在错印，未出现新增未确认产品参数、虚构商品结构的违规内容"],
+    "text": [
+        {
+            "id": "main_title_mid_autumn_mooncake",
+            "box": [0.21, 0.025, 0.79, 0.067],
+            "observed": "中秋团圆广式月饼",
+            "legible": true
+        },
+        {
+            "id": "main_subtitle",
+            "box": [0.285, 0.069, 0.71, 0.089],
+            "observed": "传统压花工艺 油润自然好色泽",
+            "legible": true
+        },
+        {
+            "id": "full_view_intro",
+            "box": [0.045, 0.233, 0.22, 0.268],
+            "observed": "整饼形态圆正 规整大气",
+            "legible": true
+        },
+        {
+            "id": "pattern_detail_1",
+            "box": [0.715, 0.33, 0.955, 0.36],
+            "observed": "饼面立体莲花压纹 线条清晰流畅",
+            "legible": true
+        },
+        {
+            "id": "pattern_detail_2",
+            "box": [0.715, 0.37, 0.955, 0.406],
+            "observed": "中心花蕊颗粒饱满 压印深浅均匀",
+            "legible": true
+        },
+        {
+            "id": "color_feature",
+            "box": [0.04, 0.52, 0.275, 0.55],
+            "observed": "整体呈均匀暖金棕 边缘微焦色泽自然",
+            "legible": true
+        },
+        {
+            "id": "side_shape_intro",
+            "box": [0.04, 0.57, 0.275, 0.601],
+            "observed": "饼身边缘分艦竖棱 触感顺滑规整",
+            "legible": true
+        },
+        {
+            "id": "skin_texture",
+            "box": [0.85, 0.94, 0.99, 0.97],
+            "observed": "烘焙表皮带自然油润柔光 观感细腻",
+            "legible": true
+        },
+        {
+            "id": "scene_suggest",
+            "box": [0.05, 0.685, 0.325, 0.713],
+            "observed": "佳节居家賞月 搭配茶点共享团圆时刻",
+            "legible": true
+        },
+        {
+            "id": "tip_1",
+            "box": [0.21, 0.86, 0.47, 0.885],
+            "observed": "澗试素材提示：暂未提供馅料、克重相关资料",
+            "legible": true
+        },
+        {
+            "id": "tip_2",
+            "box": [0.53, 0.86, 0.79, 0.885],
+            "observed": "外观展示彥考，未关联品牌 与配套褱装信息",
+            "legible": true
+        }
+    ]
+}

@@ -1,0 +1,369 @@
+{
+  "version": "template-library-v4",
+  "templates": [
+    {
+      "id": "studio-white",
+      "name": "杯具 · 纯白商品主图",
+      "category": "main",
+      "description": "完整呈现商品轮廓，柔和棚拍光与自然接触阴影。",
+      "size": "2048x2048",
+      "workflow": "open-design",
+      "slot": "main",
+      "input_requirements": [
+        "一张清晰的真实商品图",
+        "商品名称"
+      ],
+      "prompt_rule": "Main packshot: centered fully visible product on pure white, soft studio light, accurate metallic or plastic surface and contact shadow, no props.",
+      "example": null,
+      "validation_status": "pending"
+    },
+    {
+      "id": "studio-material",
+      "name": "杯具 · 材质细节主图",
+      "category": "main",
+      "description": "用近景与侧光呈现真实表面细节，保留完整结构。",
+      "size": "2048x2048",
+      "workflow": "open-design",
+      "slot": "feature",
+      "input_requirements": [
+        "一张清晰的真实商品图",
+        "商品名称",
+        "已确认的材质卖点"
+      ],
+      "prompt_rule": "Feature shot: premium neutral studio backdrop, soft side lighting revealing the actual surface texture, full product visible with controlled close framing. Do not invent a cutaway or unseen internal structure.",
+      "example": null,
+      "validation_status": "pending"
+    },
+    {
+      "id": "desk-daylight",
+      "name": "杯具 · 日光办公桌",
+      "category": "scene",
+      "description": "将商品放进自然采光的办公桌场景，产品始终是主体。",
+      "size": "2048x2048",
+      "workflow": "open-design",
+      "slot": "lifestyle",
+      "input_requirements": [
+        "一张清晰的真实商品图",
+        "商品名称"
+      ],
+      "prompt_rule": "Lifestyle: product on a tidy oak desk near a window, gentle morning light, an out-of-focus notebook at realistic scale, product unobstructed and visually dominant, no people or invented accessories.",
+      "example": null,
+      "validation_status": "pending"
+    },
+    {
+      "id": "kitchen-morning",
+      "name": "杯具 · 清晨厨房",
+      "category": "scene",
+      "description": "浅色厨房与柔和晨光，呈现日常使用氛围。",
+      "size": "2048x2048",
+      "workflow": "xinghe",
+      "slot": "lifestyle",
+      "input_requirements": [
+        "一张清晰的真实商品图",
+        "商品名称"
+      ],
+      "prompt_rule": "Lifestyle: the exact product rests on a light kitchen counter, warm natural morning light, subtle blurred kitchen context, realistic proportions and contact shadow. Keep original lid, handles and structure intact; do not add liquid or steam.",
+      "example": null,
+      "validation_status": "pending"
+    },
+    {
+      "id": "color-podium",
+      "name": "杯具 · 色彩展台创意",
+      "category": "creative",
+      "description": "柔和色块与简洁展台，为营销文案预留空间。",
+      "size": "2048x2048",
+      "workflow": "xinghe",
+      "slot": "feature",
+      "input_requirements": [
+        "一张清晰的真实商品图",
+        "商品名称",
+        "一个真实卖点"
+      ],
+      "prompt_rule": "Creative product advertising: restrained sage green studio color blocks, a low geometric pedestal, product dominant with authentic materials and soft shadows, clean negative space on the upper left for later copy. No text or performance imagery.",
+      "example": null,
+      "validation_status": "pending"
+    },
+    {
+      "id": "warm-gift",
+      "name": "杯具 · 暖色礼赠创意",
+      "category": "creative",
+      "description": "温暖布景与留白突出商品，营造礼赠氛围。",
+      "size": "2048x2048",
+      "workflow": "xinghe",
+      "slot": "feature",
+      "input_requirements": [
+        "一张清晰的真实商品图",
+        "商品名称",
+        "一个真实卖点"
+      ],
+      "prompt_rule": "Creative gift-themed product advertising: warm cream backdrop, soft peach accent and subtle fabric away from the product, elegant directional lighting, precise product identity, room for later copy. No gift box or accessory suggesting it is included; no text.",
+      "example": null,
+      "validation_status": "pending"
+    },
+    {
+      "id": "detail-beverage",
+      "name": "饮品 · 自然原料长图",
+      "category": "detail",
+      "description": "围绕饮用感受、已确认原料与瓶身细节组织整页。",
+      "size": "1440x3120",
+      "workflow": "xinghe-detail-native",
+      "slot": "detail",
+      "input_requirements": [
+        "真实商品原图",
+        "商品名称"
+      ],
+      "prompt_rule": "Use a sensory beverage campaign: oversized bottle hero in a credible ingredient-inspired setting, flowing organic transitions, bottle-label macro and a relaxed drinking occasion. Use only confirmed ingredients; never invent tea fields or ingredient claims. Cream and product-derived accent palette; sweeping asymmetric composition, not a studio catalog.",
+      "example": null,
+      "validation_status": "pending"
+    },
+    {
+      "id": "detail-fashion",
+      "name": "女装 · 杂志穿搭长图",
+      "category": "detail",
+      "description": "围绕上身比例、服装轮廓与可见面料细节组织整页。",
+      "size": "1440x3120",
+      "workflow": "xinghe-detail-native",
+      "slot": "detail",
+      "input_requirements": [
+        "真实商品原图",
+        "商品名称"
+      ],
+      "prompt_rule": "Use a fashion editorial campaign: dominant full-length look, generous vertical movement, staggered fabric and collar closeups, a lifestyle outfit story. Preserve the supplied model identity when present and visible garment construction. Never infer unseen garment length from a headshot; use supported crops. Typography follows magazine hierarchy and graceful asymmetry, no product pedestal, no beverage-style ingredients.",
+      "example": null,
+      "validation_status": "pending"
+    },
+    {
+      "id": "detail-household",
+      "name": "日用品 · 功能细节长图",
+      "category": "detail",
+      "description": "围绕商品外形、关键部件与真实使用环境组织整页。",
+      "size": "1440x3120",
+      "workflow": "xinghe-detail-native",
+      "slot": "detail",
+      "input_requirements": [
+        "真实商品原图",
+        "商品名称"
+      ],
+      "prompt_rule": "Use a practical premium product campaign: dominant product at its original supported viewing angle, directional environmental lighting, a recognizable component macro and tactile construction details, followed by a relevant everyday context. Alternate scale and depth instead of equal-sized panels. Graphite and product-derived accents. Never invent demonstrations, waterproof ratings, mechanical states or unseen structure.",
+      "example": null,
+      "validation_status": "pending"
+    },
+    {
+      "id": "model-white-preview",
+      "name": "模特 · 白底上身预览",
+      "category": "model",
+      "description": "上传服装或可穿戴商品图，生成成人模特单张展示；头像不能代替商品素材。",
+      "size": "2048x2048",
+      "workflow": "skill:xinghe-model-image-generation-ark",
+      "slot": "preview",
+      "input_requirements": [
+        "清晰商品原图",
+        "商品名称"
+      ],
+      "required_roles": [],
+      "optional_roles": [
+        "model"
+      ],
+      "prompt_rule": "Use an adult model with natural anatomy on seamless white, faithfully wearing or holding the actual referenced product. Preserve visible garment cut, neckline, fasteners and pattern. Choose a supported crop if the source does not show the whole garment. No invented unseen features.",
+      "execution_scope": "模特基准图单张预览；未接入自动8角度系列",
+      "example": null,
+      "validation_status": "pending"
+    },
+    {
+      "id": "scene-preview",
+      "name": "场景 · 商品生活氛围",
+      "category": "scene",
+      "description": "场景图单张预览；不自动生成8张套图",
+      "size": "2048x2048",
+      "workflow": "skill:xinghe-scene-image-generator-ark",
+      "slot": "preview",
+      "input_requirements": [
+        "清晰商品原图",
+        "商品名称"
+      ],
+      "required_roles": [],
+      "optional_roles": [],
+      "prompt_rule": "Choose one believable scene specifically fitting the product and user request. Let depth, light and interaction communicate its use. Preserve product scale and contact physics, avoid generic decorative props.",
+      "execution_scope": "场景图单张预览；不自动生成8张套图",
+      "example": null,
+      "validation_status": "pending"
+    },
+    {
+      "id": "reference-remix-preview",
+      "name": "二创 · 参考风格迁移",
+      "category": "remix",
+      "description": "商品图＋风格参考图，单张二创预览",
+      "size": "2048x2048",
+      "workflow": "skill:xinghe-reference-image-remix-3-ark",
+      "slot": "preview",
+      "input_requirements": [
+        "清晰商品原图",
+        "商品名称"
+      ],
+      "required_roles": [
+        "style"
+      ],
+      "optional_roles": [],
+      "prompt_rule": "Use the supplied style image for composition, focal hierarchy, crop, light and color mood; replace its product with the exact primary product. Do not copy reference brands, labels or marketing claims.",
+      "execution_scope": "商品图＋风格参考图，单张二创预览",
+      "example": null,
+      "validation_status": "pending"
+    },
+    {
+      "id": "amazon-aplus-preview",
+      "name": "亚马逊 · A+首屏预览",
+      "category": "crossborder",
+      "description": "A+首屏单张概念预览；不是21张完整套图，上传规格待平台确认",
+      "size": "2048x2048",
+      "workflow": "skill:xinghe-amazon-visual-suite-ark",
+      "slot": "preview",
+      "input_requirements": [
+        "清晰商品原图",
+        "商品名称"
+      ],
+      "required_roles": [],
+      "optional_roles": [],
+      "prompt_rule": "Render only the brand/product opening hero concept for A+ content. Large faithful product, credible environment and compact headline space. Not the Amazon search main image; no badges or fake certifications.",
+      "execution_scope": "A+首屏单张概念预览；不是21张完整套图，上传规格待平台确认",
+      "example": null,
+      "validation_status": "pending"
+    },
+    {
+      "id": "crossborder-preview",
+      "name": "跨境 · 商品卖点预览",
+      "category": "crossborder",
+      "description": "跨境详情单模块预览；不是完整套图",
+      "size": "2048x2048",
+      "workflow": "skill:xinghe-crossborder-detail-3-ark",
+      "slot": "preview",
+      "input_requirements": [
+        "清晰商品原图",
+        "商品名称"
+      ],
+      "required_roles": [],
+      "optional_roles": [],
+      "prompt_rule": "Render one cross-border detail feature concept using the appropriate product category archetype. Use visual evidence for one supplied benefit and maintain product identity; avoid made-up technical facts.",
+      "execution_scope": "跨境详情单模块预览；不是完整套图",
+      "example": null,
+      "validation_status": "pending"
+    },
+    {
+      "id": "background-edit-preview",
+      "name": "编辑 · 保留商品换背景",
+      "category": "edit",
+      "description": "换背景单张预览；不包含换色或完整编辑工具",
+      "size": "2048x2048",
+      "workflow": "skill:xinghe-wanneng-shengtu-3-0-ark",
+      "slot": "preview",
+      "input_requirements": [
+        "清晰商品原图",
+        "商品名称"
+      ],
+      "required_roles": [],
+      "optional_roles": [],
+      "prompt_rule": "Change only the background to the requested environment; keep the product pose, edges, shape, color, logo, construction and original visible print. Do not redesign the SKU.",
+      "execution_scope": "换背景单张预览；不包含换色或完整编辑工具",
+      "example": null,
+      "validation_status": "pending"
+    },
+    {
+      "id": "detail-beauty",
+      "name": "美妆 · 质地与日常长图",
+      "category": "detail",
+      "description": "强调真实包装、可见质地与日常洗护氛围，不编造功效。",
+      "size": "1440x3120",
+      "workflow": "xinghe-detail-native",
+      "slot": "detail",
+      "input_requirements": [
+        "真实商品原图",
+        "商品名称"
+      ],
+      "prompt_rule": "Beauty editorial: glossy packaging hero, verified visible applicator details and a vanity routine; soft sculpted light and tactile material. Do not invent ingredients, treatment outcomes or liquid texture not shown.",
+      "example": null,
+      "validation_status": "pending"
+    },
+    {
+      "id": "detail-food",
+      "name": "食品 · 包装与食用场景长图",
+      "category": "detail",
+      "description": "围绕真实包装、已知食品内容与食用场景组织长图。",
+      "size": "1440x3120",
+      "workflow": "xinghe-detail-native",
+      "slot": "detail",
+      "input_requirements": [
+        "真实商品原图",
+        "商品名称"
+      ],
+      "prompt_rule": "Food storytelling: packaging-led appetite composition, verified contents only when supplied, tactile package detail and credible serving context. Warm directional light, flowing layout; no invented ingredients, nutrition values or unsupported opened contents.",
+      "example": null,
+      "validation_status": "pending"
+    },
+    {
+      "id": "detail-appliance",
+      "name": "家电 · 结构与使用长图",
+      "category": "detail",
+      "description": "突出可见控制部件、商品外形与真实家居使用环境。",
+      "size": "1440x3120",
+      "workflow": "xinghe-detail-native",
+      "slot": "detail",
+      "input_requirements": [
+        "真实商品原图",
+        "商品名称"
+      ],
+      "prompt_rule": "Appliance campaign: high-contrast complete product hero, clear visible control and component closeups, plausible room placement and supplied operation steps. Precise typographic rhythm; never invent ports, power, screens or unseen internal mechanisms.",
+      "example": null,
+      "validation_status": "pending"
+    }
+  ],
+  "skill_mapping": [
+    {
+      "name": "星河创意图",
+      "skill": "xinghe-ecommerce-creative-image",
+      "purpose": "创意主图、广告图",
+      "phase_one": "已接入对应设计资源的单张预览；完整专属套图及真实效果尚未验收"
+    },
+    {
+      "name": "星河电商详情",
+      "skill": "xinghe-ecommerce-detail",
+      "purpose": "国内详情页",
+      "phase_one": "已接入对应设计资源的单张预览；完整专属套图及真实效果尚未验收"
+    },
+    {
+      "name": "星河跨境电商详情",
+      "skill": "xinghe-crossborder-detail-3",
+      "purpose": "跨境详情模块",
+      "phase_one": "已接入对应设计资源的单张预览；完整专属套图及真实效果尚未验收"
+    },
+    {
+      "name": "星河亚马逊主副图A+",
+      "skill": "xinghe-amazon-visual-suite",
+      "purpose": "亚马逊主副图与 A+",
+      "phase_one": "已接入对应设计资源的单张预览；完整专属套图及真实效果尚未验收"
+    },
+    {
+      "name": "星河模特图生成",
+      "skill": "xinghe-model-image-generation",
+      "purpose": "真人试穿、手持展示",
+      "phase_one": "已接入对应设计资源的单张预览；完整专属套图及真实效果尚未验收"
+    },
+    {
+      "name": "星河参考图二创",
+      "skill": "xinghe-reference-image-remix-3",
+      "purpose": "参考风格改图",
+      "phase_one": "已接入对应设计资源的单张预览；完整专属套图及真实效果尚未验收"
+    },
+    {
+      "name": "星河场景图生成",
+      "skill": "xinghe-scene-image-generator",
+      "purpose": "生活场景套图",
+      "phase_one": "已接入对应设计资源的单张预览；完整专属套图及真实效果尚未验收"
+    },
+    {
+      "name": "星河万能生图",
+      "skill": "xinghe-wanneng-shengtu-3-0",
+      "purpose": "通用商品图编辑",
+      "phase_one": "已接入对应设计资源的单张预览；完整专属套图及真实效果尚未验收"
+    }
+  ],
+  "validation_note": "根据项目保温杯业务示例定义，尚缺可确认来源的真实商品原图；全部模板待实图验证。无效果样图不代表生成失败，也不代表已验收。"
+}

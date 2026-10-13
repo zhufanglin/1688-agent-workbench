@@ -1,0 +1,450 @@
+{
+ "offline_task": {
+  "task_id": "c69468c3-5dea-419a-a3d6-6571f6b23875",
+  "snapshot_hash": "1c44f86e4d108741ae1d64cc749b41f9bc7356665e04cb2acd12a4ba88d720d3",
+  "mode": "offline_only",
+  "status": "OFFLINE_READY",
+  "validation": {
+   "status": "VALID",
+   "checked_at": "2026-09-14T03:25:22.784495+00:00",
+   "issues": []
+  },
+  "preview_url": "/api/listing-offline/tasks/c69468c3-5dea-419a-a3d6-6571f6b23875/preview",
+  "store_connected": false,
+  "browser_executed": true,
+  "platform_saved": true,
+  "published": false,
+  "platform_binding": {
+   "present": true,
+   "draft_id": "6aa66093e4b0b49e2e8873c4",
+   "category_id": "122962005",
+   "category_name": "玩具公仔、玩偶、娃娃玩偶",
+   "field_map_keys": [
+    "color_spec",
+    "height_cm",
+    "height_spec",
+    "length_cm",
+    "weight_g",
+    "width_cm"
+   ],
+   "carries_publish_authority": false
+  },
+  "browser": {
+   "browser_executed": true,
+   "platform_saved": true,
+   "published": false,
+   "run_count": 5,
+   "latest": {
+    "run_id": "1af78cd6-045f-48af-a38b-a49e9bcc7fba",
+    "status": "FAILED",
+    "confirmation_id": "2df76e27-0d6b-4cb8-86f7-f2d50e0544dd",
+    "message": "执行中止：未预期的执行错误：未找到页面元素",
+    "evidence": [
+     "01-页面已读取.png"
+    ],
+    "steps": [
+     {
+      "name": "read_page",
+      "label": "读取发布页",
+      "status": "warn"
+     },
+     {
+      "name": "title",
+      "label": "填写标题并读回",
+      "status": "blocked"
+     },
+     {
+      "name": "main_image",
+      "label": "上传主图",
+      "status": "blocked"
+     },
+     {
+      "name": "category_attributes",
+      "label": "核对类目属性",
+      "status": "blocked"
+     },
+     {
+      "name": "single_sku",
+      "label": "填写单个SKU",
+      "status": "blocked"
+     },
+     {
+      "name": "dimensions",
+      "label": "填写件重尺",
+      "status": "blocked"
+     },
+     {
+      "name": "compare",
+      "label": "逐项比对",
+      "status": "blocked"
+     },
+     {
+      "name": "save_draft",
+      "label": "保存草稿",
+      "status": "blocked"
+     }
+    ],
+    "manual_checklist": [
+     {
+      "key": "send_address",
+      "label": "发货地址",
+      "reason": "1688 草稿态不保存该字段，重开草稿会回到“请选择发货地址”",
+      "required_before_publish": true,
+      "state": "not_reported_now",
+      "detail": null,
+      "page_signal": null
+     },
+     {
+      "key": "buyer_protection_delivery_time",
+      "label": "买家保障发货时间",
+      "reason": "1688 草稿态不保存该字段，保存后重开仍提示必填",
+      "required_before_publish": true,
+      "state": "not_reported_now",
+      "detail": null,
+      "page_signal": null
+     },
+     {
+      "key": "category_attributes",
+      "label": "类目属性",
+      "reason": "本地属性尚未映射到平台字段，需人工核对后填写",
+      "required_before_publish": true,
+      "state": "executor_blocked",
+      "detail": "未预期的执行错误：未找到页面元素",
+      "page_signal": null
+     },
+     {
+      "key": "primary_image_ratio",
+      "label": "首张主图比例",
+      "reason": "非 1:1 的主图会被平台前端校验拦截保存",
+      "required_before_publish": true,
+      "state": "executor_blocked",
+      "detail": "未预期的执行错误：未找到页面元素",
+      "page_signal": null
+     }
+    ],
+    "publish_ready": false
+   }
+  },
+  "product": {
+   "attributes": {
+    "款式": "青绿色双马尾人偶（按照片描述）",
+    "测试规格": "单款"
+   },
+   "category": "候选：玩具/动漫人偶或模型摆件（平台叶子类目及资质未核实）",
+   "description": "仅用于自动化表单测试。商品照片为用户提供的原图。示例价格、库存和起订量不代表真实供货条件；品牌、材质、尺寸与授权信息待核实。未确认资料不得用于正式发布。",
+   "logistics": {
+    "dispatch_from": "待核实实际发货地",
+    "lead_time": "待核实真实发货时效",
+    "shipping_template": "待绑定：后台现有按件计费模板；不自动新建"
+   },
+   "media": [
+    {
+     "id": "main-1",
+     "path": "assets/aa3613b6dde14e2c86bd402ff511be52.jpg",
+     "role": "main",
+     "sha256": "c2323975cc871b5f864437318121309b7c5ddbd66dbfb830f713b948c9ede179"
+    }
+   ],
+   "minimum_order": 1,
+   "platform": "1688",
+   "platform_binding": {
+    "_note": "资料侧的平台绑定。执行器靠它定位草稿与平台专属字段；这里不含任何发布授权。人工确认过的值同时记录在同目录 platform-binding.json。",
+    "category_id": "122962005",
+    "category_name": "玩具公仔、玩偶、娃娃玩偶",
+    "draft_id": "6aa66093e4b0b49e2e8873c4",
+    "field_map": {
+     "color_spec": "青绿色",
+     "height_cm": 25,
+     "height_spec": "25cm",
+     "length_cm": 20,
+     "weight_g": 300,
+     "width_cm": 15
+    },
+    "shipping_template_id": null,
+    "store_id": null
+   },
+   "product_id": "TEST-FIGURE-001",
+   "schema_version": "listing.local.v1",
+   "skus": [
+    {
+     "id": "FIGURE-ONE",
+     "image_id": "main-1",
+     "price": "19.90",
+     "specs": {
+      "款式": "单款"
+     },
+     "stock": 10
+    }
+   ],
+   "store_name": "待绑定：用户当前登录的1688店铺（名称和ID未核实）",
+   "test_data": true,
+   "title": "青绿色双马尾人偶摆件 单款展示 自动化测试"
+  },
+  "material_bundle_id": "19f33c1a-ffdb-489d-a6f6-5700c6507c8f",
+  "created_at": "2026-09-13T22:24:28.820666+00:00"
+ },
+ "request": {
+  "request_id": "demo-run-8f341d",
+  "task_id": "c69468c3-5dea-419a-a3d6-6571f6b23875",
+  "title": null,
+  "mapping": {
+   "stock": 45
+  },
+  "save_draft": true,
+  "main_image_mode": "replace",
+  "acknowledge_no_publish": true
+ },
+ "confirmation": {
+  "confirmation_id": "920cc095-015c-405f-9491-fe29ee06a773",
+  "confirmation_version": 1,
+  "task_id": "3143956b-19ae-4f5d-893f-98d2873c000d",
+  "request_fingerprint": "9949f439292d58e93f600cbe07d862f2",
+  "expires_at": "2026-09-15T03:25:22.869397+00:00",
+  "status": "pending",
+  "plan": {
+   "draft_id": "6aa66093e4b0b49e2e8873c4",
+   "category_id": "122962005",
+   "category_name": "玩具公仔、玩偶、娃娃玩偶",
+   "title": "青绿色双马尾人偶摆件 单款展示 自动化测试",
+   "main_image_path": "C:\\Users\\30290\\Desktop\\电商部署\\1688-agent-workbench\\backend\\data\\storage\\listing-offline\\bundles\\19f33c1a-ffdb-489d-a6f6-5700c6507c8f\\assets\\aa3613b6dde14e2c86bd402ff511be52.jpg",
+   "main_image_sha256": "c2323975cc871b5f864437318121309b7c5ddbd66dbfb830f713b948c9ede179",
+   "material_verified": true,
+   "mapping": {
+    "color_spec": "青绿色",
+    "height_spec": "25cm",
+    "price": "19.90",
+    "stock": 45,
+    "length_cm": 20,
+    "width_cm": 15,
+    "height_cm": 25,
+    "weight_g": 300
+   },
+   "mapping_from_material": [
+    "color_spec",
+    "height_cm",
+    "height_spec",
+    "length_cm",
+    "price",
+    "weight_g",
+    "width_cm"
+   ],
+   "mapping_overridden": [
+    "stock"
+   ],
+   "mapping_notes": [],
+   "steps": [
+    "read_page",
+    "title",
+    "main_image",
+    "category_attributes",
+    "single_sku",
+    "dimensions",
+    "compare",
+    "save_draft"
+   ],
+   "save_draft": true,
+   "main_image_mode": "replace",
+   "replaces_main_image": true,
+   "blocked_reasons": []
+  }
+ },
+ "receipt": {
+  "run_id": "85f14cd6-07d7-4b90-9844-4c274e690b3d",
+  "request_id": "demo-run-8f341d",
+  "task_id": "c69468c3-5dea-419a-a3d6-6571f6b23875",
+  "driver": "cdp",
+  "status": "PARTIAL",
+  "mode": "browser",
+  "draft_id": "6aa66093e4b0b49e2e8873c4",
+  "category_id": "122962005",
+  "confirmation_id": "920cc095-015c-405f-9491-fe29ee06a773",
+  "title_readback": null,
+  "replaced_main_image_url": "https://cbu01.alicdn.com/img/ibank/O1CN01qwCZKCwkKQI2BxHU_!!2200736595738-0-cib.jpg",
+  "browser_executed": true,
+  "platform_saved": true,
+  "published": false,
+  "steps": [
+   {
+    "name": "read_page",
+    "label": "读取发布页",
+    "status": "passed",
+    "detail": "草稿 6aa66093e4b0b49e2e8873c4，页面状态 complete，页面类目 玩具公仔、玩偶、娃娃玩偶；类目路径与资料一致"
+   },
+   {
+    "name": "title",
+    "label": "填写标题并读回",
+    "status": "passed",
+    "detail": "标题已是目标值（21 字），未重复写入"
+   },
+   {
+    "name": "main_image",
+    "label": "上传主图",
+    "status": "passed",
+    "detail": "本地图片已上传并插入首张主图（已替换草稿原有首图）"
+   },
+   {
+    "name": "category_attributes",
+    "label": "核对类目属性",
+    "status": "blocked",
+    "detail": "本地属性未映射到平台字段，按红线保留人工确认"
+   },
+   {
+    "name": "single_sku",
+    "label": "填写单个SKU",
+    "status": "passed",
+    "detail": "单价=19.90；可售数量=45；颜色规格已是 青绿色；高度规格已是 25cm"
+   },
+   {
+    "name": "dimensions",
+    "label": "填写件重尺",
+    "status": "passed",
+    "detail": "长度(length_cm)=20；宽度(width_cm)=15；高度(height_cm)=25；重量(weight_g)=300"
+   },
+   {
+    "name": "compare",
+    "label": "逐项比对",
+    "status": "passed",
+    "detail": "页面读回与写入一致"
+   },
+   {
+    "name": "save_draft",
+    "label": "保存草稿",
+    "status": "passed",
+    "detail": "已点击保存草稿；本流程没有发布入口"
+   }
+  ],
+  "evidence": [
+   "01-页面已读取.png",
+   "02-主图处理完成.png",
+   "03-逐项比对.png",
+   "04-保存草稿后.png"
+  ],
+  "plan": {
+   "draft_id": "6aa66093e4b0b49e2e8873c4",
+   "category_id": "122962005",
+   "category_name": "玩具公仔、玩偶、娃娃玩偶",
+   "title": "青绿色双马尾人偶摆件 单款展示 自动化测试",
+   "main_image_path": "C:\\Users\\30290\\Desktop\\电商部署\\1688-agent-workbench\\backend\\data\\storage\\listing-offline\\bundles\\19f33c1a-ffdb-489d-a6f6-5700c6507c8f\\assets\\aa3613b6dde14e2c86bd402ff511be52.jpg",
+   "main_image_sha256": "c2323975cc871b5f864437318121309b7c5ddbd66dbfb830f713b948c9ede179",
+   "material_verified": true,
+   "mapping": {
+    "color_spec": "青绿色",
+    "height_spec": "25cm",
+    "price": "19.90",
+    "stock": 45,
+    "length_cm": 20,
+    "width_cm": 15,
+    "height_cm": 25,
+    "weight_g": 300
+   },
+   "mapping_from_material": [
+    "color_spec",
+    "height_cm",
+    "height_spec",
+    "length_cm",
+    "price",
+    "weight_g",
+    "width_cm"
+   ],
+   "mapping_overridden": [
+    "stock"
+   ],
+   "mapping_notes": [],
+   "steps": [
+    "read_page",
+    "title",
+    "main_image",
+    "category_attributes",
+    "single_sku",
+    "dimensions",
+    "compare",
+    "save_draft"
+   ],
+   "save_draft": true,
+   "main_image_mode": "replace",
+   "replaces_main_image": true,
+   "blocked_reasons": []
+  },
+  "blocked_reasons": [],
+  "red_lines": {
+   "publish": "永不执行：没有“我要发布”的代码路径",
+   "price_source": "价格与库存必须由调用方显式提供，不从模型猜测",
+   "category_attributes": "平台类目属性、发货地址、发货时间不由执行器决定",
+   "draft_only": "只操作草稿；保存草稿需要显式确认不发布",
+   "reload_before_run": "执行前会重新加载草稿页，这一页上未保存的手工改动会丢失"
+  },
+  "manual_checklist": [
+   {
+    "key": "send_address",
+    "label": "发货地址",
+    "reason": "1688 草稿态不保存该字段，重开草稿会回到“请选择发货地址”",
+    "required_before_publish": true,
+    "state": "not_reported_now",
+    "detail": null,
+    "page_signal": null
+   },
+   {
+    "key": "buyer_protection_delivery_time",
+    "label": "买家保障发货时间",
+    "reason": "1688 草稿态不保存该字段，保存后重开仍提示必填",
+    "required_before_publish": true,
+    "state": "page_reported",
+    "detail": "第1行的发货时间为必填项",
+    "page_signal": "第1行的发货时间为必填项"
+   },
+   {
+    "key": "category_attributes",
+    "label": "类目属性",
+    "reason": "本地属性尚未映射到平台字段，需人工核对后填写",
+    "required_before_publish": true,
+    "state": "executor_blocked",
+    "detail": "本地属性未映射到平台字段，按红线保留人工确认",
+    "page_signal": null
+   },
+   {
+    "key": "primary_image_ratio",
+    "label": "首张主图比例",
+    "reason": "非 1:1 的主图会被平台前端校验拦截保存",
+    "required_before_publish": true,
+    "state": "not_reported_now",
+    "detail": null,
+    "page_signal": null
+   }
+  ],
+  "publish_ready": false,
+  "publish_note": "本执行器没有发布能力；发布前请逐项清理下面的人工清单，不要只依赖草稿页是否报错。",
+  "message": "可执行的步骤已完成，其余需要人工处理",
+  "page_category": {
+   "id": null,
+   "name": "玩具公仔、玩偶、娃娃玩偶"
+  },
+  "readback": {
+   "title": "青绿色双马尾人偶摆件 单款展示 自动化测试",
+   "main_image_count": 3,
+   "main_images": [
+    "ozJyoY3asLL2BxHU_!!2200736595738-0-cib.jpg",
+    "xc2t4ZPp5MD2BxHU_!!2200736595738-0-cib.jpg",
+    "TNKz1VcUydI2BxHU_!!2200736595738-0-cib.jpg"
+   ],
+   "color_spec": "青绿色",
+   "height_spec": "25cm",
+   "sku_inputs": [
+    "45",
+    "",
+    ""
+   ],
+   "dimension_inputs": [
+    "20",
+    "15",
+    "25",
+    "300"
+   ],
+   "errors": [
+    "第1行的发货时间为必填项"
+   ]
+  },
+  "page_errors": [
+   "第1行的发货时间为必填项"
+  ]
+ }
+}

@@ -1,0 +1,16 @@
+{
+    "category": "toy",
+    "identity": ["浅粉色圆滚小猪毛绒玩偶", "闭眼萌系表情设计", "粉鼻头加淡粉腮红外观", "短肢圆润轮廓造型", "耳内衬粉配色设计"],
+    "unknowns": ["外层面料具体成分", "内部填充材质说明", "产品实际尺寸参数", "是否内置发声功能", "官方清洁养护说明"],
+    "art_direction": "1. 首屏展示段：买家第一眼快速建立软萌玩偶的产品识别，依据为原图完整的公仔托举正面全貌，柔化虚化原有杂乱室内背景，用奶白浅粉渐变做过渡背景，圆滚滚粉猪公仔居中放置占首屏70%视觉占比，柔光打亮绒面呈现柔和哑光观感，对应copy id为main_title、main_desc。2. 面部近景特写段：买家想要看清公仔的细节做工，依据为原图可见的刺绣闭眼线条、粉色猪鼻、淡粉腮红、耳内拼色细节，裁切放大公仔面部区域，面部占画面80%占比，清晰呈现刺绣边缘平整的外观，对应copy id为detail_face_title、detail_face_desc。3. 轮廓展示段：买家想要直观感知公仔的整体形态，依据为原图公仔完整圆滚造型、短肢外露的画面，清理背景多余杂物，完整呈现公仔蓬松敦实的身形，公仔整体占画面60%占比，直观展示可爱轮廓，对应copy id为shape_show_title、shape_show_desc。4. 日常场景段：买家想要了解公仔的摆放使用场景，打造软萌居家氛围，将公仔放置在卧室床头边，搭配浅色系小抱枕营造松弛感，公仔占画面40%占比，传递治愈陪伴的氛围，对应copy id为scene_title、scene_desc。整体1440x3120竖版长图，用不同留白比例区分板块，阅读节奏松弛柔和。",
+    "copy": [
+        {"id": "main_title", "text": "软萌小猪公仔", "role": "title"},
+        {"id": "main_desc", "text": "圆滚滚饱满造型 软萌治愈", "role": "body"},
+        {"id": "detail_face_title", "text": "萌趣面部细节", "role": "title"},
+        {"id": "detail_face_desc", "text": "刺绣眼线粉腮红 慵懒神态", "role": "body"},
+        {"id": "shape_show_title", "text": "敦实圆润造型", "role": "title"},
+        {"id": "shape_show_desc", "text": "短肢圆身 线条软萌可爱", "role": "body"},
+        {"id": "scene_title", "text": "居家陪伴摆件", "role": "title"},
+        {"id": "scene_desc", "text": "放床头书桌 装点小空间", "role": "body"}
+    ]
+}

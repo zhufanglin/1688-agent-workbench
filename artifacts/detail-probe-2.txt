@@ -1,0 +1,155 @@
+已连接 A813B9DD
+{
+  "editorCount": 1,
+  "editors": [
+    {
+      "id": "tinyMCE-0",
+      "initialized": true,
+      "mode": null,
+      "textLength": 9,
+      "htmlLength": 1814,
+      "htmlHead": "<div style=\"width: 790.0px;\"><img style=\"display: block; width: 100.0%; height: auto;\" src=\"https://cbu01.alicdn.com/img/ibank/O1CN01ZnZCBW1sG3WAs8yDz_!!2200736595738-0-cib.jpg\" alt=\"\" usemap=\"#_sdmap_0\" /> <img style=\"display: block; width: 100.0%; height: auto;\" src=\"https://cbu01.alicdn.com/img/i",
+      "container": {
+        "w": 0,
+        "h": 0,
+        "top": 0,
+        "display": "block",
+        "offsetParentNull": true
+      },
+      "settings": {
+        "images_upload_url": null,
+        "images_upload_handler": "undefined",
+        "relative_urls": true,
+        "plugins": "aliExtend,aliWindow,paste,aliTable,aliLink,cbuIbankImage,aliViewAndCode,aliGroup,aliTracelog,aliFilter,aliFlash,aliHtmlCleanner,aliNewButton,aliTemplate,aliFullscreen",
+        "toolbar": ""
+      }
+    }
+  ],
+  "iframeAncestors": [
+    {
+      "tag": "iframe",
+      "id": "tinyMCE-0_ifr",
+      "cls": "",
+      "w": 0,
+      "h": 0,
+      "offsetParentNull": true,
+      "display": "block"
+    },
+    {
+      "tag": "td",
+      "id": "",
+      "cls": "mceIframeContainer mceFirst mceLast",
+      "w": 0,
+      "h": 0,
+      "offsetParentNull": true,
+      "display": "table-cell"
+    },
+    {
+      "tag": "tr",
+      "id": "",
+      "cls": "",
+      "w": 0,
+      "h": 0,
+      "offsetParentNull": true,
+      "display": "table-row"
+    },
+    {
+      "tag": "tbody",
+      "id": "",
+      "cls": "",
+      "w": 0,
+      "h": 0,
+      "offsetParentNull": true,
+      "display": "table-row-group"
+    },
+    {
+      "tag": "table",
+      "id": "tinyMCE-0_tbl",
+      "cls": "mceLayout",
+      "w": 0,
+      "h": 0,
+      "offsetParentNull": true,
+      "display": "table"
+    },
+    {
+      "tag": "span",
+      "id": "tinyMCE-0_parent",
+      "cls": "mceEditor aliRTESkin",
+      "w": 0,
+      "h": 0,
+      "offsetParentNull": true,
+      "display": "block"
+    },
+    {
+      "tag": "div",
+      "id": "",
+      "cls": "",
+      "w": 0,
+      "h": 0,
+      "offsetParentNull": true,
+      "display": "none"
+    },
+    {
+      "tag": "div",
+      "id": "",
+      "cls": "description-editor",
+      "w": 960,
+      "h": 670,
+      "offsetParentNull": false,
+      "display": "block"
+    },
+    {
+      "tag": "div",
+      "id": "",
+      "cls": "next-tabs-tabpane active",
+      "w": 960,
+      "h": 670,
+      "offsetParentNull": false,
+      "display": "block"
+    }
+  ],
+  "uploadishButtons": [
+    {
+      "tag": "button",
+      "cls": "ant-btn ant-btn-primary ant-btn-background-ghost",
+      "text": "||插图片",
+      "w": 60,
+      "h": 28
+    },
+    {
+      "tag": "a",
+      "cls": "mceButton mceButtonEnabled mce_image",
+      "text": "|插入图片|插入图片",
+      "w": 0,
+      "h": 0
+    },
+    {
+      "tag": "a",
+      "cls": "mceButton mceButtonEnabled mce_table mceButtonLabeled",
+      "text": "|插入新表格|表格插入新表格",
+      "w": 0,
+      "h": 0
+    },
+    {
+      "tag": "a",
+      "cls": "mceButton mceButtonEnabled mce_charmap",
+      "text": "|插入特殊符号|插入特殊符号",
+      "w": 0,
+      "h": 0
+    },
+    {
+      "tag": "a",
+      "cls": "mceButton mce_link mceButtonDisabled",
+      "text": "|插入/编辑链接|插入/编辑链接",
+      "w": 0,
+      "h": 0
+    },
+    {
+      "tag": "button",
+      "cls": "ant-btn ant-btn-secondary",
+      "text": "||插入视频",
+      "w": 72,
+      "h": 28
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "source": "direct-long-v1.jpg",
+  "output": "direct-long-v1-text-corrected.png",
+  "dimensions": [
+    1440,
+    3120
+  ],
+  "method": "manual text verification + real Chinese font replacement",
+  "font": "Microsoft YaHei",
+  "patches": [
+    {
+      "box": [
+        187,
+        1798,
+        498,
+        1856
+      ],
+      "text": "细看瓶身图案",
+      "size": 48,
+      "xy": [
+        195,
+        1807
+      ]
+    },
+    {
+      "box": [
+        130,
+        2437,
+        291,
+        2484
+      ],
+      "text": "工作间隙",
+      "size": 36,
+      "xy": [
+        140,
+        2442
+      ]
+    },
+    {
+      "box": [
+        319,
+        2437,
+        479,
+        2484
+      ],
+      "text": "朋友小聚",
+      "size": 36,
+      "xy": [
+        330,
+        2442
+      ]
+    }
+  ],
+  "pixels_outside_patch_boxes_changed": 0,
+  "new_model_calls": 0,
+  "limitation": "Bottle microtext unchanged; full OCR pipeline not implemented"
+}

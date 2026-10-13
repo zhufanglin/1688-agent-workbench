@@ -1,0 +1,43 @@
+# 从 backend/pyproject.toml 抄出来的一份固定清单。
+#
+# 为什么单独抄一份而不是让服务器直接 `pip install .`：
+# 服务器上装依赖时最怕"今天能装、明天装不上"（上游发了新版本）。
+# 这里把大版本钉住，和 pyproject 一致；pyproject 仍是唯一真相，
+# 改了那边记得回来同步这一份。
+#
+# Python 必须 >= 3.12（Ubuntu 22.04 自带的 3.10 不够，见 deploy/README-部署.md）。
+pypdf>=6,<7
+xlrd>=2,<3
+fastapi>=0.116
+uvicorn[standard]>=0.35
+sqlalchemy>=2.0
+pydantic-settings>=2.10
+openai>=2.0
+python-multipart>=0.0.20
+httpx>=0.28
+Pillow>=11
+# 下面两个是"看起来跟部署无关、其实最容易在服务器上炸"的：
+#   * rapidocr-onnxruntime 要拉 ONNX 运行时；
+#   * opencv-python 需要系统的 libGL / libglib，否则 `import cv2` 直接报
+#     "libGL.so.1: cannot open shared object file"。
+# 所以安装脚本里必须先 apt 装 libgl1 libglib2.0-0（见 install_ubuntu.sh）。
+rapidocr-onnxruntime==1.4.4
+opencv-python==4.11.0.86
+
+# ---- 2026-09-15 补：三个"代码直接 import、但一直没声明"的包 ----
+#
+# **openpyxl 是真的漏了**：`app/services/folder_intake/workbook.py` 用它读
+# 参数表的 .xlsx。本机的 venv 里碰巧装着，所以本地一路都正常；
+# **在全新装出来的服务器上第一次跑 `run_create_draft_3c.py` 就当场炸**：
+#     ModuleNotFoundError: No module named 'openpyxl'
+# —— 典型的"在我机器上是好的"。
+#
+# numpy / python-dotenv 目前能靠 opencv-python、pydantic-settings **传递**带进来，
+# 所以之前没暴露。但"能带上"是运气不是契约（上游改一次依赖树就没了），
+# 代码直接 import 的东西就该自己声明。
+#
+# 教训：**别用"本地能跑"当依赖清单完整的证据。**
+# 干净的 venv 才是判据 —— 这次就是干净的服务器把它顶出来的。
+openpyxl>=3.1
+numpy>=1.26
+python-dotenv>=1.0

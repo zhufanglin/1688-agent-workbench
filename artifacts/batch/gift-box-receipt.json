@@ -1,0 +1,316 @@
+{
+  "run_id": "f5608055-a1a6-4c09-ab88-e103e4a5b89a",
+  "request_id": "batch-gift-box-0915-185656",
+  "task_id": null,
+  "driver": "cdp",
+  "status": "PASSED",
+  "mode": "browser",
+  "draft_id": "6aa924f0e4b04ea4fc48f99c",
+  "category_id": null,
+  "confirmation_id": "c188884b-f00e-4271-be9c-b7751d6b7187",
+  "title_readback": null,
+  "replaced_main_image_url": null,
+  "browser_executed": true,
+  "platform_saved": true,
+  "published": false,
+  "publish_requested": false,
+  "steps": [
+    {
+      "name": "create_draft",
+      "label": "新建草稿",
+      "status": "passed",
+      "detail": "已在「现货」下打开 包装 > 礼品包装 > 文旅礼品包装纸盒 的发布表单（页面显示：包装礼品包装文旅礼品包装纸盒）；草稿号等保存时由平台分配"
+    },
+    {
+      "name": "read_page",
+      "label": "读取发布页",
+      "status": "passed",
+      "detail": "草稿 None，页面状态 complete，页面类目 包装礼品包装文旅礼品包装纸盒；类目路径与资料一致"
+    },
+    {
+      "name": "title",
+      "label": "填写标题并读回",
+      "status": "passed",
+      "detail": "写入 26 字，读回一致"
+    },
+    {
+      "name": "main_image",
+      "label": "上传主图",
+      "status": "passed",
+      "detail": "已上传 5 张主图并插入空的主图槽"
+    },
+    {
+      "name": "detail_image",
+      "label": "上传详情图",
+      "status": "skipped",
+      "detail": "资料里没有详情图素材（media 中 role=detail 为空），本次未处理详情页"
+    },
+    {
+      "name": "category_attributes",
+      "label": "核对类目属性",
+      "status": "passed",
+      "detail": "用途范围=礼品包装盒；原产国/地区=中国"
+    },
+    {
+      "name": "single_sku",
+      "label": "填写单个SKU",
+      "status": "passed",
+      "detail": "1000 件 → 9999.00"
+    },
+    {
+      "name": "dimensions",
+      "label": "填写件重尺",
+      "status": "passed",
+      "detail": "长度(length_cm)=20；宽度(width_cm)=15；高度(height_cm)=8；重量(weight_g)=120"
+    },
+    {
+      "name": "compare",
+      "label": "逐项比对",
+      "status": "passed",
+      "detail": "页面读回与写入一致"
+    },
+    {
+      "name": "save_draft",
+      "label": "保存草稿",
+      "status": "passed",
+      "detail": "已点击保存草稿（本步骤不发布）；新草稿编号 6aa924f0e4b04ea4fc48f99c；这次运行没有绑定资料任务，草稿编号无法自动记账，请手工留存"
+    }
+  ],
+  "evidence": [
+    "00-新建草稿表单.png",
+    "01-页面已读取.png",
+    "02-主图处理完成.png",
+    "02c-类目属性处理完成.png",
+    "03-逐项比对.png",
+    "04-保存草稿后.png"
+  ],
+  "plan": {
+    "draft_id": "",
+    "category_id": null,
+    "category_name": "包装 > 礼品包装 > 文旅礼品包装纸盒",
+    "create_draft": true,
+    "platform_category": "包装 > 礼品包装 > 文旅礼品包装纸盒",
+    "product_type": "现货",
+    "title": "圣诞礼盒定制 多款式圣诞礼品包装纸盒 源头工厂可定制",
+    "main_images": [
+      {
+        "path": "/opt/20260723包装类图片及基本订制参数/彩盒类图片/其它未分类彩盒图片/圣诞礼物彩盒/2021.11.18圣诞盒子主图01.jpg",
+        "sha256": null
+      },
+      {
+        "path": "/opt/20260723包装类图片及基本订制参数/彩盒类图片/其它未分类彩盒图片/圣诞礼物彩盒/2021.11.18圣诞盒子主图02.jpg",
+        "sha256": null
+      },
+      {
+        "path": "/opt/20260723包装类图片及基本订制参数/彩盒类图片/其它未分类彩盒图片/圣诞礼物彩盒/2021.11.18圣诞盒子主图03.jpg",
+        "sha256": null
+      },
+      {
+        "path": "/opt/20260723包装类图片及基本订制参数/彩盒类图片/其它未分类彩盒图片/圣诞礼物彩盒/2021.11.18圣诞盒子主图04.jpg",
+        "sha256": null
+      },
+      {
+        "path": "/opt/20260723包装类图片及基本订制参数/彩盒类图片/其它未分类彩盒图片/圣诞礼物彩盒/2021.11.18圣诞盒子主图05.jpg",
+        "sha256": null
+      }
+    ],
+    "main_images_dropped": 0,
+    "media_not_written": [],
+    "detail_images": [],
+    "detail_image_mode": "keep",
+    "category_attributes": [
+      {
+        "id": "2360",
+        "name": "用途范围",
+        "value": "礼品包装盒",
+        "options_known": true,
+        "free_input": true
+      },
+      {
+        "id": "902",
+        "name": "原产国/地区",
+        "value": "中国",
+        "options_known": true,
+        "free_input": true
+      }
+    ],
+    "category_template": {
+      "file": "gift-box.json",
+      "category_path": [
+        "包装",
+        "礼品包装",
+        "文旅礼品包装纸盒"
+      ],
+      "attribute_count": 17
+    },
+    "material_verified": false,
+    "mapping": {
+      "price": "9999.00",
+      "stock": 1000,
+      "price_tiers": [
+        {
+          "quantity": 1000,
+          "price": "9999.00"
+        }
+      ],
+      "length_cm": 20,
+      "width_cm": 15,
+      "height_cm": 8,
+      "weight_g": 120
+    },
+    "mapping_from_material": [],
+    "mapping_overridden": [
+      "height_cm",
+      "length_cm",
+      "price",
+      "price_tiers",
+      "stock",
+      "weight_g",
+      "width_cm"
+    ],
+    "mapping_notes": [],
+    "steps": [
+      "create_draft",
+      "read_page",
+      "title",
+      "main_image",
+      "detail_image",
+      "category_attributes",
+      "single_sku",
+      "dimensions",
+      "compare",
+      "save_draft"
+    ],
+    "save_draft": true,
+    "publish": false,
+    "main_image_mode": "keep",
+    "replaces_main_image": false,
+    "blocked_reasons": []
+  },
+  "blocked_reasons": [],
+  "red_lines": {
+    "publish": "默认不发布：发布是单独开关，要显式打开并单独确认，且进内容指纹；表单有一步没通过就不发",
+    "price_source": "价格与库存必须由调用方显式提供，不从模型猜测",
+    "category_attributes": "平台类目属性、发货地址、发货时间不由执行器决定",
+    "detail_images": "详情图只按资料插入，不删除也不清空草稿已有的详情内容",
+    "draft_only": "只操作草稿；保存草稿需要显式确认不发布",
+    "reload_before_run": "写已有草稿前会重新加载草稿页，这一页上未保存的手工改动会丢失（新建草稿不受影响）",
+    "create_draft": "新建草稿只走 1688 自己的类目选择页，必须指明平台类目与商品类型；不复制、不克隆已有商品"
+  },
+  "manual_checklist": [
+    {
+      "key": "send_address",
+      "label": "发货地址",
+      "reason": "1688 草稿态不保存该字段，重开草稿会回到“请选择发货地址”",
+      "required_before_publish": true,
+      "state": "not_reported_now",
+      "detail": null,
+      "page_signal": null
+    },
+    {
+      "key": "buyer_protection_delivery_time",
+      "label": "买家保障发货时间",
+      "reason": "发布前必填（平台原文：第1行的发货时间为必填项）；1688 草稿态不保存该字段，保存后重开仍为空。它是对买家的承诺，不由执行器替你决定 —— 可选值（实测读出）：当日发 / 24小时发货 / 48小时发货 / 72小时发货 / 4天发货 / 5天发货 / 6天发货 / 7天发货 / 10天发货 / 15天发货 / 20天发货",
+      "required_before_publish": true,
+      "state": "page_reported",
+      "detail": "第1行的发货时间为必填项",
+      "page_signal": "第1行的发货时间为必填项"
+    },
+    {
+      "key": "category_attributes",
+      "label": "类目属性",
+      "reason": "属性参与搜索召回（买家按属性筛选时能否搜到你）；计划里给了值就自动填，没给就人工补",
+      "required_before_publish": true,
+      "state": "not_reported_now",
+      "detail": null,
+      "page_signal": null
+    },
+    {
+      "key": "primary_image_ratio",
+      "label": "首张主图比例",
+      "reason": "非 1:1 的主图会被平台前端校验拦截保存",
+      "required_before_publish": true,
+      "state": "not_reported_now",
+      "detail": null,
+      "page_signal": null
+    }
+  ],
+  "publish_ready": false,
+  "publish_note": "默认只写草稿。开启发布后会点击平台底部的「同意协议条款，我要发布」——那是不可逆动作，而且发布前请逐项清理下面的人工清单，不要只依赖草稿页是否报错。",
+  "message": "填写与读回一致；未执行发布",
+  "created_draft": {
+    "product_type": "现货",
+    "platform_category": "包装 > 礼品包装 > 文旅礼品包装纸盒",
+    "page_category": "包装礼品包装文旅礼品包装纸盒"
+  },
+  "page_category": {
+    "id": "1033008",
+    "name": "包装礼品包装文旅礼品包装纸盒"
+  },
+  "main_images": {
+    "requested": 5,
+    "uploaded": 5,
+    "mode": "keep"
+  },
+  "category_attributes": {
+    "template": {
+      "file": "gift-box.json",
+      "category_path": [
+        "包装",
+        "礼品包装",
+        "文旅礼品包装纸盒"
+      ],
+      "attribute_count": 17
+    },
+    "attempted": 2,
+    "written": [
+      "用途范围=礼品包装盒",
+      "原产国/地区=中国"
+    ],
+    "unchanged": [],
+    "problems": [],
+    "unverifiable": []
+  },
+  "readback": {
+    "title": "圣诞礼盒定制 多款式圣诞礼品包装纸盒 源头工厂可定制",
+    "main_image_count": 5,
+    "main_images": [
+      "FFC1Ix2Y6KB1chua_!!2200736595738-0-cib.jpg",
+      "V99tTn0ww6E1chua_!!2200736595738-0-cib.jpg",
+      "6TYcn0O7ogE1chua_!!2200736595738-0-cib.jpg",
+      "Xur6yhZphPF1chua_!!2200736595738-0-cib.jpg",
+      "v88rqIrF9ID1chua_!!2200736595738-0-cib.jpg"
+    ],
+    "color_spec": null,
+    "height_spec": null,
+    "sku_inputs": [
+      "",
+      "",
+      ""
+    ],
+    "dimension_inputs": [
+      "20",
+      "15",
+      "8",
+      "120"
+    ],
+    "errors": [
+      "以下 * 属性为必填项",
+      "上架库存必填且大于等于最小起订量",
+      "第1行的发货时间为必填项"
+    ]
+  },
+  "price_ladder_readback": [
+    [
+      "1000",
+      "9999"
+    ]
+  ],
+  "page_errors": [
+    "以下 * 属性为必填项",
+    "上架库存必填且大于等于最小起订量",
+    "第1行的发货时间为必填项"
+  ],
+  "created_draft_id": "6aa924f0e4b04ea4fc48f99c",
+  "draft_bound_to_task": false
+}

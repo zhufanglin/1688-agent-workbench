@@ -1,0 +1,39 @@
+/* Motion rhythm from 1688-agent-workbench/src/styles.css and workspace-motion.css. */
+button,a,input,select,textarea,summary{transition:background-color .18s ease,color .18s ease,border-color .18s ease,box-shadow .18s ease,transform .18s ease}
+button:active:not(:disabled){transform:translateY(1px) scale(.99)}
+@keyframes studio-page-in{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+@keyframes studio-fade-in{from{opacity:0}to{opacity:1}}
+@keyframes studio-modal-in{from{opacity:0;transform:translateY(8px) scale(.985)}to{opacity:1;transform:none}}
+@keyframes studio-modal-out{from{opacity:1;transform:none}to{opacity:0;transform:translateY(8px) scale(.985)}}
+@keyframes studio-fade-out{from{opacity:1}to{opacity:0}}
+@media(prefers-reduced-motion:no-preference){
+ .studio-grid{animation:studio-page-in .22s ease both}
+ .inspiration,.waiting,.result-space,.reference,.exact-copy,.edit-box,.toast{animation:studio-page-in .22s ease both}
+ .overlay{animation:studio-fade-in .16s ease both}
+ .dialog{animation:studio-modal-in .2s ease both}
+ [data-modal-closing=true] .overlay{animation:studio-fade-out .2s ease both}
+ [data-modal-closing=true] .dialog{animation:studio-modal-out .2s ease both;pointer-events:none}
+ .options-panel{transition:opacity .18s ease,transform .22s ease,visibility .22s ease}
+ .image-stage img{animation:studio-fade-in .22s ease both}
+ .example-card{transition:transform .18s ease,box-shadow .18s ease}
+}
+@media(min-width:1101px){
+ /* 按 runninghub 应用详情页重排后：**两栏**（原来是 参数/主区/参数 三栏）。
+    参数全部集中在左栏（素材+需求+模板+技能+模型+生成），主区在右。 */
+ .studio-grid{transition:grid-template-columns .22s ease;grid-template-columns:360px minmax(0,1fr)}
+ /* "收起制作选项"原来的动作是收掉右栏。参数搬到左栏之后，
+    它改成收掉整个左栏 —— 效果是画布占满整宽（按钮在画布工具栏里，随时能展开回来）。 */
+ .studio-grid.collapsed{grid-template-columns:0px minmax(0,1fr)}
+ .studio-grid.collapsed .input-panel{opacity:0;visibility:hidden;pointer-events:none;transform:translateX(-12px);padding-left:0;padding-right:0;border:0;overflow:hidden}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+/* 原来这里是「生成按钮固定在视口右下角，飘在滚动内容之外」：
+     .generate-footer{position:fixed;right:0;bottom:0;width:286px}
+   参数搬到左栏之后就不成立了 —— 它现在长在参数栏底部，跟着那一栏走。
+   改成 sticky：左栏自己滚，但生成按钮**始终贴在这一栏的可见底边**，
+   不会因为参数变多而被滚出屏幕（这是原来那个 fixed 想解决的问题）。 */
+.studio-grid{animation-name:studio-fade-in}
+.generate-footer{position:sticky;bottom:0;z-index:30;width:auto;margin:0;padding:14px 0 max(12px,env(safe-area-inset-bottom));background:#fffefb;border-top:1px solid var(--line);box-shadow:0 -6px 20px #263f7009}
+.generate-footer .generate-button{width:100%}
+@media(max-width:900px){.generate-footer{position:static;width:100%;padding:12px 0 max(12px,env(safe-area-inset-bottom));box-shadow:none}.generate-footer>div{margin-bottom:8px}.generate-footer>small{margin-top:7px}}
+.assistant-recipe{margin:12px 0;padding:12px;border:1px solid #dce6f5;border-radius:12px;background:#f5f8ff;font-size:12px;line-height:1.65;color:#445575}.assistant-recipe p{margin:6px 0}.assistant-recipe small{color:#728096}

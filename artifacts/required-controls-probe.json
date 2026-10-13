@@ -1,0 +1,54 @@
+{
+  "是否进口": {
+    "found": false
+  },
+  "是否可进口": {
+    "found": false
+  },
+  "进口": {
+    "found": true,
+    "hits": [
+      {
+        "tag": "SCRIPT",
+        "cls": "",
+        "text": "window.contextPath = \"/industry\";\nwindow",
+        "moduleCls": null
+      }
+    ]
+  },
+  "delivery_row": {
+    "found": true,
+    "inputs": [
+      {
+        "placeholder": "请输入",
+        "value": "1"
+      },
+      {
+        "placeholder": "请输入",
+        "value": "库存上限"
+      },
+      {
+        "placeholder": "",
+        "value": ""
+      }
+    ],
+    "current": "请选择发货时间",
+    "trigger": {
+      "x": 651,
+      "y": -250
+    }
+  },
+  "delivery_options": [
+    "当日发",
+    "24小时发货",
+    "48小时发货",
+    "72小时发货",
+    "4天发货",
+    "5天发货",
+    "6天发货",
+    "7天发货",
+    "10天发货",
+    "15天发货",
+    "20天发货"
+  ]
+}

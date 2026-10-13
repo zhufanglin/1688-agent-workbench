@@ -1,0 +1,21 @@
+{
+  "model": "doubao-seed-2-0-lite-260428",
+  "kind": "vision",
+  "status": "completed",
+  "actual_cost": null,
+  "automatic_retries": 0,
+  "usage": {
+    "input_tokens": 6923,
+    "input_tokens_details": {
+      "cache_write_tokens": null,
+      "cached_tokens": 0
+    },
+    "output_tokens": 2810,
+    "output_tokens_details": {
+      "reasoning_tokens": 1723
+    },
+    "total_tokens": 9733,
+    "compute_units": null
+  },
+  "elapsed_seconds": 62.3
+}

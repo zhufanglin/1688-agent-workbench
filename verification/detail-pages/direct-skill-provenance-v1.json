@@ -1,0 +1,60 @@
+{
+  "requested_calls": 1,
+  "input_roles": [
+    "real product identity",
+    "user-selected full-page design reference"
+  ],
+  "provider_reference": "https://docs.byteplus.com/api/docs/ModelArk/1824121",
+  "user_override": "one native 1440x3120 canvas, five internally designed sections, no local composition or typography",
+  "skill": "xinghe-ecommerce-detail",
+  "files": [
+    {
+      "sha256": "1f4c7a7cda0c05ce235a0093b2de609a84129fd24d9ff06f157513d598d1fd5e",
+      "file": "SKILL.md"
+    },
+    {
+      "sha256": "1ad1a757bbd0f134601d980004726da56338e07736a6962bbb60288ab83e21a7",
+      "file": "references/food-page-structures.md"
+    },
+    {
+      "sha256": "f8dacfe9d29adecf45e0b86f97ed83f8f5905b84c888f6758ac203f8b40c1e67",
+      "file": "references/buyer-demand-strategy.md"
+    },
+    {
+      "sha256": "091e8592b1a6496069051982effdb5f4dc8aa2414e0e1fa69f54d89c0ab1a7e0",
+      "file": "references/page-planning-strategy.md"
+    },
+    {
+      "sha256": "43019c7f7cc1b54751942017f7f8861e6e4e68af3f8cd1688de42ca9390a7b85",
+      "file": "references/page-task-table.md"
+    },
+    {
+      "sha256": "6d448d75aebdc262a428120e595ee4bb6eb64f56d697ee06a2cd705319dc1530",
+      "file": "references/scene-layout-standard.md"
+    },
+    {
+      "sha256": "460de8b6cd3dd1a59484a71294e8cd4b41a2067d5f16dfdb2855ed5085aef9eb",
+      "file": "references/style-system-standard.md"
+    },
+    {
+      "sha256": "d0b2e325f60eafc78725f572a5033d9148d232ff20e0bb089f881327debcd01c",
+      "file": "references/design-strength-system.md"
+    },
+    {
+      "sha256": "27672424d2b06f0e93f8524d92ad1bd5a19573a5c50a77282b6ffe7547969946",
+      "file": "references/anti-template-check.md"
+    },
+    {
+      "sha256": "1921b2ac2ec1b75562512f5b2bd11af7b035ba6b60c550d7f0c11df7be9e08df",
+      "file": "references/product-consistency-physics.md"
+    },
+    {
+      "sha256": "b9016f037920de14593b9acc66ed29a460b113e88f808ebbf084652d4e8b089d",
+      "file": "references/prompt-contract.md"
+    },
+    {
+      "sha256": "427c9a0230f2bba0742a66a01ee70e66e2279abd07793e57c6d4c7755eba08f6",
+      "file": "references/compliance.md"
+    }
+  ]
+}

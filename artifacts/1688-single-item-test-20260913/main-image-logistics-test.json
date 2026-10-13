@@ -1,0 +1,96 @@
+{
+  "test": "第 4 步 主图上传 + 物流信息补齐（发货地址 / 运费模板 / 发货时间）",
+  "date": "2026-09-13",
+  "draftId": "6aa66093e4b0b49e2e8873c4",
+  "draftUrl": "https://offer-new.1688.com/popular/publish.htm?draftId=6aa66093e4b0b49e2e8873c4",
+  "method": "CDP（Chrome DevTools Protocol）直连真 Chrome 9222；跨域 iframe 通过 Page.createIsolatedWorld 进入",
+  "status": "completed_with_platform_limitation",
+
+  "mainImage": {
+    "source": "C:\\Users\\30290\\Desktop\\电商部署\\微信图片_20260910112308_137_10.jpg",
+    "source2": "C:\\Users\\30290\\Desktop\\电商部署\\微信图片_20260911204656_147_10.jpg",
+    "uploadPath": "主图槽位 → 添加图片 → 弹层 iframe(picman.1688.com) → 我的电脑 → 本地文件 input → 插入图片",
+    "uploaded": [
+      "https://cbu01.alicdn.com/img/ibank/O1CN01B5IfGUJcANI2BxHU_!!2200736595738-0-cib.jpg (1080x1080)",
+      "https://cbu01.alicdn.com/img/ibank/O1CN01xc2t4ZPp5MD2BxHU_!!2200736595738-0-cib.jpg (1080x1080, 本地裁切后重传)"
+    ],
+    "roundTrip": {
+      "filled": 2,
+      "afterReopen": 2,
+      "persisted": true,
+      "evidence": "verify_reopen.py 冷加载后 mainImageCount=2（另有白底图自动图 1 张）"
+    },
+    "pitfalls": [
+      "上传弹层是跨域 iframe（picman.1688.com），document.querySelectorAll / agent-browser eval 在主文档里完全看不到弹层内容",
+      "第一次上传的 微信图片_20260911204656 在站上被判为 1279x1706 非 1:1，触发 FE:VALIDATE_BLOCKING，保存被前端拦截",
+      "解决：本地 Pillow 中心裁切为 1:1 后删掉旧图重传"
+    ]
+  },
+
+  "logistics": {
+    "发货地址": {
+      "action": "下拉选择第 1 项：广东省 深圳市 龙华区 大浪街道 安丰工业区B栋（id=30744575，卖家后台已存在的真实地址）",
+      "inSavePayload": true,
+      "payloadValue": "cbuSendAddress.value = 30744575",
+      "persistedAfterReopen": false,
+      "reopenDisplay": "请选择发货地址（下拉可正常加载 2 个地址，但无选中项）"
+    },
+    "运费模板": {
+      "action": "沿用已存在的模板「国内物流运费设置」（id=15453532），运费模式=使用运费模板",
+      "inSavePayload": true,
+      "payloadValue": "freight.freightType=T, freight.freightId=15453532",
+      "persistedAfterReopen": "partial",
+      "reopenDisplay": "使用运费模板 / 国内物流运费设置（可由模板接口默认带出，无法区分是否持久化）"
+    },
+    "发货时间": {
+      "action": "买家保障-发货时间 下拉选择「48小时发货」",
+      "inSavePayload": true,
+      "payloadValue": "buyerProtection.selectedServices.dsc[0].steps[0].value = ssbxsfh（48小时发货）",
+      "persistedAfterReopen": false,
+      "reopenDisplay": "请选择发货时间（且仍报「第1行的发货时间为必填项」）"
+    },
+    "件重尺": {
+      "action": "SKU 行填写 长20cm / 宽15cm / 高25cm / 重量300g",
+      "inSavePayload": true,
+      "payloadValue": "officialLogistics.skuInfo[0] = {length:20,width:15,height:25,weight:300,volume:7500}",
+      "persistedAfterReopen": true
+    }
+  },
+
+  "save": {
+    "endpoint": "POST /popular/draftSubmit.htm",
+    "response": "{\"success\":true,\"data\":{\"draftId\":\"6aa66093e4b0b49e2e8873c4\"}}",
+    "payloadSize": "13972 chars",
+    "payloadEvidence": "real-browser-evidence/payloads/draftSubmit-full.json",
+    "frontendValidationBeforeFix": "FE:VALIDATE_BLOCKING / ERR_primaryPicture=您的第2张主图不满足1:1比例要求",
+    "errorsAfterAllFixes": []
+  },
+
+  "conclusion": {
+    "ok": [
+      "主图（2 张 1:1）上传 + 保存 + 冷加载回读全部一致",
+      "件重尺（长宽高重量）持久化成功",
+      "死区已突破：跨域图片弹层可被完整自动化（切页签 → 推文件 → 插入）",
+      "保存请求可被完整抓取与校验（payload 对照）"
+    ],
+    "platformLimitation": [
+      "发货地址 / 买家保障发货时间：能正确写入草稿提交报文，但 1688 草稿态不在服务端保留，重新打开即丢失",
+      "冷加载响应中完全检索不到地址 id(30744575)，地址下拉能加载 2 个地址却无选中项 → 属于服务端草稿保存范围问题，非自动化缺陷",
+      "推测需在「发布」环节才落库；本次严格遵守不点击「我要发布」"
+    ],
+    "nextSteps": [
+      "第 5 步：详情信息（Iframe / TinyMCE 编辑器）",
+      "需要你决定：发货地址与发货时间是否改为「发布时再设置」，或先做一次真实发布验证其落库"
+    ]
+  },
+
+  "scripts": [
+    "scripts/cdp_client.py（CDP 客户端，单读线程）",
+    "scripts/cdp_frame.py（跨域 iframe 内执行 JS）",
+    "scripts/cdp_click.py（真实鼠标点击）",
+    "scripts/cdp_fill.py（React 受控输入真实键入）",
+    "scripts/upload_main_image.py（图片弹层自动上传）",
+    "scripts/cdp_save.py / cdp_net.py / cdp_dump_payload.py（保存与抓包取证）",
+    "scripts/verify_reopen.py（冷加载回读核对）"
+  ]
+}

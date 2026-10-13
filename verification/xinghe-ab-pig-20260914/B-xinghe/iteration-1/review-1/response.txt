@@ -1,0 +1,63 @@
+{
+    "product_status": "consistent",
+    "layout_status": "consistent",
+    "issues": [],
+    "text": [
+        {
+            "id": "main_hero",
+            "box": [45, 40, 505, 82],
+            "observed": "软萌小猪玩偶",
+            "legible": true,
+            "ocr_indices": [0]
+        },
+        {
+            "id": "main_hero_desc",
+            "box": [70, 85, 360, 110],
+            "observed": "圆滚滚造型 软萌治愈",
+            "legible": true,
+            "ocr_indices": [1]
+        },
+        {
+            "id": "face_detail",
+            "box": [668, 365, 970, 395],
+            "observed": "做工细腻工整",
+            "legible": true,
+            "ocr_indices": [2]
+        },
+        {
+            "id": "face_detail_desc",
+            "box": [670, 400, 968, 419],
+            "observed": "刺绣平整绒面顺滑干净",
+            "legible": true,
+            "ocr_indices": [3]
+        },
+        {
+            "id": "bedroom_scene",
+            "box": [42, 550, 356, 585],
+            "observed": "百搭摆放好看",
+            "legible": true,
+            "ocr_indices": [4]
+        },
+        {
+            "id": "bedroom_scene_desc",
+            "box": [43, 590, 355, 608],
+            "observed": "床头桌面随手放置都和谐",
+            "legible": true,
+            "ocr_indices": [5]
+        },
+        {
+            "id": "daily_interact",
+            "box": [666, 810, 963, 838],
+            "observed": "日常软萌相伴",
+            "legible": true,
+            "ocr_indices": [6]
+        },
+        {
+            "id": "daily_interact_desc",
+            "box": [668, 843, 961, 860],
+            "observed": "闲暇把玩消解小烦闷",
+            "legible": true,
+            "ocr_indices": [7]
+        }
+    ]
+}

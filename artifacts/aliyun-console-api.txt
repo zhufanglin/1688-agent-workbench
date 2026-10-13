@@ -1,0 +1,8 @@
+  POST https://ecsnew.console.aliyun.com/data/api.json
+      query: action=DescribeResources
+      post : action=DescribeResources&collina=&params=%7B%22Product%22%3A%22Ecs%22%2C%22ResourceType%22%3A%22Instance%22%2C%22RegionId%22%3A%22cn-hangzhou%22%2C%22Global%22%3Atrue%2C%22MaxItems%22%3A25%2C%22Filter.1.AttributeName%22%3A%22InstanceChargeType%22%2C%22Filter.1.AttributeValue%22%3A%22PostPaid%22%2C%22Filter.1.Operation%22%3A%22equal%22%2C%22Filter.2.AttributeName%22%3A%22SpotStrategy%22%2C%22Filter.2.AttributeValue%22%3A%22SpotWithPriceLimit%2CSpotAsPriceGo%22%2C%22Filter.2.Operation%22%3A%22equal%22%7D&product=ecs20160314&region=cn-hangzhou&secToken=v7cBupBnRL3H7Of8Fx3x83&token=Y475a53294d0316
+  POST https://fecs.console.aliyun.com/data/api.json
+      query: _fetcher_=resource-manager__ListResourceGroupsWithAuthDetails
+      post : product=resource-manager&action=ListResourceGroupsWithAuthDetails&params=%7B%22PageNumber%22%3A1%2C%22PageSize%22%3A100%2C%22Status%22%3A%22OK%22%2C%22ResourceRegionId%22%3A%22cn-hangzhou%22%2C%22ResourceTypes.1.Service%22%3A%22ecs%22%2C%22ResourceTypes.1.ResourceTypeCode%22%3A%22instance%22%7D&collina=&umid=C1789452348001630126968611789459373395143&sec_token=
+
+完整抓包已落盘：C:\Users\30290\Desktop\电商部署\1688-agent-workbench\artifacts\aliyun-console-api.json

@@ -1,0 +1,203 @@
+已连接 A813B9DD
+
+=== 详情编辑器区块 ===
+{
+  "tabs": [],
+  "panes": [],
+  "buttons": [
+    {
+      "text": "更新模板",
+      "cls": "ant-btn ant-btn-default",
+      "w": 72,
+      "h": 28,
+      "visible": true
+    },
+    {
+      "text": "存为新模板",
+      "cls": "ant-btn ant-btn-default",
+      "w": 84,
+      "h": 28,
+      "visible": true
+    },
+    {
+      "text": "间距设置",
+      "cls": "ant-btn ant-btn-default",
+      "w": 72,
+      "h": 28,
+      "visible": true
+    },
+    {
+      "text": "预览电脑端",
+      "cls": "ant-btn ant-btn-default",
+      "w": 84,
+      "h": 28,
+      "visible": true
+    },
+    {
+      "text": "刷新详情描述",
+      "cls": "ant-btn ant-btn-default",
+      "w": 96,
+      "h": 28,
+      "visible": true
+    },
+    {
+      "text": "高级编辑",
+      "cls": "ant-btn ant-btn-primary ant-btn-background-ghost",
+      "w": 72,
+      "h": 28,
+      "visible": true
+    },
+    {
+      "text": "插商品",
+      "cls": "ant-btn ant-btn-primary ant-btn-background-ghost",
+      "w": 60,
+      "h": 28,
+      "visible": true
+    },
+    {
+      "text": "插文本支持富文本",
+      "cls": "ant-btn ant-btn-primary ant-btn-background-ghost",
+      "w": 60,
+      "h": 28,
+      "visible": true
+    },
+    {
+      "text": "插图片",
+      "cls": "ant-btn ant-btn-primary ant-btn-background-ghost",
+      "w": 60,
+      "h": 28,
+      "visible": true
+    },
+    {
+      "text": "清 空",
+      "cls": "ant-btn ant-btn-primary ant-btn-background-ghost",
+      "w": 51,
+      "h": 28,
+      "visible": true
+    },
+    {
+      "text": "商品描述模板",
+      "cls": "mceButton mceButtonEnabled mce_aliTemplate mceButt",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "text": "插入图片",
+      "cls": "mceButton mceButtonEnabled mce_image",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "text": "表格插入新表格",
+      "cls": "mceButton mceButtonEnabled mce_table mceButtonLabe",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "text": "全屏切换全屏模式new",
+      "cls": "mceButton mceButtonEnabled mce_fullscreen mceButto",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "text": "优化排版",
+      "cls": "mceButton mceButtonEnabled mce_htmlCleanner mceBut",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "text": "撤销(Ctrl+Z)",
+      "cls": "mceButton mce_undo mceButtonDisabled",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "text": "重做(Ctrl+Y)",
+      "cls": "mceButton mce_redo mceButtonDisabled",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "text": "粗体(Ctrl+B)",
+      "cls": "mceButton mceButtonEnabled mce_bold",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "text": "斜体(Ctrl+I)",
+      "cls": "mceButton mceButtonEnabled mce_italic",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "text": "下划线(Ctrl+U)",
+      "cls": "mceButton mceButtonEnabled mce_underline",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "text": "删除线",
+      "cls": "mceButton mceButtonEnabled mce_strikethrough",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "text": "居左对齐",
+      "cls": "mceButton mceButtonEnabled mce_justifyleft",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "text": "居中对齐",
+      "cls": "mceButton mceButtonEnabled mce_justifycenter",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    },
+    {
+      "text": "居右对齐",
+      "cls": "mceButton mceButtonEnabled mce_justifyright",
+      "w": 0,
+      "h": 0,
+      "visible": false
+    }
+  ]
+}
+
+点击前：6 帧，0 个可见弹层
+「插图片」按钮位置：(1281, 365) text='插图片'
+点击方式：真实鼠标
+
+=== 点击后新增的帧 ===
+      [0] A813B9DD  https://offer-new.1688.com/popular/publish.htm?draftId=6aa66093e4b0b49e2e8873c4
+      [1] 9CE2B862  https://offer-new.1688.com/popular/publish.htm?draftId=6aa66093e4b0b49e2e8873c4
+      [1] 8CBDB242  https://offer-new.1688.com/popular/publish.htm?draftId=6aa66093e4b0b49e2e8873c4
+      [1] 95A64C5B  https://xstore.insights.1688.com/index.html?at_iframe=1&versionId=CAEQFBiBgMDcoZfp1BciIGViNWE3YWZjN2EwMTRiYmZiODY5MWE4ZT
+      [1] 30DDA35B  about:blank
+  NEW [1] B078CC39  https://picman.1688.com/album/picman/picker.htm?messageId=ibankpicker_id_1789370764979_956261134587112&sceneType=hexwork
+
+=== 点击后可见弹层 ===
+  800x574 <div> 'ui-dialog ui-draggable' (新出现)
+      文本：插入图片关闭 管理相册
+      iframe：https://picman.1688.com/album/picman/picker.htm?messageId=ibankpicker_id_1789370764979_956261134587112&sceneTy
+  800x574 <div> 'ibank-picker-dialog' (新出现)
+      文本：插入图片关闭 管理相册
+      iframe：https://picman.1688.com/album/picman/picker.htm?messageId=ibankpicker_id_1789370764979_956261134587112&sceneTy
+  1521x730 <div> 'ui-dialog-overlay' (新出现)
+
+=== 点击后的浏览器标签页 ===
+  - 深圳市羊诚印刷制品有限公司店铺推荐                      | https://ycyszp.1688.com/
+  - 1688 专项 Agent 工作台                      | http://127.0.0.1:8131/#/dashboard
+  - 发布供应商品 - 卖家工作台                         | https://offer-new.1688.com/popular/publish.htm?draftId=6aa66093e4b0b49e2e8873c4

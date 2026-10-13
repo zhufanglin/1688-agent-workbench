@@ -1,0 +1,65 @@
+=== 价格阶梯表 ===
+{
+  "heads": [
+    "操作",
+    "购买数量",
+    "单价",
+    "预览（可根据买家采购的不同数量设置不同价格）"
+  ],
+  "add": [
+    {
+      "tag": "i",
+      "cls": "next-icon next-icon-add next-xs next-btn",
+      "title": "",
+      "text": "",
+      "x": 425,
+      "y": 2185
+    }
+  ],
+  "row_count": 1
+}
+
+=== 发货时间表 ===
+{
+  "heads": [
+    "操作",
+    "购买数量",
+    "发货时间",
+    "预览（可根据买家购买的不同数量设置不同的发货时间）"
+  ],
+  "add": [
+    {
+      "tag": "span",
+      "cls": "anticon anticon-plus",
+      "title": "",
+      "text": "",
+      "x": 519,
+      "y": 2671
+    },
+    {
+      "tag": "div",
+      "cls": "ant-input-number-group-addon",
+      "title": "",
+      "text": "PCS",
+      "x": 691,
+      "y": 2670
+    },
+    {
+      "tag": "div",
+      "cls": "ant-input-number-group-addon",
+      "title": "",
+      "text": "PCS",
+      "x": 835,
+      "y": 2670
+    }
+  ],
+  "row_count": 1
+}
+
+=== 发货时间下拉 ===
+  当前： 请选择发货时间
+  可选值： []
+
+（没填任何字段、没保存）
+
+已关掉这次开的表单页 297A82BF

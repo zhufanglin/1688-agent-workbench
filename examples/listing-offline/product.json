@@ -1,0 +1,22 @@
+{
+  "schema_version": "listing.local.v1",
+  "platform": "1688",
+  "test_data": true,
+  "product_id": "TEST-CUP-500",
+  "store_name": "离线测试店铺（非真实店铺）",
+  "category": "测试类目/保温杯（尚未核实平台类目）",
+  "title": "测试用500mL保温杯",
+  "description": "仅用于离线流程测试，材质及性能未核验，不用于真实发布。",
+  "attributes": {"容量": "500mL（测试假设）"},
+  "minimum_order": 2,
+  "logistics": {
+    "shipping_template": "测试模板（非真实设置）",
+    "dispatch_from": "测试仓库",
+    "lead_time": "测试时效"
+  },
+  "media": [{"id": "main-1", "path": "main.png", "role": "main", "sha256": "待提供图片后计算"}],
+  "skus": [
+    {"id": "BLACK", "specs": {"颜色": "黑色"}, "price": "19.90", "stock": 100, "image_id": "main-1"},
+    {"id": "WHITE", "specs": {"颜色": "白色"}, "price": "19.90", "stock": 100, "image_id": "main-1"}
+  ]
+}

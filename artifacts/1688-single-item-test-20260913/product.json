@@ -1,0 +1,55 @@
+{
+  "schema_version": "listing.local.v1",
+  "platform": "1688",
+  "test_data": true,
+  "product_id": "TEST-FIGURE-001",
+  "store_name": "待绑定：用户当前登录的1688店铺（名称和ID未核实）",
+  "category": "候选：玩具/动漫人偶或模型摆件（平台叶子类目及资质未核实）",
+  "title": "青绿色双马尾人偶摆件 单款展示 自动化测试",
+  "description": "仅用于自动化表单测试。商品照片为用户提供的原图。示例价格、库存和起订量不代表真实供货条件；品牌、材质、尺寸与授权信息待核实。未确认资料不得用于正式发布。",
+  "attributes": {
+    "款式": "青绿色双马尾人偶（按照片描述）",
+    "测试规格": "单款"
+  },
+  "minimum_order": 1,
+  "logistics": {
+    "shipping_template": "待绑定：后台现有按件计费模板；不自动新建",
+    "dispatch_from": "待核实实际发货地",
+    "lead_time": "待核实真实发货时效"
+  },
+  "media": [
+    {
+      "id": "main-1",
+      "path": "product-original.jpg",
+      "role": "main",
+      "sha256": "c2323975cc871b5f864437318121309b7c5ddbd66dbfb830f713b948c9ede179"
+    }
+  ],
+  "skus": [
+    {
+      "id": "FIGURE-ONE",
+      "specs": {
+        "款式": "单款"
+      },
+      "price": "19.90",
+      "stock": 10,
+      "image_id": "main-1"
+    }
+  ],
+  "platform_binding": {
+    "_note": "资料侧的平台绑定。执行器靠它定位草稿与平台专属字段；这里不含任何发布授权。人工确认过的值同时记录在同目录 platform-binding.json。",
+    "draft_id": "6aa66093e4b0b49e2e8873c4",
+    "category_id": "122962005",
+    "category_name": "玩具公仔、玩偶、娃娃玩偶",
+    "store_id": null,
+    "shipping_template_id": null,
+    "field_map": {
+      "color_spec": "青绿色",
+      "height_spec": "25cm",
+      "length_cm": 20,
+      "width_cm": 15,
+      "height_cm": 25,
+      "weight_g": 300
+    }
+  }
+}

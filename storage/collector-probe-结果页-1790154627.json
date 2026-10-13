@@ -1,0 +1,79 @@
+{
+  "href": "https://www.1688.com/",
+  "title": "阿里1688首页",
+  "offer_links": 6,
+  "candidates": [
+    {
+      "tag": "div",
+      "cls": "newcomerOffersScroll--a45HKjsr",
+      "id": "",
+      "offers": 6,
+      "children": 6,
+      "avg": 1,
+      "depth": 11
+    },
+    {
+      "tag": "div",
+      "cls": "newcomerSection--Weomc0JO",
+      "id": "",
+      "offers": 6,
+      "children": 2,
+      "avg": 3,
+      "depth": 10
+    },
+    {
+      "tag": "div",
+      "cls": "cardContainer--P630xtb2",
+      "id": "",
+      "offers": 6,
+      "children": 1,
+      "avg": 6,
+      "depth": 9
+    },
+    {
+      "tag": "div",
+      "cls": "d-f fd-c f-1 o-h undefined",
+      "id": "",
+      "offers": 6,
+      "children": 3,
+      "avg": 2,
+      "depth": 8
+    },
+    {
+      "tag": "div",
+      "cls": "d-f newMainGroup--pE582t_o",
+      "id": "",
+      "offers": 6,
+      "children": 12,
+      "avg": 0.5,
+      "depth": 6
+    },
+    {
+      "tag": "div",
+      "cls": "homeAppNewContent--S8wyApq1",
+      "id": "",
+      "offers": 6,
+      "children": 1,
+      "avg": 6,
+      "depth": 4
+    },
+    {
+      "tag": "div",
+      "cls": "homeApp homeAppNew--W9yFkMcG",
+      "id": "",
+      "offers": 6,
+      "children": 4,
+      "avg": 1.5,
+      "depth": 3
+    },
+    {
+      "tag": "div",
+      "cls": "",
+      "id": "root",
+      "offers": 6,
+      "children": 1,
+      "avg": 6,
+      "depth": 2
+    }
+  ]
+}

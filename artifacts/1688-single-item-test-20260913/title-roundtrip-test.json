@@ -1,0 +1,45 @@
+{
+  "test_id": "1688-title-roundtrip-001",
+  "draft_id": "6aa66093e4b0b49e2e8873c4",
+  "cat_id": "122962005",
+  "platform": "1688",
+  "status": "completed",
+  "executed_at": "2026-09-13T18:30:00+08:00",
+  "completed_at": "2026-09-13T18:55:00+08:00",
+  "browser_engine": "agent-browser 0.27.0",
+  "browser_mode": "real-chrome-cdp",
+  "chrome_profile": "C:\\Users\\30290\\.workbuddy\\chrome-1688-automation\\UserData",
+  "cdp_port": 9222,
+  "preconditions": [
+    "受支持的浏览器访问可用（agent-browser 技能加载成功，无 1688 访问限制）",
+    "使用真 Chrome 二进制 + 调试端口连接，避免自动化浏览器触发滑动验证码",
+    "确认页面草稿ID一致",
+    "读取并保留原始标题"
+  ],
+  "steps": [
+    "打开真实草稿页并核对草稿ID",
+    "定位商品标题输入框（ref=e93 / e94）",
+    "填写测试标题",
+    "读取输入框当前值并与预期逐字比较",
+    "点击保存草稿",
+    "重新打开草稿页并再次读取标题核对持久化"
+  ],
+  "save_draft": true,
+  "publish": false,
+  "original_title": "青绿色双马尾人偶摆件 单款展示 自动化测试",
+  "input_title": "青绿色双马尾人偶摆件 单款展示 自动化测试-CDP回写-20260913-1830",
+  "actual_title_after_save": "青绿色双马尾人偶摆件 单款展示 自动化测试-CDP回写-20260913-18",
+  "actual_title_after_reopen": "青绿色双马尾人偶摆件 单款展示 自动化测试-CDP回写-20260913-18",
+  "title_truncated_by_platform": true,
+  "title_length_notes": "1688 标题输入框对超长标题做了截断，输入 41 字符被截为 38 字符左右；这是平台限制，不影响回写验证结论",
+  "errors_and_notes": [
+    "首次用 agent-browser 自带 Chrome for Testing 打开时，1688 登录页触发滑动验证码且无法通过，判断为自动化浏览器指纹被风控识别。",
+    "切换为真 Chrome（用户本机 chrome.exe）+ 调试端口 9222 + 复制用户配置后，页面正常进入卖家工作台，未再遇到验证码。",
+    "首次重载草稿页时，旧标签页卡死（Runtime.evaluate 超时），通过新建标签页重新打开草稿页后恢复正常。"
+  ],
+  "evidence": {
+    "step1_after_save": "artifacts/1688-single-item-test-20260913/real-browser-evidence/step1_after_save.png",
+    "step2_after_reopen": "artifacts/1688-single-item-test-20260913/real-browser-evidence/step2_after_reopen.png"
+  },
+  "blocker": "已解除。当前环境具备真实 1688 浏览器操作能力，且已跑通标题回写-保存-重开核对。"
+}

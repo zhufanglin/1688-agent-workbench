@@ -1,0 +1,62 @@
+[
+  {
+    "path": "popular",
+    "url": "https://offer-new.1688.com/popular/publish.htm?draftId=6aa89a95e4b0f45f6e416db1",
+    "draft_id": "6aa89a95e4b0f45f6e416db1",
+    "category_name": "包装纸类包装容器纸盒",
+    "has_price_ladder": true,
+    "price_rows": [
+      [
+        "1000",
+        "9999"
+      ],
+      [
+        "5000",
+        "8888"
+      ]
+    ],
+    "title": "3C数码包装盒定制 彩盒印刷 源头工厂 免费设计 1000起订",
+    "main_image_count": 5,
+    "dimension_inputs": [
+      "20",
+      "15",
+      "8",
+      "120"
+    ],
+    "sku_inputs": null,
+    "hints": {
+      "errors": [],
+      "starred": []
+    }
+  },
+  {
+    "path": "industry",
+    "url": "https://offer-new.1688.com/industry/publish.htm?draftId=6aa89a95e4b0f45f6e416db1",
+    "draft_id": "6aa89a95e4b0f45f6e416db1",
+    "category_name": "包装纸类包装容器纸盒",
+    "has_price_ladder": true,
+    "price_rows": [
+      [
+        "1000",
+        "9999"
+      ],
+      [
+        "5000",
+        "8888"
+      ]
+    ],
+    "title": "3C数码包装盒定制 彩盒印刷 源头工厂 免费设计 1000起订",
+    "main_image_count": 5,
+    "dimension_inputs": [
+      "20",
+      "15",
+      "8",
+      "120"
+    ],
+    "sku_inputs": null,
+    "hints": {
+      "errors": [],
+      "starred": []
+    }
+  }
+]

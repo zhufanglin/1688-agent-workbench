@@ -1,0 +1,80 @@
+{
+    "product_status": "consistent",
+    "layout_status": "consistent",
+    "issues": [
+        "首屏说明文案末尾存在缺字，预设的「氛」字缺失，实际显示为「金黄油亮整饼尽显传统佳节围」",
+        "「月下小聚」板块的说明文案存在错字，首字「阖」误为「闻」，「松弛」的「弛」误为「驰」，实际显示为「闻家围坐共享秋日松驰暖心时刻」，所有错漏文案未涉及新增未确认的商品参数、功效、虚构结构"
+    ],
+    "text": [
+        {
+            "id": "hero_title",
+            "box": [108.62, 287.78, 450.0, 356.98],
+            "observed": "中秋团圆饼",
+            "legible": true,
+            "ocr_indices": [0]
+        },
+        {
+            "id": "hero_body",
+            "box": [105.52, 407.30, 572.59, 443.47],
+            "observed": "金黄油亮整饼尽显传统佳节围",
+            "legible": true,
+            "ocr_indices": [1]
+        },
+        {
+            "id": "pattern_title",
+            "box": [952.76, 912.10, 1233.62, 986.01],
+            "observed": "花型压纹",
+            "legible": true,
+            "ocr_indices": [2]
+        },
+        {
+            "id": "pattern_body",
+            "box": [957.41, 1033.19, 1415.17, 1069.35],
+            "observed": "立体浮雕纹路排布工整细腻清晰",
+            "legible": true,
+            "ocr_indices": [3]
+        },
+        {
+            "id": "appearance_title",
+            "box": [82.24, 1536.41, 355.34, 1607.18],
+            "observed": "匀润饼边",
+            "legible": true,
+            "ocr_indices": [4]
+        },
+        {
+            "id": "appearance_body",
+            "box": [80.69, 1655.93, 510.52, 1692.10],
+            "observed": "暖金底色侧边带自然棕红烤色",
+            "legible": true,
+            "ocr_indices": [5]
+        },
+        {
+            "id": "scene_title",
+            "box": [958.97, 2080.52, 1230.52, 2151.29],
+            "observed": "月下小聚",
+            "legible": true,
+            "ocr_indices": [6]
+        },
+        {
+            "id": "scene_body",
+            "box": [954.31, 2196.90, 1418.28, 2237.78],
+            "observed": "闻家围坐共享秋日松驰暖心时刻",
+            "legible": true,
+            "ocr_indices": [7]
+        },
+        {
+            "id": "summary_title",
+            "box": [105.52, 2668.67, 381.72, 2744.15],
+            "observed": "佳节好物",
+            "legible": true,
+            "ocr_indices": [8]
+        },
+        {
+            "id": "summary_body",
+            "box": [105.52, 2789.76, 504.31, 2825.93],
+            "observed": "适配中秋摆盘赏味多重场景",
+            "legible": true,
+            "ocr_indices": [9]
+        }
+    ]
+}

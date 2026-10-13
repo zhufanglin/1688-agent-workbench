@@ -1,0 +1,1276 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="让商品创作与上架准备，在一个工作台完成：面向制造业企业和电商公司，覆盖商品上架、选品采购与经营分析。">
+  <title>1688 专项 Agent｜工作台登录</title>
+  <style>
+    :root {
+      --bg: oklch(0.9886 0.0026 286.3515);
+      --surface: oklch(1 0 0);
+      --fg: oklch(0.1767 0.0114 260.6352);
+      --muted: oklch(0.6036 0.041 280.1044);
+      --border: oklch(0.932 0.0081 278.6313);
+      --accent: oklch(0.5864 0.2319 280.9261);
+      --soft: oklch(0.977 0.004 286.326);
+      --ink-soft: oklch(0.2258 0.0025 247.9355);
+      --success: oklch(0.66 0.15 153);
+      --warning: oklch(0.73 0.15 72);
+      --danger: oklch(0.62 0.2 25);
+      --focus: oklch(0.68 0.18 280.9);
+      --shadow-low: 0 8px 24px color-mix(in oklch, var(--fg) 6%, transparent);
+      --shadow-high: 0 28px 90px color-mix(in oklch, var(--fg) 13%, transparent);
+      --display: "Microsoft YaHei UI", "PingFang SC", sans-serif;
+      --body: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
+      --mono: Consolas, "SFMono-Regular", monospace;
+      --max: 1200px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: rgb(251, 251, 253);
+      background: var(--bg);
+      color: rgb(14, 17, 22);
+      color: var(--fg);
+      font-family: var(--body);
+      font-size: 16px;
+      line-height: 1.72;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    button, a, summary, video { -webkit-tap-highlight-color: transparent; }
+    button, input { font: inherit; }
+    a { color: inherit; }
+    img, svg { display: block; max-width: 100%; }
+    [hidden] { display: none !important; }
+
+    :focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 3px;
+    }
+
+    .shell { width: min(calc(100% - 40px), var(--max)); margin-inline: auto; }
+    main section[id], aside[id] { scroll-margin-top: 92px; }
+    .section { padding: 112px 0; }
+    .section + .section { border-top: 1px solid color-mix(in oklch, var(--border) 76%, transparent); }
+    .eyebrow {
+      margin: 0 0 16px;
+      color: var(--muted);
+      font: 650 12px/1.4 var(--body);
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+    .section-heading {
+      max-width: 760px;
+      margin-bottom: 48px;
+    }
+    .section-heading.center { margin-inline: auto; text-align: center; }
+    .section-heading h2 {
+      margin: 0;
+      font: 650 clamp(32px, 4.2vw, 54px)/1.1 var(--display);
+      letter-spacing: -.045em;
+      text-wrap: balance;
+    }
+    .section-heading p:not(.eyebrow) { max-width: 650px; margin: 18px 0 0; color: var(--muted); }
+    .section-heading.center p:not(.eyebrow) { margin-inline: auto; }
+
+    .site-header {
+      position: fixed;
+      inset: 0 0 auto;
+      z-index: 10;
+      height: 72px;
+      border-bottom: 1px solid transparent;
+      background: color-mix(in oklch, var(--bg) 88%, transparent);
+      backdrop-filter: blur(18px);
+      transition: border-color .24s ease, box-shadow .24s ease, background .24s ease;
+    }
+    .site-header.is-scrolled { border-color: var(--border); background: color-mix(in oklch, var(--bg) 96%, transparent); box-shadow: var(--shadow-low); }
+    .nav-wrap { height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 700; letter-spacing: -.02em; }
+    .brand-mark {
+      width: 30px;
+      height: 30px;
+      display: grid;
+      place-items: center;
+      border-radius: 10px;
+      color: var(--surface);
+      background: var(--fg);
+      box-shadow: inset -8px -8px 18px color-mix(in oklch, var(--accent) 70%, transparent);
+      font: 700 13px/1 var(--display);
+    }
+    .nav-links { display: flex; align-items: center; gap: 28px; }
+    .nav-links a { position: relative; color: var(--muted); font-size: 14px; text-decoration: none; transition: color .18s ease; }
+    .nav-links a:hover { color: var(--fg); }
+    .nav-links a::after { content: ""; position: absolute; inset: auto 0 -8px; height: 1px; background: var(--fg); transform: scaleX(0); transform-origin: right; transition: transform .22s ease; }
+    .nav-links a:hover::after, .nav-links a:focus-visible::after { transform: scaleX(1); transform-origin: left; }
+    .nav-action {
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      padding: 0 18px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: var(--surface);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      box-shadow: var(--shadow-low);
+      transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease;
+    }
+    .nav-action:hover { border-color: var(--fg); transform: translateY(-2px); box-shadow: 0 12px 30px color-mix(in oklch, var(--fg) 10%, transparent); }
+    .nav-action:active { transform: translateY(0) scale(.98); box-shadow: var(--shadow-low); }
+    .nav-toggle { display: none; width: 44px; height: 44px; padding: 0; border: 1px solid var(--border); border-radius: 12px; background: var(--surface); color: var(--fg); cursor: pointer; }
+    .nav-toggle span, .nav-toggle::before, .nav-toggle::after { content: ""; display: block; width: 18px; height: 1.5px; margin: 4px auto; border-radius: 99px; background: currentColor; transition: transform .22s ease, opacity .18s ease; }
+    .nav-toggle[aria-expanded="true"] span { opacity: 0; }
+    .nav-toggle[aria-expanded="true"]::before { transform: translateY(5.5px) rotate(45deg); }
+    .nav-toggle[aria-expanded="true"]::after { transform: translateY(-5.5px) rotate(-45deg); }
+
+    .hero {
+      min-height: 800px;
+      display: grid;
+      align-items: center;
+      padding: 112px 0 72px;
+      overflow: hidden;
+    }
+    .hero-grid { display: grid; grid-template-columns: minmax(0, .92fr) minmax(420px, 1.08fr); align-items: center; gap: 54px; }
+    .hero-copy { position: relative; z-index: 2; }
+    .hero-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      margin-bottom: 24px;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .pulse { width: 8px; height: 8px; border-radius: 50%; background: var(--success); box-shadow: 0 0 0 5px color-mix(in oklch, var(--success) 15%, transparent); animation: status-pulse 2.8s ease-in-out infinite; }
+    .hero h1 {
+      max-width: 690px;
+      margin: 0;
+      font: 650 clamp(48px, 6.4vw, 84px)/.99 var(--display);
+      letter-spacing: -.058em;
+      text-wrap: balance;
+    }
+    .hero-lead { max-width: 600px; margin: 26px 0 0; color: var(--muted); font-size: clamp(16px, 1.4vw, 18px); }
+    .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 18px; margin-top: 34px; }
+    .login-form { max-width: 560px; display: grid; gap: 12px; margin-top: 32px; }
+    .login-field { min-height: 56px; display: flex; align-items: center; gap: 14px; padding: 0 17px; border: 1px solid var(--border); border-radius: 13px; background: var(--surface); box-shadow: var(--shadow-low); transition: border-color .2s ease, box-shadow .2s ease, transform .2s ease; }
+    .login-field:focus-within { border-color: var(--accent); box-shadow: 0 0 0 4px color-mix(in oklch, var(--accent) 12%, transparent), var(--shadow-low); transform: translateY(-1px); }
+    .login-field span { flex: 0 0 auto; color: var(--fg); font-size: 13px; font-weight: 650; }
+    .login-field input { min-width: 0; flex: 1; border: 0; outline: 0; background: transparent; color: var(--fg); font: 500 15px/1.4 var(--display); }
+    .login-field input::placeholder { color: color-mix(in oklch, var(--muted) 72%, transparent); }
+    .login-form .hero-actions { margin-top: 2px; }
+    .login-form .primary-button { cursor: pointer; }
+    .login-help { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.6; }
+    .login-status { margin: 0; font-size: 12px; line-height: 1.6; font-weight: 500; display: flex; align-items: flex-start; gap: 7px; }
+    .login-status[hidden] { display: none; }
+    .login-status::before { content: ""; width: 8px; height: 8px; flex: 0 0 auto; margin-top: 5px; border-radius: 50%; background: var(--muted); }
+    .login-status.is-online { color: color-mix(in oklch, var(--success) 78%, var(--fg)); }
+    .login-status.is-online::before { background: var(--success); box-shadow: 0 0 0 4px color-mix(in oklch, var(--success) 14%, transparent); }
+    .login-status.is-offline { color: color-mix(in oklch, var(--danger) 82%, var(--fg)); }
+    .login-status.is-offline::before { background: var(--danger); box-shadow: 0 0 0 4px color-mix(in oklch, var(--danger) 14%, transparent); }
+    .login-status.is-checking { color: var(--muted); }
+    .login-status.is-checking::before { background: var(--warning); animation: status-pulse 1.2s ease-in-out infinite; }
+    .login-status a { display: inline; min-height: 0; align-items: baseline; color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+    .login-status a:hover { transform: none; text-decoration-thickness: 2px; }
+    .login-status a:active { transform: none; }
+    .primary-button {
+      min-height: 50px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 0 23px;
+      border: 1px solid var(--fg);
+      border-radius: 12px;
+      background: var(--fg);
+      color: var(--surface);
+      font-weight: 650;
+      text-decoration: none;
+      box-shadow: 0 10px 28px color-mix(in oklch, var(--fg) 18%, transparent);
+      transition: transform .18s ease, background .18s ease, color .18s ease;
+    }
+    .primary-button:hover { transform: translateY(-2px); background: var(--surface); color: var(--fg); box-shadow: 0 15px 34px color-mix(in oklch, var(--fg) 14%, transparent); }
+    .primary-button:active { transform: translateY(0) scale(.98); background: var(--fg); color: var(--surface); box-shadow: 0 6px 18px color-mix(in oklch, var(--fg) 15%, transparent); }
+    .primary-button span { transition: transform .18s ease; }
+    .primary-button:hover span { transform: translateY(3px); }
+    .primary-button:active span { transform: translateY(1px); }
+    .primary-button[aria-disabled="true"], .primary-button:disabled, .stage-tab:disabled, .loop-rail button:disabled { cursor: not-allowed; opacity: .48; transform: none; box-shadow: none; }
+    .text-link { min-height: 44px; display: inline-flex; align-items: center; color: var(--fg); font-weight: 600; text-underline-offset: 5px; transition: transform .18s ease, text-decoration-thickness .18s ease; }
+    .text-link:hover { transform: translateX(3px); text-decoration-thickness: 2px; }
+    .text-link:active { transform: translateX(1px) scale(.99); }
+
+    .hero-visual { position: relative; min-height: 550px; display: grid; place-items: center; }
+    .orbit {
+      position: absolute;
+      width: min(520px, 90%);
+      aspect-ratio: 1;
+      border-radius: 50%;
+      background:
+        radial-gradient(circle at center, transparent 0 25%, color-mix(in oklch, var(--accent) 10%, transparent) 26% 28%, transparent 29% 46%, color-mix(in oklch, var(--fg) 14%, transparent) 47% 48%, transparent 49%),
+        radial-gradient(circle, color-mix(in oklch, var(--fg) 48%, transparent) 1px, transparent 1.4px);
+      background-size: 100% 100%, 8px 8px;
+      opacity: .64;
+      mask-image: radial-gradient(ellipse at center, black 0 56%, transparent 74%);
+      transform: rotate(-18deg) scaleY(.76);
+      animation: orbit-drift 11s ease-in-out infinite alternate;
+    }
+    .agent-console {
+      position: relative;
+      z-index: 1;
+      width: min(500px, 94%);
+      padding: 18px;
+      border: 1px solid color-mix(in oklch, var(--border) 90%, transparent);
+      border-radius: 24px;
+      background: color-mix(in oklch, var(--surface) 91%, transparent);
+      box-shadow: var(--shadow-high);
+      backdrop-filter: blur(16px);
+    }
+    .console-top { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 2px 2px 16px; }
+    .window-dots { display: flex; gap: 6px; }
+    .window-dots i { width: 8px; height: 8px; border-radius: 50%; background: var(--border); }
+    .console-status { color: var(--muted); font: 600 11px/1 var(--mono); letter-spacing: .04em; }
+    .console-body { display: grid; gap: 10px; }
+    .console-row { display: grid; grid-template-columns: 32px 1fr auto; align-items: center; gap: 12px; min-height: 58px; padding: 10px 12px; border: 1px solid var(--border); border-radius: 14px; background: var(--surface); }
+    .row-index { width: 32px; height: 32px; display: grid; place-items: center; border-radius: 9px; background: var(--soft); color: var(--muted); font: 650 11px/1 var(--mono); }
+    .console-row strong { display: block; font-size: 14px; line-height: 1.4; }
+    .console-row small { display: block; margin-top: 2px; color: var(--muted); font-size: 11px; }
+    .state-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--success); }
+    .state-dot.wait { background: var(--warning); }
+    .human-gate { margin-top: 12px; padding: 12px 14px; border-radius: 13px; background: var(--fg); color: var(--surface); font: 600 12px/1.45 var(--mono); }
+    .hero-meta { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; margin-top: 38px; overflow: hidden; border: 1px solid var(--border); border-radius: 15px; background: var(--border); }
+    .hero-meta div { padding: 13px 14px; background: var(--surface); }
+    .hero-meta strong { display: block; font-size: 14px; }
+    .hero-meta span { color: var(--muted); font-size: 12px; }
+
+    .process-shell { padding: 22px; border: 1px solid var(--border); border-radius: 28px; background: var(--surface); box-shadow: var(--shadow-low); }
+    .stage-tabs { display: grid; grid-template-columns: repeat(8, minmax(82px, 1fr)); gap: 8px; padding-bottom: 18px; overflow-x: auto; scrollbar-width: thin; }
+    .stage-tab {
+      min-height: 62px;
+      padding: 9px 10px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: var(--soft);
+      color: var(--muted);
+      cursor: pointer;
+      text-align: left;
+      transition: transform .18s ease, border-color .18s ease, background .18s ease, color .18s ease, box-shadow .18s ease;
+    }
+    .stage-tab:hover { border-color: var(--fg); color: var(--fg); transform: translateY(-2px); box-shadow: var(--shadow-low); }
+    .stage-tab:active { transform: translateY(0) scale(.98); box-shadow: none; }
+    .stage-tab[aria-selected="true"] { border-color: var(--fg); background: var(--fg); color: var(--surface); }
+    .stage-tab b { display: block; font: 650 11px/1.2 var(--mono); }
+    .stage-tab span { display: block; margin-top: 7px; font-size: 12px; white-space: nowrap; }
+    .stage-panel { min-height: 360px; padding: 38px; border-radius: 20px; background: var(--soft); }
+    .stage-panel-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: 54px; align-items: start; }
+    .stage-number { color: var(--muted); font: 650 12px/1 var(--mono); letter-spacing: .12em; }
+    .stage-panel h3 { max-width: 520px; margin: 16px 0 14px; font: 650 clamp(28px, 3vw, 42px)/1.1 var(--display); letter-spacing: -.04em; text-wrap: balance; }
+    .stage-panel p { margin: 0; color: var(--muted); }
+    .stage-state { display: inline-flex; align-items: center; gap: 8px; margin-top: 24px; padding: 8px 11px; border: 1px solid var(--border); border-radius: 999px; background: var(--surface); font: 600 12px/1 var(--mono); }
+    .stage-checks { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
+    .stage-checks li { position: relative; padding: 14px 16px 14px 45px; border: 1px solid var(--border); border-radius: 13px; background: var(--surface); }
+    .stage-checks li::before { content: "✓"; position: absolute; left: 16px; top: 15px; width: 19px; height: 19px; display: grid; place-items: center; border-radius: 6px; background: color-mix(in oklch, var(--success) 13%, var(--surface)); color: color-mix(in oklch, var(--success) 76%, var(--fg)); font-size: 12px; font-weight: 800; }
+    .pause-note { margin-top: 14px; padding: 14px 16px; border-left: 3px solid var(--warning); border-radius: 0 10px 10px 0; background: color-mix(in oklch, var(--warning) 11%, var(--surface)); color: var(--ink-soft); font-size: 13px; }
+
+    .pipeline-section { padding: 0 0 72px; }
+    .pipeline-shell { padding: 24px; overflow: hidden; border: 1px solid var(--border); border-radius: 28px; background: var(--surface); box-shadow: var(--shadow-low); }
+    .pipeline-shell .board-bar { align-items: flex-end; padding: 2px 4px 18px; }
+    .pipeline-heading .eyebrow { margin-bottom: 7px; }
+    .pipeline-heading h2 { margin: 0; font: 650 clamp(24px, 3vw, 36px)/1.1 var(--display); letter-spacing: -.04em; }
+    .pipeline-heading p:last-child { max-width: 650px; margin: 9px 0 0; color: var(--muted); font-size: 13px; }
+
+    .automation-grid { display: grid; grid-template-columns: 1.04fr .96fr; gap: 28px; align-items: stretch; }
+    .workflow-board, .copy-card { border: 1px solid var(--border); border-radius: 28px; background: var(--surface); transition: transform .24s ease, border-color .24s ease, box-shadow .24s ease; }
+    .workflow-board { min-width: 0; padding: 22px; box-shadow: var(--shadow-low); }
+    .board-bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 4px 4px 18px; }
+    .board-title { font-weight: 650; }
+    .board-tag { color: var(--muted); font: 600 11px/1 var(--mono); }
+    .pipeline-viewport {
+      position: relative;
+      margin: 0 -24px;
+      padding: 20px 0;
+      overflow: hidden;
+      border-block: 1px solid var(--border);
+      background: var(--bg);
+      cursor: default;
+    }
+    .pipeline-viewport::before, .pipeline-viewport::after {
+      content: "";
+      position: absolute;
+      z-index: 2;
+      inset-block: 0;
+      width: 38px;
+      pointer-events: none;
+    }
+    .pipeline-viewport::before { left: 0; background: linear-gradient(90deg, var(--bg), transparent); }
+    .pipeline-viewport::after { right: 0; background: linear-gradient(-90deg, var(--bg), transparent); }
+    .pipeline-belt {
+      display: flex;
+      width: max-content;
+      animation: pipeline-flow 24s linear infinite;
+      will-change: transform;
+    }
+    .pipeline-sequence { display: flex; flex: none; gap: 12px; padding-right: 12px; }
+    .pipeline-item {
+      position: relative;
+      min-width: 164px;
+      min-height: 54px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 9px 14px 9px 10px;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      background: var(--surface);
+      box-shadow: 0 5px 16px color-mix(in oklch, var(--fg) 5%, transparent);
+      color: var(--fg);
+      font: inherit;
+      text-align: left;
+      cursor: pointer;
+      opacity: 1;
+      transition: transform .22s cubic-bezier(.2,.7,.2,1), border-color .2s ease, box-shadow .2s ease, opacity .2s ease, background-color .2s ease;
+    }
+    .pipeline-item::after { content: ""; width: 7px; height: 7px; margin-left: auto; flex: 0 0 auto; border-radius: 50%; background: var(--success); box-shadow: 0 0 0 0 color-mix(in oklch, var(--success) 18%, transparent); transition: box-shadow .2s ease, transform .2s ease; }
+    .pipeline-index {
+      width: 30px;
+      height: 30px;
+      flex: 0 0 auto;
+      display: grid;
+      place-items: center;
+      border-radius: 10px;
+      background: var(--soft);
+      color: var(--muted);
+      font: 650 10px/1 var(--mono);
+    }
+    .pipeline-item strong { font-size: 14px; letter-spacing: -.015em; white-space: nowrap; }
+    .pipeline-item.human { border-color: color-mix(in oklch, var(--accent) 40%, var(--border)); }
+    .pipeline-item.human .pipeline-index { background: color-mix(in oklch, var(--accent) 8%, var(--surface)); color: var(--accent); }
+    .pipeline-item.human::after { background: var(--warning); }
+    .pipeline-viewport.has-selection .pipeline-item:not(.is-selected) { opacity: .58; }
+    .pipeline-item.is-selected { z-index: 1; transform: translateY(-4px); border-color: var(--fg); background: var(--surface); box-shadow: 0 13px 28px color-mix(in oklch, var(--fg) 13%, transparent); }
+    .pipeline-item.is-selected .pipeline-index { background: var(--fg); color: var(--surface); }
+    .pipeline-item.human.is-selected { border-color: var(--warning); }
+    .pipeline-item.human.is-selected .pipeline-index { background: var(--warning); color: var(--fg); }
+    .pipeline-item.is-selected::after { transform: scale(1.12); box-shadow: 0 0 0 6px color-mix(in oklch, var(--success) 13%, transparent); }
+    .pipeline-item.human.is-selected::after { box-shadow: 0 0 0 6px color-mix(in oklch, var(--warning) 13%, transparent); }
+    .pipeline-item:focus-visible { outline: 3px solid color-mix(in oklch, var(--accent) 38%, transparent); outline-offset: 3px; }
+    .pipeline-viewport.has-selection .pipeline-belt, .pipeline-viewport.is-paused .pipeline-belt, .pipeline-viewport:focus-within .pipeline-belt { animation-play-state: paused; }
+    .pipeline-inspector { min-height: 104px; display: grid; grid-template-columns: 132px minmax(0, 1fr) auto; align-items: center; gap: 22px; margin-top: 18px; padding: 17px 18px; border: 1px solid var(--border); border-radius: 16px; background: var(--soft); transition: border-color .2s ease, background-color .2s ease; }
+    .pipeline-inspector.is-active { border-color: color-mix(in oklch, var(--fg) 24%, var(--border)); background: var(--surface); }
+    .pipeline-inspector-key { display: flex; align-items: center; gap: 9px; }
+    .pipeline-inspector-index { min-width: 42px; height: 36px; display: grid; place-items: center; border-radius: 10px; background: var(--fg); color: var(--surface); font: 650 11px/1 var(--mono); }
+    .pipeline-inspector-state { color: var(--success); font: 650 10px/1.25 var(--mono); letter-spacing: .035em; }
+    .pipeline-inspector-state[data-tone="human"] { color: color-mix(in oklch, var(--warning) 72%, var(--fg)); }
+    .pipeline-inspector-copy strong { display: block; font-size: 15px; }
+    .pipeline-inspector-copy p { margin: 4px 0 0; color: var(--muted); font-size: 12px; line-height: 1.55; }
+    .pipeline-boundary { max-width: 250px; padding: 8px 11px; border: 1px solid var(--border); border-radius: 999px; color: var(--muted); font-size: 11px; line-height: 1.35; text-align: center; }
+    .pipeline-hint { margin: 10px 2px 0; color: var(--muted); font-size: 11px; }
+    .lane { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+    .lane-step { min-height: 210px; display: flex; flex-direction: column; padding: 16px; border: 1px solid var(--border); border-radius: 16px; background: var(--soft); transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease; }
+    .lane-step .lane-num { color: var(--muted); font: 650 11px/1 var(--mono); }
+    .lane-step h3 { margin: 42px 0 8px; font-size: 17px; letter-spacing: -.02em; }
+    .lane-step p { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.6; }
+    .lane-step .mini-state { margin-top: auto; color: var(--fg); font-size: 11px; font-weight: 650; }
+    .lane-step.human { border-color: color-mix(in oklch, var(--accent) 40%, var(--border)); background: color-mix(in oklch, var(--accent) 5%, var(--surface)); }
+    .copy-card { padding: 38px; }
+    .copy-card h3 { margin: 0; font: 650 32px/1.15 var(--display); letter-spacing: -.035em; }
+    .copy-card > p { margin: 16px 0 26px; color: var(--muted); }
+    .boundary-list { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
+    .boundary-list li { display: grid; grid-template-columns: 10px 1fr; gap: 12px; align-items: start; padding: 14px 0; border-top: 1px solid var(--border); }
+    .boundary-list li::before { content: ""; width: 8px; height: 8px; margin-top: 8px; border-radius: 50%; background: var(--fg); }
+    .boundary-list strong { display: block; }
+    .boundary-list span { display: block; margin-top: 3px; color: var(--muted); font-size: 13px; }
+    code { padding: 2px 6px; border-radius: 6px; background: var(--soft); font-family: var(--mono); font-size: .9em; }
+
+    .loop-wrap { display: grid; grid-template-columns: 320px 1fr; gap: 28px; }
+    .loop-copy { padding: 8px 8px 0 0; }
+    .loop-copy h3 { margin: 0; font: 650 36px/1.12 var(--display); letter-spacing: -.04em; }
+    .loop-copy p { color: var(--muted); }
+    .loop-rail { display: grid; gap: 8px; margin-top: 28px; }
+    .loop-rail button { min-height: 48px; padding: 0 15px; border: 1px solid var(--border); border-radius: 11px; background: var(--surface); color: var(--muted); cursor: pointer; text-align: left; transition: transform .18s ease, border-color .18s ease, background .18s ease, color .18s ease, box-shadow .18s ease; }
+    .loop-rail button:hover { border-color: var(--fg); color: var(--fg); transform: translateX(3px); box-shadow: var(--shadow-low); }
+    .loop-rail button:active { transform: translateX(1px) scale(.99); box-shadow: none; }
+    .loop-rail button[aria-selected="true"] { border-color: var(--fg); background: var(--fg); color: var(--surface); }
+    .analytics-card { min-height: 510px; padding: 24px; border: 1px solid var(--border); border-radius: 28px; background: var(--surface); box-shadow: var(--shadow-low); }
+    .analytics-top { display: flex; align-items: center; justify-content: space-between; gap: 18px; padding-bottom: 20px; border-bottom: 1px solid var(--border); }
+    .analytics-top strong { font-size: 15px; }
+    .analytics-top span { color: var(--muted); font-size: 12px; }
+    .loop-panel { padding-top: 22px; }
+    .signal-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    .signal { min-height: 150px; padding: 16px; border: 1px solid var(--border); border-radius: 15px; background: var(--soft); transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease; }
+    .signal small { color: var(--muted); }
+    .signal strong { display: block; margin-top: 18px; font-size: 18px; letter-spacing: -.02em; }
+    .signal-bar { height: 7px; margin-top: 28px; overflow: hidden; border-radius: 99px; background: var(--border); }
+    .signal-bar i { display: block; height: 100%; border-radius: inherit; background: var(--fg); }
+    .signal:nth-child(2) .signal-bar i { background: var(--warning); }
+    .signal:nth-child(3) .signal-bar i { background: var(--accent); }
+    .closed-loop { display: grid; grid-template-columns: repeat(6, 1fr); gap: 8px; margin-top: 18px; }
+    .closed-loop span { min-height: 72px; display: grid; place-items: center; padding: 10px; border: 1px solid var(--border); border-radius: 13px; background: var(--surface); text-align: center; font-size: 12px; font-weight: 650; }
+    .demo-label { margin: 16px 0 0; color: var(--muted); font-size: 12px; }
+
+    .value-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 18px; }
+    .value-card { grid-column: span 2; min-height: 290px; padding: 28px; border: 1px solid var(--border); border-radius: 24px; background: var(--surface); transition: transform .18s ease, border-color .18s ease; }
+    .value-card:nth-child(-n+2) { grid-column: span 3; min-height: 340px; }
+    .value-card:hover { transform: translateY(-2px); border-color: color-mix(in oklch, var(--fg) 36%, var(--border)); }
+    .value-icon { width: 42px; height: 42px; display: grid; place-items: center; border: 1px solid var(--border); border-radius: 13px; background: var(--soft); }
+    .value-card h3 { margin: 64px 0 10px; font: 650 23px/1.25 var(--display); letter-spacing: -.028em; }
+    .value-card p { margin: 0; color: var(--muted); font-size: 14px; }
+    .value-card:nth-child(-n+2) h3 { margin-top: 94px; font-size: 28px; }
+
+    .demo-player { overflow: hidden; border: 1px solid var(--border); border-radius: 28px; background: var(--surface); box-shadow: var(--shadow-high); transition: transform .24s ease, border-color .24s ease, box-shadow .24s ease; }
+    .demo-player.is-playing { border-color: color-mix(in oklch, var(--accent) 42%, var(--border)); box-shadow: 0 30px 90px color-mix(in oklch, var(--accent) 14%, transparent); }
+    .player-bar { min-height: 66px; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 0 22px; border-bottom: 1px solid var(--border); }
+    .player-title { display: flex; align-items: center; gap: 10px; font-weight: 650; }
+    .player-title i { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); transition: box-shadow .2s ease, transform .2s ease; }
+    .demo-player.is-playing .player-title i { transform: scale(1.08); box-shadow: 0 0 0 6px color-mix(in oklch, var(--accent) 13%, transparent); }
+    .player-time { min-width: 74px; color: var(--muted); font: 600 12px/1 var(--mono); }
+    .player-stage { min-height: 520px; padding: 30px; background: var(--soft); }
+    .video-stage { min-height: 0; padding: 0; background: var(--ink-soft); }
+    .product-video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: var(--ink-soft); transition: filter .24s ease; }
+    .product-video:hover { filter: brightness(1.035); }
+    .transcript-details { border: 0; border-top: 1px solid var(--border); border-radius: 0; }
+    .transcript-details summary { min-height: 58px; padding-inline: 22px; font-size: 13px; }
+    .demo-transcript { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; padding: 0 22px 22px; }
+    .demo-transcript article { padding: 14px; border: 1px solid var(--border); border-radius: 13px; background: var(--soft); }
+    .demo-transcript small { color: var(--muted); font: 650 10px/1 var(--mono); }
+    .demo-transcript strong { display: block; margin-top: 9px; font-size: 13px; }
+    .demo-transcript span { display: block; margin-top: 6px; color: var(--muted); font-size: 11px; }
+    .player-note { margin: 16px 0 0; color: var(--muted); font-size: 13px; text-align: center; }
+
+    .faq-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; align-items: start; }
+    details { border: 1px solid var(--border); border-radius: 16px; background: var(--surface); transition: border-color .22s ease, box-shadow .22s ease; }
+    details:hover { border-color: color-mix(in oklch, var(--fg) 30%, var(--border)); }
+    details + details { margin-top: 12px; }
+    summary { min-height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 18px; padding: 14px 18px; cursor: pointer; font-weight: 650; list-style: none; }
+    summary::-webkit-details-marker { display: none; }
+    summary::after { content: "+"; flex: 0 0 auto; color: var(--muted); font-size: 20px; font-weight: 400; transition: transform .26s cubic-bezier(.2,.7,.2,1), color .18s ease; }
+    summary:hover::after { color: var(--fg); }
+    details[open] summary::after { transform: rotate(45deg); }
+    details p { margin: 0; padding: 0 18px 20px; color: var(--muted); font-size: 14px; }
+    details.is-animating { overflow: hidden; }
+
+    .deploy { padding: 124px 0 92px; }
+    .deploy-card { position: relative; overflow: hidden; padding: 74px 36px; border: 1px solid var(--border); border-radius: 32px; background: var(--surface); text-align: center; }
+    .deploy-card::before { content: ""; position: absolute; width: 540px; aspect-ratio: 1; left: 50%; top: 50%; border-radius: 50%; transform: translate(-50%, -50%); background: radial-gradient(circle, color-mix(in oklch, var(--accent) 10%, transparent), transparent 66%); pointer-events: none; }
+    .deploy-card > * { position: relative; }
+    .deploy-card h2 { max-width: 780px; margin: 0 auto; font: 650 clamp(36px, 5vw, 62px)/1.04 var(--display); letter-spacing: -.05em; text-wrap: balance; }
+    .deploy-card > p { max-width: 650px; margin: 20px auto 30px; color: var(--muted); }
+    .deploy-details { width: min(720px, 100%); margin: 0 auto; border: 0; background: transparent; }
+    .deploy-details summary { width: fit-content; min-height: 50px; margin: 0 auto; padding: 0 23px; border: 1px solid var(--fg); border-radius: 12px; background: var(--fg); color: var(--surface); }
+    .deploy-details summary { transition: transform .18s ease, background .18s ease, color .18s ease, box-shadow .18s ease; }
+    .deploy-details summary:hover { background: var(--surface); color: var(--fg); transform: translateY(-2px); box-shadow: var(--shadow-low); }
+    .deploy-details summary:active { transform: translateY(0) scale(.98); box-shadow: none; }
+    .deploy-details summary::after { color: currentColor; }
+    .acceptance { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 24px; padding: 18px; border: 1px solid var(--border); border-radius: 18px; background: var(--bg); text-align: left; }
+    .acceptance span { padding: 10px 12px; border-radius: 10px; background: var(--surface); font-size: 13px; }
+
+    footer { padding: 0 0 32px; }
+    .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 22px; padding-top: 24px; border-top: 1px solid var(--border); color: var(--muted); font-size: 12px; }
+    .footer-inner a { text-underline-offset: 4px; }
+
+    @keyframes status-pulse {
+      0%, 100% { box-shadow: 0 0 0 5px color-mix(in oklch, var(--success) 15%, transparent); }
+      50% { box-shadow: 0 0 0 9px color-mix(in oklch, var(--success) 4%, transparent); }
+    }
+    @keyframes orbit-drift {
+      from { transform: rotate(-18deg) scaleY(.76) translate3d(-5px, -3px, 0); }
+      to { transform: rotate(-14deg) scaleY(.79) translate3d(7px, 5px, 0); }
+    }
+    @keyframes pipeline-flow {
+      from { transform: translate3d(0, 0, 0); }
+      to { transform: translate3d(-50%, 0, 0); }
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      body.motion-enhanced [data-reveal].reveal-pending { opacity: 0; transform: translate3d(0, var(--reveal-distance, 22px), 0); }
+      body.motion-enhanced [data-reveal] { transition: opacity .62s cubic-bezier(.2,.7,.2,1), transform .62s cubic-bezier(.2,.7,.2,1); transition-delay: var(--reveal-delay, 0ms); }
+      body.motion-enhanced [data-reveal].reveal-visible { opacity: 1; transform: translate3d(0, 0, 0); }
+      body.motion-enhanced [data-reveal][data-text-reveal].reveal-pending { opacity: 1; transform: none; }
+      body.motion-enhanced [data-text-reveal] .eyebrow,
+      body.motion-enhanced [data-text-reveal] h2,
+      body.motion-enhanced [data-text-reveal] > p:not(.eyebrow) {
+        transition-property: opacity, transform, filter;
+        transition-timing-function: cubic-bezier(.22, 1, .36, 1);
+      }
+      body.motion-enhanced [data-text-reveal] .eyebrow { transition-duration: .44s; transition-delay: var(--reveal-delay, 0ms); }
+      body.motion-enhanced [data-text-reveal] h2 { transition-duration: .6s; transition-delay: calc(var(--reveal-delay, 0ms) + 35ms); }
+      body.motion-enhanced [data-text-reveal] > p:not(.eyebrow) { transition-duration: .52s; transition-delay: calc(var(--reveal-delay, 0ms) + 115ms); }
+      body.motion-enhanced [data-text-reveal].reveal-pending .eyebrow { opacity: 0; transform: translate3d(0, 14px, 0); filter: blur(5px); }
+      body.motion-enhanced [data-text-reveal].reveal-pending h2 { opacity: .04; transform: translate3d(0, 32px, 0); filter: blur(12px); will-change: opacity, transform, filter; }
+      body.motion-enhanced [data-text-reveal].reveal-pending > p:not(.eyebrow) { opacity: 0; transform: translate3d(0, 18px, 0); filter: blur(7px); }
+      body.motion-enhanced [data-text-reveal].reveal-visible .eyebrow,
+      body.motion-enhanced [data-text-reveal].reveal-visible h2,
+      body.motion-enhanced [data-text-reveal].reveal-visible > p:not(.eyebrow) { opacity: 1; transform: translate3d(0, 0, 0); filter: blur(0); will-change: auto; }
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      .workflow-board:hover, .copy-card:hover, .demo-player:hover { transform: translateY(-3px); border-color: color-mix(in oklch, var(--fg) 28%, var(--border)); }
+      .lane-step:hover, .signal:hover { transform: translateY(-3px); border-color: color-mix(in oklch, var(--fg) 28%, var(--border)); box-shadow: var(--shadow-low); }
+      .value-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-low); }
+    }
+
+    @media (hover: none) {
+      .stage-tab:active, .loop-rail button:active, .value-card:active, .lane-step:active, .signal:active { transform: scale(.985); border-color: var(--fg); }
+    }
+
+    @media (max-width: 1024px) {
+      .hero-grid { grid-template-columns: 1fr 1fr; gap: 24px; }
+      .hero-visual { min-height: 480px; }
+      .stage-panel-grid { gap: 28px; }
+      .automation-grid { grid-template-columns: 1fr; }
+      .loop-wrap { grid-template-columns: 260px 1fr; }
+      .lane { grid-template-columns: repeat(2, 1fr); }
+      .pipeline-inspector { grid-template-columns: 112px minmax(0, 1fr); }
+      .pipeline-boundary { grid-column: 1 / -1; max-width: none; justify-self: start; text-align: left; }
+      .lane-step { min-height: 180px; }
+      .lane-step h3 { margin-top: 26px; }
+    }
+
+    @media (max-width: 760px) {
+      .shell { width: min(calc(100% - 32px), var(--max)); }
+      .section { padding: 76px 0; }
+      .site-header, .nav-wrap { height: 64px; }
+      .brand { font-size: 14px; }
+      .brand-mark { width: 28px; height: 28px; border-radius: 9px; }
+      .nav-toggle { display: block; }
+      .nav-links { position: fixed; inset: 72px 16px auto; display: grid; gap: 2px; padding: 10px; border: 1px solid var(--border); border-radius: 18px; background: var(--surface); box-shadow: var(--shadow-high); opacity: 0; visibility: hidden; transform: translateY(-10px); pointer-events: none; transition: opacity .2s ease, transform .2s ease, visibility .2s ease; }
+      .nav-links.is-open { opacity: 1; visibility: visible; transform: translateY(0); pointer-events: auto; }
+      .nav-links a { min-height: 46px; display: flex; align-items: center; padding: 0 14px; border-radius: 11px; color: var(--fg); }
+      .nav-links a::after { display: none; }
+      .nav-links a:hover, .nav-links a:active { background: var(--soft); }
+      .nav-action { min-height: 44px; padding-inline: 14px; }
+      .hero { min-height: auto; padding: 116px 0 74px; }
+      .hero-grid { grid-template-columns: 1fr; }
+      .hero h1 { font-size: clamp(46px, 13vw, 66px); }
+      .hero-lead { font-size: 16px; }
+      .hero-visual { min-height: 440px; margin-top: 28px; }
+      .agent-console { width: 100%; }
+      .orbit { width: 110%; }
+      .hero-meta { grid-template-columns: 1fr; }
+      .pipeline-section { padding-bottom: 56px; }
+      .pipeline-shell { padding: 18px; border-radius: 22px; }
+      .pipeline-shell .board-bar { align-items: flex-start; flex-direction: column; }
+      .pipeline-viewport { margin-inline: -18px; }
+      .pipeline-inspector { grid-template-columns: 1fr; gap: 11px; }
+      .pipeline-inspector-key { justify-content: space-between; }
+      .pipeline-boundary { grid-column: auto; justify-self: stretch; }
+      .section-heading { margin-bottom: 36px; }
+      .section-heading h2 { font-size: 38px; }
+      .process-shell { padding: 12px; border-radius: 20px; }
+      .stage-tabs { grid-template-columns: repeat(8, 104px); }
+      .stage-panel { min-height: auto; padding: 24px 18px; }
+      .stage-panel-grid { grid-template-columns: 1fr; gap: 24px; }
+      .lane { grid-template-columns: 1fr 1fr; }
+      .copy-card { padding: 28px 22px; }
+      .loop-wrap { grid-template-columns: 1fr; }
+      .loop-rail { grid-template-columns: repeat(3, 1fr); }
+      .loop-rail button { text-align: center; }
+      .analytics-card { min-height: auto; padding: 16px; border-radius: 20px; }
+      .signal-grid { grid-template-columns: 1fr; }
+      .signal { min-height: 120px; }
+      .closed-loop { grid-template-columns: repeat(3, 1fr); }
+      .value-grid { grid-template-columns: 1fr; }
+      .value-card, .value-card:nth-child(-n+2) { grid-column: span 1; min-height: 250px; }
+      .value-card h3, .value-card:nth-child(-n+2) h3 { margin-top: 56px; font-size: 24px; }
+      .player-bar { align-items: flex-start; padding: 14px 16px; }
+      .player-title { padding-top: 10px; }
+      .faq-grid { grid-template-columns: 1fr; }
+      .deploy { padding: 76px 0 56px; }
+      .deploy-card { padding: 54px 18px; border-radius: 24px; }
+      .acceptance { grid-template-columns: 1fr; }
+      .footer-inner { align-items: flex-start; flex-direction: column; }
+    }
+
+    @media (max-width: 420px) {
+      .hero-actions { align-items: stretch; flex-direction: column; }
+      .primary-button, .text-link { width: 100%; justify-content: center; }
+      .lane { grid-template-columns: 1fr; }
+      .closed-loop { grid-template-columns: 1fr 1fr; }
+      .player-bar { flex-direction: column; }
+      .demo-transcript { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: .001ms !important; animation-duration: .001ms !important; animation-iteration-count: 1 !important; }
+      body.motion-enhanced [data-reveal] { opacity: 1 !important; transform: none !important; }
+      body.motion-enhanced [data-text-reveal] .eyebrow, body.motion-enhanced [data-text-reveal] h2, body.motion-enhanced [data-text-reveal] > p:not(.eyebrow) { opacity: 1 !important; transform: none !important; filter: none !important; }
+      .pipeline-viewport { overflow-x: auto; scrollbar-width: thin; }
+      .pipeline-belt { animation: none !important; transform: none !important; will-change: auto; }
+      .pipeline-sequence[aria-hidden="true"] { display: none; }
+      .pipeline-viewport.has-selection .pipeline-item:not(.is-selected) { opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header" data-od-id="top-navigation">
+    <div class="shell nav-wrap">
+      <a class="brand" href="#top" data-od-id="brand-home" aria-label="1688 专项 Agent 首页">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        <span>1688 专项 Agent</span>
+      </a>
+      <nav class="nav-links" id="primary-navigation" aria-label="主导航">
+        <a href="#process">工作台能力</a>
+        <a href="#listing">上架自动化</a>
+        <a href="#analytics">经营视图</a>
+        <a href="#values">核心价值</a>
+        <a href="#faq">常见问题</a>
+      </nav>
+      <a class="nav-action" href="#login" data-od-id="nav-login-cta">登录工作台</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="打开导航菜单" data-od-id="mobile-navigation-toggle"><span></span></button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" id="login" data-od-id="hero-section">
+      <div class="shell hero-grid">
+        <div class="hero-copy">
+          <div class="hero-kicker"><span class="pulse" aria-hidden="true"></span>1688 专项 Agent · 企业试用入口 · 人工确认保护</div>
+          <h1 data-od-id="hero-heading">让商品创作与上架准备，在一个工作台完成</h1>
+          <p class="hero-lead">上传商品照片，用一句话发起电商创作；整理标题、规格和价格，核对后填写店铺草稿。Agent 协作、电商创作台、商品与上架、素材与任务记录，集中管理。</p>
+          <form class="login-form" action="http://127.0.0.1:8131/api/session/browser-login" method="post" data-od-id="desktop-login-form">
+            <label class="login-field">
+              <span>账号</span>
+              <input name="username" type="text" autocomplete="username" required placeholder="请输入账号" aria-label="账号">
+            </label>
+            <label class="login-field"><span>密码</span>
+              <input name="password" type="password" autocomplete="current-password" required placeholder="请输入密码" aria-label="密码">
+            </label>
+            <div class="hero-actions">
+              <button class="primary-button" type="submit" data-od-id="hero-login-cta">登录并进入工作台 <span aria-hidden="true">→</span></button>
+              <a class="text-link" href="#process" data-od-id="hero-product-link">先了解产品能力</a>
+            </div>
+            <p class="login-help" id="login-help-text">使用工作台账号登录。页面不保存密码；登录后可继续查看原有商品、素材和任务。</p>
+            <p class="login-status" id="login-status" role="status" aria-live="polite" hidden></p>
+          </form>
+          <div class="hero-meta" aria-label="适用对象与方案特点">
+            <div><strong>制造业企业</strong><span>商品资料、上架与店铺经营</span></div>
+            <div><strong>电商公司</strong><span>选品、供应商比较与采购资料</span></div>
+            <div><strong>人工确认门槛</strong><span>关键动作不越权</span></div>
+          </div>
+        </div>
+        <div class="hero-visual" aria-label="Agent 运行状态示意">
+          <div class="orbit" aria-hidden="true"></div>
+          <div class="agent-console" data-od-id="hero-agent-console">
+            <div class="console-top">
+              <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="console-status">WORKFLOW · PREVIEW</span>
+            </div>
+            <div class="console-body">
+              <div class="console-row"><span class="row-index">00</span><span><strong>环境与店铺预检</strong><small>登录、风控、店铺与类目一致性</small></span><i class="state-dot" aria-label="流程示意节点"></i></div>
+              <div class="console-row"><span class="row-index">03</span><span><strong>商品字段准备</strong><small>字段映射与必填项校验</small></span><i class="state-dot" aria-label="流程示意节点"></i></div>
+              <div class="console-row"><span class="row-index">05</span><span><strong>草稿执行前确认</strong><small>核对填写范围与草稿保存选项</small></span><i class="state-dot wait" aria-label="等待人工"></i></div>
+            </div>
+            <div class="human-gate">DRAFT_REQUIRES_CONFIRMATION</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pipeline-section" aria-labelledby="pipeline-heading" data-od-id="hero-task-pipeline">
+      <div class="shell">
+        <div class="pipeline-shell">
+          <div class="board-bar">
+            <div class="pipeline-heading" data-reveal data-text-reveal>
+              <p class="eyebrow">WORKFLOW PREVIEW</p>
+              <h2 id="pipeline-heading" data-od-id="pipeline-heading">从商品素材到店铺草稿</h2>
+              <p>以下为流程示意。上传资料、校验字段、申请确认，再按确认范围填写和保存草稿；此流程不自动发布商品。</p>
+            </div>
+            <span class="board-tag">HOVER · FOCUS · TAP TO INSPECT</span>
+          </div>
+
+          <div class="pipeline-viewport" role="group" aria-label="商品经营任务流水线" aria-describedby="pipeline-hint" data-od-id="hero-pipeline-track">
+            <div class="pipeline-belt">
+              <div class="pipeline-sequence" role="group" aria-label="任务节点">
+                <button class="pipeline-item" type="button" data-pipeline-id="01" data-pipeline-title="素材读取" data-pipeline-state="INPUT_READY" data-pipeline-copy="读取本地商品信息与素材目录，建立可校验的任务输入。" data-pipeline-boundary="只读取，不改写来源文件" data-pipeline-tone="success" data-od-id="pipeline-item-assets"><span class="pipeline-index">01</span><strong>素材读取</strong></button>
+                <button class="pipeline-item" type="button" data-pipeline-id="02" data-pipeline-title="标题优化" data-pipeline-state="COPY_PREPARED" data-pipeline-copy="按商品事实、平台限制与关键词规则整理标题候选。" data-pipeline-boundary="不虚构功效、销量或资质" data-pipeline-tone="success" data-od-id="pipeline-item-title"><span class="pipeline-index">02</span><strong>标题优化</strong></button>
+                <button class="pipeline-item" type="button" data-pipeline-id="03" data-pipeline-title="类目校验" data-pipeline-state="CATEGORY_CHECKED" data-pipeline-copy="核对目标店铺、商品属性与目标类目的一致性。" data-pipeline-boundary="错店或错类目立即暂停" data-pipeline-tone="success" data-od-id="pipeline-item-category"><span class="pipeline-index">03</span><strong>类目校验</strong></button>
+                <button class="pipeline-item" type="button" data-pipeline-id="04" data-pipeline-title="字段映射" data-pipeline-state="FIELDS_MAPPED" data-pipeline-copy="把规格、价格、库存与素材映射到明确的页面字段。" data-pipeline-boundary="缺失字段不擅自补全" data-pipeline-tone="success" data-od-id="pipeline-item-fields"><span class="pipeline-index">04</span><strong>字段映射</strong></button>
+                <button class="pipeline-item" type="button" data-pipeline-id="05" data-pipeline-title="执行确认" data-pipeline-state="流程示意" data-pipeline-copy="申请并核对本次执行范围与草稿保存选项。" data-pipeline-boundary="确认后才可写入店铺" data-pipeline-tone="human" data-od-id="pipeline-item-form"><span class="pipeline-index">05</span><strong>执行确认</strong></button>
+                <button class="pipeline-item" type="button" data-pipeline-id="06" data-pipeline-title="草稿填写" data-pipeline-state="流程示意" data-pipeline-copy="按已确认内容填写支持字段，并按选项保存草稿。" data-pipeline-boundary="不自动发布商品" data-pipeline-tone="success" data-od-id="pipeline-item-draft"><span class="pipeline-index">06</span><strong>草稿填写</strong></button>
+                <button class="pipeline-item human" type="button" data-pipeline-id="07" data-pipeline-title="人工确认" data-pipeline-state="WAITING_FOR_HUMAN" data-pipeline-copy="由操作者检查差异，并决定草稿填写与保存或放弃。" data-pipeline-boundary="关键动作必须由人完成" data-pipeline-tone="human" data-od-id="pipeline-item-human"><span class="pipeline-index">07</span><strong>人工确认</strong></button>
+                <button class="pipeline-item" type="button" data-pipeline-id="08" data-pipeline-title="结果同步" data-pipeline-state="RESULT_RECORDED" data-pipeline-copy="读取人工操作后的可见结果，记录状态与异常。" data-pipeline-boundary="未知结果标记待核验" data-pipeline-tone="success" data-od-id="pipeline-item-result"><span class="pipeline-index">08</span><strong>结果同步</strong></button>
+              </div>
+              <div class="pipeline-sequence" aria-hidden="true">
+                <div class="pipeline-item" data-pipeline-id="01" data-pipeline-title="素材读取" data-pipeline-state="INPUT_READY" data-pipeline-copy="读取本地商品信息与素材目录，建立可校验的任务输入。" data-pipeline-boundary="只读取，不改写来源文件" data-pipeline-tone="success"><span class="pipeline-index">01</span><strong>素材读取</strong></div>
+                <div class="pipeline-item" data-pipeline-id="02" data-pipeline-title="标题优化" data-pipeline-state="COPY_PREPARED" data-pipeline-copy="按商品事实、平台限制与关键词规则整理标题候选。" data-pipeline-boundary="不虚构功效、销量或资质" data-pipeline-tone="success"><span class="pipeline-index">02</span><strong>标题优化</strong></div>
+                <div class="pipeline-item" data-pipeline-id="03" data-pipeline-title="类目校验" data-pipeline-state="CATEGORY_CHECKED" data-pipeline-copy="核对目标店铺、商品属性与目标类目的一致性。" data-pipeline-boundary="错店或错类目立即暂停" data-pipeline-tone="success"><span class="pipeline-index">03</span><strong>类目校验</strong></div>
+                <div class="pipeline-item" data-pipeline-id="04" data-pipeline-title="字段映射" data-pipeline-state="FIELDS_MAPPED" data-pipeline-copy="把规格、价格、库存与素材映射到明确的页面字段。" data-pipeline-boundary="缺失字段不擅自补全" data-pipeline-tone="success"><span class="pipeline-index">04</span><strong>字段映射</strong></div>
+                <div class="pipeline-item" data-pipeline-id="05" data-pipeline-title="执行确认" data-pipeline-state="流程示意" data-pipeline-copy="申请并核对本次执行范围与草稿保存选项。" data-pipeline-boundary="确认后才可写入店铺" data-pipeline-tone="human"><span class="pipeline-index">05</span><strong>执行确认</strong></div>
+                <div class="pipeline-item" data-pipeline-id="06" data-pipeline-title="草稿填写" data-pipeline-state="流程示意" data-pipeline-copy="按已确认内容填写支持字段，并按选项保存草稿。" data-pipeline-boundary="不自动发布商品" data-pipeline-tone="success"><span class="pipeline-index">06</span><strong>草稿填写</strong></div>
+                <div class="pipeline-item human" data-pipeline-id="07" data-pipeline-title="人工确认" data-pipeline-state="WAITING_FOR_HUMAN" data-pipeline-copy="由操作者检查差异，并决定草稿填写与保存或放弃。" data-pipeline-boundary="关键动作必须由人完成" data-pipeline-tone="human"><span class="pipeline-index">07</span><strong>人工确认</strong></div>
+                <div class="pipeline-item" data-pipeline-id="08" data-pipeline-title="结果同步" data-pipeline-state="RESULT_RECORDED" data-pipeline-copy="读取人工操作后的可见结果，记录状态与异常。" data-pipeline-boundary="未知结果标记待核验" data-pipeline-tone="success"><span class="pipeline-index">08</span><strong>结果同步</strong></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="pipeline-inspector" id="pipeline-inspector" aria-live="polite" data-od-id="pipeline-inspector">
+            <div class="pipeline-inspector-key"><span class="pipeline-inspector-index" id="pipeline-detail-index">示意</span><span class="pipeline-inspector-state" id="pipeline-detail-state">CONTROLLED</span></div>
+            <div class="pipeline-inspector-copy"><strong id="pipeline-detail-title">受控流程示意</strong><p id="pipeline-detail-copy">悬停、键盘聚焦或轻触任一任务节点，可暂停流转并查看状态与安全边界。</p></div>
+            <span class="pipeline-boundary" id="pipeline-detail-boundary">关键动作停在人工确认前</span>
+          </div>
+          <p class="pipeline-hint" id="pipeline-hint">桌面端悬停或聚焦查看；触屏设备轻触节点固定，再次轻触取消。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="process" data-od-id="stage-process-section">
+      <div class="shell">
+        <div class="section-heading" data-reveal data-text-reveal>
+          <p class="eyebrow">CONTROLLED WORKFLOW</p>
+          <h2 data-od-id="stage-process-heading">从创作到草稿，找到你需要的能力</h2>
+          <p>用 Agent 整理需求，在电商创作台生成图片，再进入商品资料与草稿流程。每个模块各有职责，结果与异常可在任务记录中核对。</p>
+        </div>
+        <div class="process-shell" data-reveal data-reveal-delay="90">
+          <div class="stage-tabs" role="tablist" aria-label="阶段 0 到阶段 7">
+            <button class="stage-tab" id="stage-tab-0" role="tab" aria-selected="true" aria-controls="stage-panel-0"><b>STAGE 00</b><span>账号登录</span></button>
+            <button class="stage-tab" id="stage-tab-1" role="tab" aria-selected="false" aria-controls="stage-panel-1"><b>STAGE 01</b><span>Agent 协作</span></button>
+            <button class="stage-tab" id="stage-tab-2" role="tab" aria-selected="false" aria-controls="stage-panel-2"><b>STAGE 02</b><span>电商创作</span></button>
+            <button class="stage-tab" id="stage-tab-3" role="tab" aria-selected="false" aria-controls="stage-panel-3"><b>STAGE 03</b><span>商品资料</span></button>
+            <button class="stage-tab" id="stage-tab-4" role="tab" aria-selected="false" aria-controls="stage-panel-4"><b>STAGE 04</b><span>执行前核对</span></button>
+            <button class="stage-tab" id="stage-tab-5" role="tab" aria-selected="false" aria-controls="stage-panel-5"><b>STAGE 05</b><span>草稿执行</span></button>
+            <button class="stage-tab" id="stage-tab-6" role="tab" aria-selected="false" aria-controls="stage-panel-6"><b>STAGE 06</b><span>素材与回执</span></button>
+            <button class="stage-tab" id="stage-tab-7" role="tab" aria-selected="false" aria-controls="stage-panel-7"><b>STAGE 07</b><span>经营与采购</span></button>
+          </div>
+
+          <article class="stage-panel is-active" id="stage-panel-0" role="tabpanel" aria-labelledby="stage-tab-0" data-od-id="stage-card-0"><div class="stage-panel-grid"><div><span class="stage-number">WORKSPACE / 00</span><h3>登录后继续原有工作</h3><p>使用账号密码进入工作台，原有商品资料、素材与任务仍在原账号下。</p></div><div><ul class="stage-checks"><li>工作台账号与店铺登录分别管理</li><li>会话到期后重新登录</li><li>从任务中心查看待办与待确认事项</li></ul><div class="pause-note">登录工作台不等于已经登录 1688 店铺。</div></div></div></article>
+          <article class="stage-panel" id="stage-panel-1" role="tabpanel" aria-labelledby="stage-tab-1" data-od-id="stage-card-1"><div class="stage-panel-grid"><div><span class="stage-number">WORKSPACE / 01</span><h3>用一句话说清本次需求</h3><p>通过对话整理商品信息、提出创作需求，或明确下一步业务任务。</p></div><div><ul class="stage-checks"><li>支持文字需求与图片附件</li><li>电商创作由对应创作流程处理</li><li>信息不充分时补充真实商品资料</li></ul><div class="pause-note">模型生成的文案与建议仍需核对，不能代替真实商品参数。</div></div></div></article>
+          <article class="stage-panel" id="stage-panel-2" role="tabpanel" aria-labelledby="stage-tab-2" data-od-id="stage-card-2"><div class="stage-panel-grid"><div><span class="stage-number">WORKSPACE / 02</span><h3>从商品照片生成电商图片</h3><p>在电商创作台选择场景与设计技能，生成商品主图、场景图或完整详情长图。</p></div><div><ul class="stage-checks"><li>主图与详情用途接入对应星河规则</li><li>生成后查看结果与质检信息</li><li>按当前任务设置进行模型修正</li></ul><div class="pause-note">文字、Logo 和商品结构仍可能出错，需检查最终图片；生成取决于接口与额度。</div></div></div></article>
+          <article class="stage-panel" id="stage-panel-3" role="tabpanel" aria-labelledby="stage-tab-3" data-od-id="stage-card-3"><div class="stage-panel-grid"><div><span class="stage-number">WORKSPACE / 03</span><h3>上传照片，整理可校验资料</h3><p>填写标题、类目、属性、起订量、价格与物流信息，创建上架资料任务。</p></div><div><ul class="stage-checks"><li>主图要求方形且边长至少 800px</li><li>图片支持 PNG、JPEG、BMP，单张小于 5MB</li><li>可使用标题助手与平台类目查询</li></ul><div class="pause-note">价格、材质、规格和交期必须以真实资料为准，测试数据不能当作正式商品信息。</div></div></div></article>
+          <article class="stage-panel" id="stage-panel-4" role="tabpanel" aria-labelledby="stage-tab-4" data-od-id="stage-card-4"><div class="stage-panel-grid"><div><span class="stage-number">WORKSPACE / 04</span><h3>先看预演，再确认填写范围</h3><p>选择资料任务，绑定目标草稿，核对字段与执行选项后申请确认。</p></div><div><ul class="stage-checks"><li>预演阶段不打开浏览器</li><li>确认单绑定本次执行内容</li><li>替换已有主图需明确选择</li></ul><div class="pause-note">修改执行内容后需重新核对确认，未确认时不写入店铺。</div></div></div></article>
+          <article class="stage-panel" id="stage-panel-5" role="tabpanel" aria-labelledby="stage-tab-5" data-od-id="stage-card-5"><div class="stage-panel-grid"><div><span class="stage-number">WORKSPACE / 05</span><h3>确认后填写，并按选项保存草稿</h3><p>受控浏览器向已绑定的店铺草稿填写支持字段，按所选范围执行。</p></div><div><ul class="stage-checks"><li>核对目标店铺与类目上下文</li><li>可选择执行完成后保存草稿</li><li>发货地址等未覆盖项目按清单人工完善</li></ul><div class="pause-note">本流程不自动发布商品；保存草稿不代表已满足全部发布条件。</div></div></div></article>
+          <article class="stage-panel" id="stage-panel-6" role="tabpanel" aria-labelledby="stage-tab-6" data-od-id="stage-card-6"><div class="stage-panel-grid"><div><span class="stage-number">WORKSPACE / 06</span><h3>保留图片与实际执行结果</h3><p>在素材库管理文件，在任务中心核对创作与上架任务的进度、结果和异常。</p></div><div><ul class="stage-checks"><li>查看生成图片与可用下载入口</li><li>核对执行记录及草稿保存结果</li><li>结果未知时先核查，不当作成功</li></ul><div class="pause-note">任务失败或接口超时时，以回执与服务商记录确认实际结果。</div></div></div></article>
+          <article class="stage-panel" id="stage-panel-7" role="tabpanel" aria-labelledby="stage-tab-7" data-od-id="stage-card-7"><div class="stage-panel-grid"><div><span class="stage-number">WORKSPACE / 07</span><h3>基于真实资料继续分析</h3><p>商品经营与选品采购提供后续业务入口；未接入的数据以示意或待完善呈现。</p></div><div><ul class="stage-checks"><li>整理采购需求与供应商信息</li><li>区分示意指标与真实业务数据</li><li>经营建议由人工核对后决定</li></ul><div class="pause-note">当前介绍不代表已实现实时经营闭环、自动采购或自动广告投放。</div></div></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="listing" data-od-id="listing-automation-section">
+      <div class="shell">
+        <div class="section-heading center" data-reveal data-text-reveal><p class="eyebrow">LISTING AUTOMATION</p><h2 data-od-id="listing-heading">商品上架自动化，不等于自动发布</h2><p>上传商品图并填写真实资料，先校验再申请执行。确认后，Agent 可填写支持的字段，并按你的选择保存店铺草稿。</p></div>
+        <div class="automation-grid">
+          <div class="workflow-board" data-od-id="listing-workflow-board" data-reveal>
+            <div class="board-bar"><span class="board-title">上架准备工作台</span><span class="board-tag">CONTROLLED · DRAFT WORKFLOW</span></div>
+            <div class="lane">
+              <article class="lane-step"><span class="lane-num">01</span><h3>读取来源</h3><p>商品信息、素材目录与目标店铺规则。</p><span class="mini-state">已整理</span></article>
+              <article class="lane-step"><span class="lane-num">02</span><h3>规则处理</h3><p>标题、规格、价格和内容合规检查。</p><span class="mini-state">已校验</span></article>
+              <article class="lane-step"><span class="lane-num">03</span><h3>字段填写</h3><p>确认后将支持字段填入店铺草稿。</p><span class="mini-state">页面就绪</span></article>
+              <article class="lane-step human"><span class="lane-num">04</span><h3>确认执行</h3><p>核对执行范围后，确认是否保存草稿。</p><span class="mini-state">等待人工</span></article>
+            </div>
+          </div>
+          <aside class="copy-card" id="boundaries" data-od-id="safety-boundary-card" data-reveal data-reveal-delay="110">
+            <h3>边界写进流程，而不是写在免责声明里</h3>
+            <p>每个高风险动作都有对应状态与暂停原因，页面不会用“全自动”掩盖人工责任。</p>
+            <ul class="boundary-list">
+              <li><div><strong>草稿填写与保存</strong><span>确认后可填写与保存草稿；本流程没有自动发布入口。</span></div></li>
+              <li><div><strong>充值与广告花费</strong><span>只做诊断和预算建议，不自动产生费用。</span></div></li>
+              <li><div><strong>店铺草稿填写</strong><span>执行前核对确认单，确认后按选项保存草稿。</span></div></li>
+              <li><div><strong>异常上下文</strong><span>登录、验证码、风控、错店和错类目立即暂停。</span></div></li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="analytics" data-od-id="analytics-loop-section">
+      <div class="shell">
+        <div class="section-heading" data-reveal data-text-reveal><p class="eyebrow">OPERATIONS LOOP</p><h2 data-od-id="analytics-heading">经营视图，区分已接入数据与界面示意</h2><p>商品经营与选品采购提供业务整理入口。下方经营、广告和库存内容为界面示意，不代表已接入店铺实时数据或自动执行采购。</p></div>
+        <div class="loop-wrap">
+          <div class="loop-copy" data-reveal>
+            <h3>经营分析方向示意</h3>
+            <p>选择一个经营视角，查看它如何进入同一套受控闭环。</p>
+            <div class="loop-rail" role="tablist" aria-label="经营分析视角">
+              <button id="loop-tab-daily" role="tab" aria-selected="true" aria-controls="loop-panel-daily">日常经营</button>
+              <button id="loop-tab-ads" role="tab" aria-selected="false" aria-controls="loop-panel-ads">广告诊断</button>
+              <button id="loop-tab-stock" role="tab" aria-selected="false" aria-controls="loop-panel-stock">库存补货</button>
+            </div>
+          </div>
+          <div class="analytics-card" data-od-id="analytics-demo-card" data-reveal data-reveal-delay="110">
+            <div class="analytics-top"><strong>经营信号面板</strong><span>界面示意 · 数据接入后显示真实值</span></div>
+            <div class="loop-panel is-active" id="loop-panel-daily" role="tabpanel" aria-labelledby="loop-tab-daily">
+              <div class="signal-grid"><article class="signal"><small>商品结构</small><strong>存在待复核项</strong><div class="signal-bar"><i style="width: 64%"></i></div></article><article class="signal"><small>转化路径</small><strong>建议检查素材</strong><div class="signal-bar"><i style="width: 46%"></i></div></article><article class="signal"><small>异常订单</small><strong>等待人工核验</strong><div class="signal-bar"><i style="width: 30%"></i></div></article></div>
+              <div class="closed-loop"><span>发现信号</span><span>定位原因</span><span>生成建议</span><span>人工决策</span><span>受控执行</span><span>结果复盘</span></div><p class="demo-label">示意条只表达界面状态，不代表真实店铺指标。</p>
+            </div>
+            <div class="loop-panel" id="loop-panel-ads" role="tabpanel" aria-labelledby="loop-tab-ads">
+              <div class="signal-grid"><article class="signal"><small>预算状态</small><strong>只读分析</strong><div class="signal-bar"><i style="width: 42%"></i></div></article><article class="signal"><small>投放结构</small><strong>建议人工复核</strong><div class="signal-bar"><i style="width: 58%"></i></div></article><article class="signal"><small>费用动作</small><strong>保持暂停</strong><div class="signal-bar"><i style="width: 18%"></i></div></article></div>
+              <div class="closed-loop"><span>读取可见数据</span><span>识别异常</span><span>解释原因</span><span>建议预算</span><span>人工调整</span><span>核验效果</span></div><p class="demo-label">不会自动充值、调价或产生广告花费。</p>
+            </div>
+            <div class="loop-panel" id="loop-panel-stock" role="tabpanel" aria-labelledby="loop-tab-stock">
+              <div class="signal-grid"><article class="signal"><small>库存结构</small><strong>发现关注项</strong><div class="signal-bar"><i style="width: 56%"></i></div></article><article class="signal"><small>补货建议</small><strong>待确认数量</strong><div class="signal-bar"><i style="width: 48%"></i></div></article><article class="signal"><small>下单动作</small><strong>保持人工确认</strong><div class="signal-bar"><i style="width: 22%"></i></div></article></div>
+              <div class="closed-loop"><span>检查库存</span><span>识别缺口</span><span>生成方案</span><span>人工确认</span><span>执行补货</span><span>跟踪履约</span></div><p class="demo-label">补货数量和采购动作都需要真实数据与人工授权。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="values" data-od-id="core-values-section">
+      <div class="shell">
+        <div class="section-heading center" data-reveal data-text-reveal><p class="eyebrow">FIVE CORE VALUES</p><h2 data-od-id="core-values-heading">五项核心价值，围绕效率与可控展开</h2><p>不承诺不可验证的增长数字，只交付清晰流程、可见状态与可追溯结果。</p></div>
+        <div class="value-grid">
+          <article class="value-card" data-od-id="value-card-controlled" data-reveal><div class="value-icon" aria-hidden="true">◎</div><h3>可控自动化</h3><p>重复整理与字段填写交给 Agent，执行范围与草稿保存由你确认。</p></article>
+          <article class="value-card" data-od-id="value-card-listing" data-reveal data-reveal-delay="70"><div class="value-icon" aria-hidden="true">↗</div><h3>商品资料集中整理</h3><p>统一素材、字段和校验规则，让团队把时间用在选品与经营判断上。</p></article>
+          <article class="value-card" data-od-id="value-card-loop" data-reveal><div class="value-icon" aria-hidden="true">↻</div><h3>经营视图可追溯</h3><p>查看任务进度、执行回执、确认记录与异常，核对实际完成的内容。</p></article>
+          <article class="value-card" data-od-id="value-card-rules" data-reveal data-reveal-delay="70"><div class="value-icon" aria-hidden="true">≋</div><h3>商品创作有规则</h3><p>按商品用途选择场景与设计规则，主图和详情创作已接入对应星河规则。</p></article>
+          <article class="value-card" data-od-id="value-card-safety" data-reveal data-reveal-delay="140"><div class="value-icon" aria-hidden="true">◇</div><h3>风险默认暂停</h3><p>遇到登录、验证码、风控、错店和错类目，立即停止并说明原因。</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="demo" data-od-id="product-demo-section">
+      <div class="shell">
+        <div class="section-heading center" data-reveal data-text-reveal><p class="eyebrow">EARLY WORKFLOW DEMO</p><h2 data-od-id="product-demo-heading">早期流程演示，仅作交互参考</h2><p>这段本地视频展示早期交互概念，并非当前任务实录。当前版本支持确认后保存草稿，请以页面能力说明与实际执行回执为准。</p></div>
+        <div class="demo-player" data-od-id="offline-demo-player" data-reveal data-reveal-delay="80">
+          <div class="player-bar"><div class="player-title"><i aria-hidden="true"></i><span>商品上架受控流程</span></div><span class="player-time">本地 WebM · 00:08</span></div>
+          <div class="player-stage video-stage">
+            <video class="product-video" controls preload="auto" playsinline width="960" height="540" poster="assets/product-demo-poster.png" aria-label="商品上架受控流程产品演示视频">
+              <source src="/product-demo.webm" type="video/webm">
+              您的浏览器不支持 WebM 视频，请展开下方文字版逐镜说明。
+            </video>
+          </div>
+          <details class="transcript-details">
+            <summary>查看文字版逐镜说明</summary>
+            <div class="demo-transcript">
+              <article><small>SCENE 01</small><strong>环境与任务预检</strong><span>核对店铺、类目、登录与风控。</span></article>
+              <article><small>SCENE 02</small><strong>商品素材结构化</strong><span>整理标题、规格、属性与图片顺序。</span></article>
+              <article><small>SCENE 03</small><strong>千帆页面填写</strong><span>早期演示停在保存前；当前版本支持确认后保存草稿。</span></article>
+              <article><small>SCENE 04</small><strong>人工确认门槛</strong><span>由人确认执行范围，不自动发布商品。</span></article>
+            </div>
+          </details>
+        </div>
+        <p class="player-note" data-reveal>本演示不连接真实店铺，不保存、不提交、不发布，也不会产生任何费用。</p>
+      </div>
+    </section>
+
+    <section class="section" id="faq" data-od-id="faq-section">
+      <div class="shell">
+        <div class="section-heading center" data-reveal data-text-reveal><p class="eyebrow">FAQ</p><h2 data-od-id="faq-heading">常见问题</h2><p>关于工作台登录、自动化边界与实际部署的关键说明。</p></div>
+        <div class="faq-grid">
+          <div data-reveal>
+            <details open data-od-id="faq-offline"><summary>如何进入工作台？</summary><p>先启动本机服务，再打开登录页，输入工作台账号与密码。直接打开本地 HTML 文件时会跳转到服务登录页；服务未启动时需先启动。</p></details>
+            <details data-od-id="faq-publish"><summary>可以自动保存或发布商品吗？</summary><p>在你确认执行内容后，可以填写支持的字段并按选项保存草稿。本流程不自动发布；发布前仍需核对平台必填项与商品信息。</p></details>
+            <details data-od-id="faq-background"><summary>可以生成哪些电商图？</summary><p>可按用途创作商品主图、场景图与详情长图。主图和详情流程使用对应星河规则，其他技能按所选场景执行，并非全部套用同一模板。</p></details>
+          </div>
+          <div data-reveal data-reveal-delay="80">
+            <details data-od-id="faq-risk"><summary>图片中的中文和商品细节能保证正确吗？</summary><p>不能保证每张都完全正确。可查看质检结果，并按任务设置进行模型修正；交付前请核对中文、Logo、颜色、结构与参数。</p></details>
+            <details data-od-id="faq-ads"><summary>经营和采购是否已经全自动？</summary><p>没有。相关入口和部分界面用于业务整理与分析，示意指标不等于真实店铺数据，也不代表已自动下单、投放或补货。</p></details>
+            <details data-od-id="faq-path"><summary>生成失败或结果未知怎么办？</summary><p>先查看任务错误、接口配置与额度。结果未知时先核对服务商记录，再决定是否重试，避免重复调用。</p></details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="deploy" id="deploy" data-od-id="deployment-cta-section">
+      <div class="shell">
+        <div class="deploy-card" data-reveal data-text-reveal>
+          <p class="eyebrow">SECURE ACCESS</p>
+          <h2 data-od-id="deployment-heading">准备好进入 1688 专项 Agent 工作台了吗？</h2>
+          <p>启动本机客户端后，返回页面顶部输入内部账号密码。验证成功会直接进入工作台首页。</p>
+          <details class="deploy-details" data-od-id="acceptance-checklist"><summary>查看登录与安全说明</summary><div class="acceptance"><span>客户端仅在本机 127.0.0.1:8131 运行</span><span>账号密码只提交给本机后端</span><span>页面不将密码写入浏览器存储</span><span>验证成功后使用安全会话 Cookie</span><span>会话过期后需要重新登录</span><span>本地 HTML 打开后会转到服务登录页</span><span>草稿执行前需人工确认</span><span>登录、风控、错店、错类目会暂停</span></div></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer data-od-id="site-footer">
+    <div class="shell footer-inner"><span>© 2026 1688 专项 Agent · 产品介绍与工作台入口</span><span>关键业务动作由人工确认 · <a href="#boundaries">查看安全边界</a></span></div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+
+      var reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      function setupHeader() {
+        var header = document.querySelector('.site-header');
+        if (!header) return;
+        var scheduled = false;
+        function update() {
+          header.classList.toggle('is-scrolled', window.scrollY > 12);
+          scheduled = false;
+        }
+        window.addEventListener('scroll', function () {
+          if (scheduled) return;
+          scheduled = true;
+          window.requestAnimationFrame(update);
+        }, { passive: true });
+        update();
+      }
+
+      function setupNavigation() {
+        var toggle = document.querySelector('.nav-toggle');
+        var navigation = document.querySelector('.nav-links');
+        if (!toggle || !navigation) return;
+        function closeMenu() {
+          navigation.classList.remove('is-open');
+          toggle.setAttribute('aria-expanded', 'false');
+          toggle.setAttribute('aria-label', '打开导航菜单');
+        }
+        toggle.addEventListener('click', function () {
+          var open = toggle.getAttribute('aria-expanded') !== 'true';
+          navigation.classList.toggle('is-open', open);
+          toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+          toggle.setAttribute('aria-label', open ? '关闭导航菜单' : '打开导航菜单');
+        });
+        navigation.addEventListener('click', function (event) {
+          if (event.target.closest('a')) closeMenu();
+        });
+        document.addEventListener('keydown', function (event) {
+          if (event.key === 'Escape') {
+            closeMenu();
+            toggle.focus();
+          }
+        });
+        window.addEventListener('resize', function () {
+          if (window.innerWidth > 760) closeMenu();
+        });
+      }
+
+      function revealAll() {
+        document.body.classList.remove('motion-enhanced');
+        Array.prototype.forEach.call(document.querySelectorAll('[data-reveal]'), function (item) {
+          item.classList.remove('reveal-pending');
+          item.classList.add('reveal-visible');
+        });
+      }
+
+      function setupScrollReveals() {
+        var targets = Array.prototype.slice.call(document.querySelectorAll('[data-reveal]'));
+        if (!targets.length || reducedMotion || !('IntersectionObserver' in window)) return;
+        var observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (!entry.isIntersecting) return;
+            entry.target.classList.remove('reveal-pending');
+            entry.target.classList.add('reveal-visible');
+            observer.unobserve(entry.target);
+          });
+        }, { threshold: 0.1, rootMargin: '0px 0px -14% 0px' });
+
+        document.body.classList.add('motion-enhanced');
+        targets.forEach(function (item) {
+          var delay = Number(item.getAttribute('data-reveal-delay') || 0);
+          item.style.setProperty('--reveal-delay', Math.max(0, Math.min(delay, 240)) + 'ms');
+          if (item.getBoundingClientRect().top > window.innerHeight * 0.86) {
+            item.classList.add('reveal-pending');
+            observer.observe(item);
+          } else {
+            item.classList.add('reveal-visible');
+          }
+        });
+
+        window.addEventListener('pageshow', function () {
+          if (document.visibilityState === 'visible') {
+            Array.prototype.forEach.call(document.querySelectorAll('.reveal-pending'), function (item) {
+              if (item.getBoundingClientRect().top < window.innerHeight) {
+                item.classList.remove('reveal-pending');
+                item.classList.add('reveal-visible');
+              }
+            });
+          }
+        });
+        document.addEventListener('visibilitychange', function () {
+          if (!document.hidden) revealAll();
+        });
+      }
+
+      function setupTabs(tabSelector, panelSelector) {
+        var tabs = Array.prototype.slice.call(document.querySelectorAll(tabSelector));
+        var panels = Array.prototype.slice.call(document.querySelectorAll(panelSelector));
+        if (!tabs.length || !panels.length) return;
+        var swapVersion = 0;
+        function activate(tab, instant) {
+          var panelId = tab.getAttribute('aria-controls');
+          var nextPanel = document.getElementById(panelId);
+          var currentPanel = panels.filter(function (panel) { return !panel.hidden && panel.classList.contains('is-active'); })[0];
+          if (!nextPanel || currentPanel === nextPanel) return;
+          var version = ++swapVersion;
+          tabs.forEach(function (item) {
+            var selected = item === tab;
+            item.setAttribute('aria-selected', selected ? 'true' : 'false');
+            item.tabIndex = selected ? 0 : -1;
+          });
+          function swap() {
+            if (version !== swapVersion) return;
+            panels.forEach(function (panel) {
+              var active = panel === nextPanel;
+              panel.classList.toggle('is-active', active);
+              panel.hidden = !active;
+            });
+            if (!instant && !reducedMotion && nextPanel.animate) {
+              nextPanel.animate([
+                { opacity: 0, transform: 'translate3d(0, 10px, 0)' },
+                { opacity: 1, transform: 'translate3d(0, 0, 0)' }
+              ], { duration: 260, easing: 'cubic-bezier(.2,.7,.2,1)' });
+            }
+          }
+          swap();
+        }
+        tabs.forEach(function (tab, index) {
+          tab.addEventListener('click', function () { activate(tab); });
+          tab.addEventListener('keydown', function (event) {
+            if (event.key !== 'ArrowRight' && event.key !== 'ArrowLeft') return;
+            event.preventDefault();
+            var step = event.key === 'ArrowRight' ? 1 : -1;
+            var next = tabs[(index + step + tabs.length) % tabs.length];
+            activate(next);
+            next.focus();
+          });
+        });
+        panels.forEach(function (panel, index) {
+          var active = index === 0;
+          panel.classList.toggle('is-active', active);
+          panel.hidden = !active;
+        });
+        tabs.forEach(function (tab, index) {
+          tab.setAttribute('aria-selected', index === 0 ? 'true' : 'false');
+          tab.tabIndex = index === 0 ? 0 : -1;
+        });
+      }
+
+      function setupDetailsAnimation() {
+        if (reducedMotion || !Element.prototype.animate) return;
+        Array.prototype.forEach.call(document.querySelectorAll('details > summary'), function (summary) {
+          summary.addEventListener('keydown', function (event) {
+            if (event.key !== 'Enter' && event.key !== ' ') return;
+            event.preventDefault();
+            summary.click();
+          });
+          summary.addEventListener('click', function (event) {
+            var details = summary.parentElement;
+            if (!details || details.classList.contains('is-animating')) return;
+            event.preventDefault();
+            var opening = !details.open;
+            var startHeight = details.offsetHeight;
+            if (opening) details.open = true;
+            var endHeight = opening ? details.offsetHeight : summary.offsetHeight + 2;
+            details.classList.add('is-animating');
+            details.style.height = startHeight + 'px';
+            var content = details.querySelector(':scope > p, :scope > div');
+            var contentAnimation = null;
+            if (content) {
+              contentAnimation = content.animate(opening ? [
+                { opacity: 0, transform: 'translate3d(0, -6px, 0)' },
+                { opacity: 1, transform: 'translate3d(0, 0, 0)' }
+              ] : [
+                { opacity: 1, transform: 'translate3d(0, 0, 0)' },
+                { opacity: 0, transform: 'translate3d(0, -4px, 0)' }
+              ], { duration: opening ? 260 : 180, easing: 'cubic-bezier(.2,.7,.2,1)', fill: 'both' });
+            }
+            var animation = details.animate([
+              { height: startHeight + 'px' },
+              { height: endHeight + 'px' }
+            ], { duration: opening ? 300 : 220, easing: 'cubic-bezier(.2,.7,.2,1)' });
+            function finish() {
+              if (!opening) details.open = false;
+              if (contentAnimation) contentAnimation.cancel();
+              details.classList.remove('is-animating');
+              details.style.height = '';
+            }
+            animation.finished.then(finish, finish);
+          });
+        });
+      }
+
+      function setupPipeline() {
+        var viewport = document.querySelector('.pipeline-viewport');
+        var inspector = document.getElementById('pipeline-inspector');
+        if (!viewport || !inspector) return;
+
+        var nodes = Array.prototype.slice.call(viewport.querySelectorAll('[data-pipeline-id]'));
+        var detailIndex = document.getElementById('pipeline-detail-index');
+        var detailState = document.getElementById('pipeline-detail-state');
+        var detailTitle = document.getElementById('pipeline-detail-title');
+        var detailCopy = document.getElementById('pipeline-detail-copy');
+        var detailBoundary = document.getElementById('pipeline-detail-boundary');
+        var pinnedId = '';
+        var resetTimer = 0;
+        var defaults = {
+          index: detailIndex ? detailIndex.textContent : '示意',
+          state: detailState ? detailState.textContent : 'CONTROLLED',
+          title: detailTitle ? detailTitle.textContent : '',
+          copy: detailCopy ? detailCopy.textContent : '',
+          boundary: detailBoundary ? detailBoundary.textContent : ''
+        };
+
+        function cancelReset() {
+          if (!resetTimer) return;
+          window.clearTimeout(resetTimer);
+          resetTimer = 0;
+        }
+
+        function setActive(node) {
+          if (!node) return;
+          cancelReset();
+          var id = node.getAttribute('data-pipeline-id') || '';
+          nodes.forEach(function (item) {
+            item.classList.toggle('is-selected', item.getAttribute('data-pipeline-id') === id);
+          });
+          viewport.classList.add('has-selection');
+          inspector.classList.add('is-active');
+          if (detailIndex) detailIndex.textContent = id;
+          if (detailState) {
+            detailState.textContent = node.getAttribute('data-pipeline-state') || '';
+            detailState.setAttribute('data-tone', node.getAttribute('data-pipeline-tone') || 'success');
+          }
+          if (detailTitle) detailTitle.textContent = node.getAttribute('data-pipeline-title') || '';
+          if (detailCopy) detailCopy.textContent = node.getAttribute('data-pipeline-copy') || '';
+          if (detailBoundary) detailBoundary.textContent = node.getAttribute('data-pipeline-boundary') || '';
+        }
+
+        function clearActive() {
+          if (pinnedId) return;
+          nodes.forEach(function (item) { item.classList.remove('is-selected'); });
+          viewport.classList.remove('has-selection');
+          inspector.classList.remove('is-active');
+          if (detailIndex) detailIndex.textContent = defaults.index;
+          if (detailState) {
+            detailState.textContent = defaults.state;
+            detailState.setAttribute('data-tone', 'success');
+          }
+          if (detailTitle) detailTitle.textContent = defaults.title;
+          if (detailCopy) detailCopy.textContent = defaults.copy;
+          if (detailBoundary) detailBoundary.textContent = defaults.boundary;
+        }
+
+        function scheduleClear() {
+          cancelReset();
+          resetTimer = window.setTimeout(clearActive, 150);
+        }
+
+        nodes.forEach(function (node) {
+          node.addEventListener('mouseenter', function () { setActive(node); });
+          node.addEventListener('mouseleave', scheduleClear);
+          node.addEventListener('focus', function () { setActive(node); });
+          node.addEventListener('blur', scheduleClear);
+          node.addEventListener('click', function () {
+            var id = node.getAttribute('data-pipeline-id') || '';
+            if (pinnedId === id) {
+              pinnedId = '';
+              viewport.classList.remove('is-paused');
+              clearActive();
+              return;
+            }
+            pinnedId = id;
+            viewport.classList.add('is-paused');
+            setActive(node);
+          });
+        });
+
+        document.addEventListener('pointerdown', function (event) {
+          if (!pinnedId || viewport.contains(event.target)) return;
+          pinnedId = '';
+          viewport.classList.remove('is-paused');
+          clearActive();
+        });
+        document.addEventListener('keydown', function (event) {
+          if (event.key !== 'Escape' || !pinnedId) return;
+          pinnedId = '';
+          viewport.classList.remove('is-paused');
+          clearActive();
+        });
+        document.addEventListener('visibilitychange', function () {
+          if (document.hidden) return;
+          pinnedId = '';
+          viewport.classList.remove('is-paused');
+          clearActive();
+        });
+      }
+
+      function setupVideo() {
+        var productVideo = document.querySelector('.product-video');
+        var player = document.querySelector('.demo-player');
+        var timeLabel = document.querySelector('.player-time');
+        if (!productVideo) return;
+        function formatTime(value) {
+          if (!isFinite(value)) return '00:00';
+          var minutes = Math.floor(value / 60);
+          var seconds = Math.floor(value % 60);
+          return String(minutes).padStart(2, '0') + ':' + String(seconds).padStart(2, '0');
+        }
+        function updateTime() {
+          if (timeLabel) timeLabel.textContent = formatTime(productVideo.currentTime) + ' / ' + formatTime(productVideo.duration);
+        }
+        function updatePlaybackState() {
+          if (player) player.classList.toggle('is-playing', !productVideo.paused && !productVideo.ended);
+          updateTime();
+        }
+        function normalizeDuration() {
+          if (isFinite(productVideo.duration)) {
+            updateTime();
+            return;
+          }
+          function restoreStart() {
+            if (!isFinite(productVideo.duration)) return;
+            productVideo.removeEventListener('durationchange', restoreStart);
+            productVideo.currentTime = 0;
+            updateTime();
+          }
+          productVideo.addEventListener('durationchange', restoreStart);
+          try { productVideo.currentTime = 1e101; } catch (error) { productVideo.removeEventListener('durationchange', restoreStart); }
+        }
+        productVideo.addEventListener('loadedmetadata', normalizeDuration);
+        productVideo.addEventListener('timeupdate', updateTime);
+        productVideo.addEventListener('play', updatePlaybackState);
+        productVideo.addEventListener('pause', updatePlaybackState);
+        productVideo.addEventListener('ended', updatePlaybackState);
+        document.addEventListener('visibilitychange', function () {
+          if (document.hidden && !productVideo.paused) productVideo.pause();
+        });
+        updatePlaybackState();
+        if (productVideo.readyState >= 1) normalizeDuration();
+      }
+
+      function setupLoginForm() {
+        var form = document.querySelector('form.login-form');
+        var status = document.getElementById('login-status');
+        if (location.protocol === 'file:') {
+          location.replace('http://127.0.0.1:8131/login.html');
+          return;
+        }
+        form.action = '/api/session/browser-login';
+        form.addEventListener('submit', async function(event) {
+          event.preventDefault();
+          var button = form.querySelector('button[type="submit"]');
+          if (button.disabled) return;
+          button.disabled = true;
+          status.hidden = false;
+          status.textContent = '正在登录…';
+          try {
+            var response = await fetch('/api/session', { method:'POST', credentials:'same-origin',
+              headers:{'Content-Type':'application/json'},
+              body:JSON.stringify({username:form.elements.username.value.trim(),password:form.elements.password.value}) });
+            var data = await response.json();
+            if (!response.ok) throw new Error(data.error?.message || '登录失败');
+            form.elements.password.value = '';
+            location.replace('/#/dashboard');
+          } catch (error) {
+            status.textContent = error.message === 'Failed to fetch' ? '连接失败，请确认工作台服务已启动后重试' : error.message;
+            button.disabled = false;
+          }
+        });
+      }
+
+      try {
+        setupHeader();
+        setupNavigation();
+        setupTabs('.stage-tab', '.stage-panel');
+        setupTabs('.loop-rail button', '.loop-panel');
+        setupPipeline();
+        setupDetailsAnimation();
+        setupVideo();
+        setupScrollReveals();
+        setupLoginForm();
+      } catch (error) {
+        revealAll();
+        if (window.console && console.error) console.error('交互增强已安全降级：', error);
+      }
+    }());
+  </script>
+</body>
+</html>

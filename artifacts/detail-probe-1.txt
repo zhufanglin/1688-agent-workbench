@@ -1,0 +1,89 @@
+已连接 A813B9DD  发布供应商品 - 卖家工作台
+URL: https://offer-new.1688.com/popular/publish.htm?draftId=6aa66093e4b0b49e2e8873c4
+
+=== 帧树 ===
+[0] A813B9DD  https://offer-new.1688.com/popular/publish.htm?draftId=6aa66093e4b0b49e2e8873c4
+  [1] 9CE2B862  https://offer-new.1688.com/popular/publish.htm?draftId=6aa66093e4b0b49e2e8873c4
+  [1] 8CBDB242  https://offer-new.1688.com/popular/publish.htm?draftId=6aa66093e4b0b49e2e8873c4
+  [1] 95A64C5B  https://xstore.insights.1688.com/index.html?at_iframe=1&versionId=CAEQFBiBgMDcoZfp1BciIGViNWE3YWZjN2EwMTRiYmZiODY5MWE4ZT
+  [1] 30DDA35B  about:blank
+  [1] 1CC8789F  about:blank
+共 6 个帧
+
+=== 详情相关元素（主文档）===
+  <div> id='content' class='OK' 1120x3818
+  <div> id='guid-blockPrimary' class='is-layout' 1120x453
+  <div> id='' class='module-block' 1120x453
+  <div> id='guid-primaryVideo' class='is-component' 1120x96
+  <div> id='' class='nak-decorate' 1072x96
+  <div> id='' class='nak-content' 960x96
+  <div> id='' class='nak-content-body' 960x96
+  <ul> id='' class='video-desp-item' 224x96
+  <div> id='guid-blockProps' class='is-layout' 1120x530
+  <div> id='' class='module-block' 1120x530
+  <div> id='' class='module-block-title' 1080x69
+  <a> id='' class='link' 72x14
+  <div> id='' class='module-block-content' 1120x461
+  <div> id='guid-catProp' class='is-component' 1120x354
+  <div> id='' class='nak-decorate' 1072x354
+  <div> id='' class='nak-content' 960x354
+  <div> id='' class='nak-content-header' 960x18
+  <div> id='' class='modern-info' 492x18
+  <div> id='guid-blockTradeInfo' class='is-layout' 1120x715
+  <div> id='' class='module-block' 1120x715
+  <div> id='guid-mixBatch' class='is-component' 1120x30
+  <div> id='' class='nak-decorate' 1072x30
+  <div> id='' class='nak-content' 960x30
+  <div> id='' class='nak-content-body' 960x30
+  <div> id='' class='nak-content-right' 872x30
+
+=== 主文档里的编辑器痕迹 ===
+{
+  "tinymce": 1,
+  "ue": null,
+  "iframes": [
+    {
+      "id": "",
+      "cls": "new-editor-preview-content",
+      "src": "",
+      "w": 330,
+      "h": 502
+    },
+    {
+      "id": "tinyMCE-0_ifr",
+      "cls": "",
+      "src": "javascript:\"\"",
+      "w": 0,
+      "h": 0
+    },
+    {
+      "id": "alife-xstore-client",
+      "cls": "",
+      "src": "https://xstore.insights.1688.com/index.html?at_iframe=1&versionId=CAEQFBiBgMDcoZfp1BciIGViNWE3YWZjN2EwMTRiYmZiODY5MWE4ZT",
+      "w": 0,
+      "h": 0
+    },
+    {
+      "id": "",
+      "cls": "",
+      "src": "",
+      "w": 0,
+      "h": 0
+    },
+    {
+      "id": "ibankpicker_id_1789370764979_956261134587112",
+      "cls": "picker-frame",
+      "src": "about:blank",
+      "w": 0,
+      "h": 0
+    }
+  ],
+  "fileInputs": [
+    {
+      "name": "",
+      "cls": "",
+      "accept": "",
+      "multiple": false
+    }
+  ]
+}

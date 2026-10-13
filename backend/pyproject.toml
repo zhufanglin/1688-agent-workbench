@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=80"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-1688-pilot"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+  "fastapi>=0.116",
+  "uvicorn[standard]>=0.35",
+  "sqlalchemy>=2.0",
+  "pydantic-settings>=2.10",
+  "openai>=2.0",
+  "python-multipart>=0.0.20",
+  "httpx>=0.28"
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8.4", "pytest-asyncio>=1.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.setuptools.packages.find]
+include = ["app*"]
+

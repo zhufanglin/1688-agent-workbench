@@ -1,0 +1,80 @@
+{
+  "test_id": "1688-sku-roundtrip-003",
+  "draft_id": "6aa66093e4b0b49e2e8873c4",
+  "cat_id": "122962005",
+  "platform": "1688",
+  "status": "completed",
+  "executed_at": "2026-09-13T20:02:00+08:00",
+  "completed_at": "2026-09-13T20:15:00+08:00",
+  "browser_engine": "agent-browser 0.27.0",
+  "browser_mode": "real-chrome-cdp",
+  "chrome_profile": "C:\\Users\\30290\\.workbuddy\\chrome-1688-automation\\UserData",
+  "cdp_port": 9222,
+  "preconditions": [
+    "复用已有的 CDP Chrome 会话与登录态",
+    "使用脚本 launch_1688_browser.py --open 在新标签页打开草稿页",
+    "不点击发布按钮，仅保存草稿"
+  ],
+  "steps": [
+    "打开真实草稿页并核对草稿ID",
+    "读取销售信息区初始值：颜色/高度规格为空，单价 19.9，可售总量 10",
+    "填写颜色规格为“青绿色”，高度规格为“25cm”",
+    "确认规格已生成为 tag/chip 并出现 SKU 规格表",
+    "将价格阶梯单价从 19.9 改为 22",
+    "将 SKU 可售数量从 0 改为 30",
+    "点击保存草稿（saveDraftButton）",
+    "重新打开同一草稿页，核对颜色/高度/价格/库存持久化状态"
+  ],
+  "save_draft": true,
+  "publish": false,
+  "tested_fields": {
+    "sku_color_spec": {
+      "field_label": "销售信息-颜色规格",
+      "component": "tag input / textbox",
+      "original_value": null,
+      "test_value": "青绿色",
+      "persistence_status": "persisted",
+      "note": "输入后按 Tab/Enter 生成为 chip，保存重开后仍显示为颜色规格"
+    },
+    "sku_height_spec": {
+      "field_label": "销售信息-高度规格",
+      "component": "tag input / textbox",
+      "original_value": null,
+      "test_value": "25cm",
+      "persistence_status": "persisted",
+      "note": "与颜色规格同步生成 SKU 行"
+    },
+    "price_ladder_unit": {
+      "field_label": "区间报价-单价",
+      "component": "textbox",
+      "original_value": "19.9",
+      "test_value": "22",
+      "persistence_status": "persisted",
+      "note": "预览区同步显示为 >=1个: 22元/个"
+    },
+    "sku_saleable_quantity": {
+      "field_label": "SKU 可售数量",
+      "component": "textbox in next-table-row",
+      "original_value": "0",
+      "test_value": "30",
+      "persistence_status": "persisted",
+      "note": "第一次通过 JS 直接设置 value 未持久化；改用 agent-browser fill 后持久化成功"
+    }
+  },
+  "errors_and_notes": [
+    "添加颜色/高度规格后，原‘可售总量’输入被 SKU 规格表取代，出现按规格的可售数量列。",
+    "直接通过 JS 设置 input.value 并 dispatch input/change/blur 事件无法持久化 SKU 可售数量；页面重新打开后仍回 0。",
+    "使用 agent-browser 的 fill 命令（内部会触发真实输入事件）后，SKU 可售数量保存成功。",
+    "渠道特色信息区也出现了按规格的长/宽/高/重量输入，操作时必须小心不要误填。",
+    "保存草稿后未出现明确的‘保存成功’ toast；通过重新打开草稿页进行持久化验证。"
+  ],
+  "evidence": {
+    "before_edit": "artifacts/1688-single-item-test-20260913/real-browser-evidence/step7_before_sku_edit.png",
+    "after_first_save": "artifacts/1688-single-item-test-20260913/real-browser-evidence/step8_after_first_save.png",
+    "batch_setting_click": "artifacts/1688-single-item-test-20260913/real-browser-evidence/step9_batch_setting_click.png",
+    "after_reopen_verified": "artifacts/1688-single-item-test-20260913/real-browser-evidence/step10_after_reopen_sku_verified.png",
+    "field_inventory": "artifacts/1688-single-item-test-20260913/field-inventory.md"
+  },
+  "blocker": null,
+  "next_step": "第 4 步：主图上传（弹层交互，最复杂）；或先补齐物流信息后回头验证买家保障-发货时间持久化。"
+}

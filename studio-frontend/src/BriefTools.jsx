@@ -1,0 +1,15 @@
+import React,{useEffect,useRef,useState} from 'react';
+import {Mic,Square,WandSparkles,LoaderCircle,X} from 'lucide-react';
+import {createSpeechRecognitionSession,appendTranscript} from './speechRecognition';
+import {post} from './api';
+// references：可选。带上就一起发给模型 —— 润色能看见这件商品，才谈得上"贴合"。
+export default function BriefTools({value,onChange,disabled,planningReady,references,children}){
+ const [listening,setListening]=useState(false),[starting,setStarting]=useState(false),[interim,setInterim]=useState(''),[error,setError]=useState(''),[polishing,setPolishing]=useState(false),[suggestion,setSuggestion]=useState(null),[sawImages,setSawImages]=useState(0);
+ const session=useRef(null),latest=useRef({value,onChange}),alive=useRef(true);latest.current={value,onChange};
+ useEffect(()=>{alive.current=true;session.current=createSpeechRecognitionSession({onListeningChange:setListening,onInterimTranscript:setInterim,onFinalTranscript:text=>{latest.current.onChange(appendTranscript(latest.current.value,text).slice(0,3000));setInterim('');},onError:e=>setError(e.message)});return()=>{alive.current=false;void session.current?.stop();};},[]);
+ useEffect(()=>{if(disabled)void session.current?.stop();},[disabled]);
+ async function voice(){setError('');if(listening){await session.current.stop();setInterim('');return;}setStarting(true);try{await session.current.start();}finally{if(alive.current)setStarting(false);}}
+ async function polish(){if(polishing||!value.trim())return;setPolishing(true);setError('');setSuggestion(null);setSawImages(0);try{const data=await post('/prompt/polish',{brief:value,
+      references:(references||[]).map(r=>({file_id:r.file_id,role:r.role||'product',note:r.note||''}))});if(alive.current){setSuggestion(data.prompt);setSawImages(data.references||0);}}catch(e){if(alive.current)setError(e.message);}finally{if(alive.current)setPolishing(false);}}
+ return <><div className="brief-input-wrap">{children}<div className="brief-tools"><button type="button" disabled={disabled||starting||polishing} onClick={voice} aria-label={listening?'停止语音输入':'语音输入'} aria-pressed={listening} title="使用浏览器语音识别">{starting?<LoaderCircle size={15} className="spin"/>:listening?<Square size={14}/>:<Mic size={15}/>}<span>{listening?'停止':'语音'}</span></button><button type="button" disabled={disabled||polishing||listening||!value.trim()||!planningReady} onClick={polish} aria-label="提示词润色" title="调用文字模型润色，可能产生文字模型费用，不触发生图">{polishing?<LoaderCircle size={15} className="spin"/>:<WandSparkles size={15}/>}<span>{polishing?'润色中':'润色'}</span></button></div></div>{(listening||interim)&&<p className="brief-tool-note" role="status">{interim||'正在聆听，请说出你的需求…'}</p>}{error&&<p className="brief-tool-error" role="alert">{error}</p>}{suggestion&&<div className="polish-suggestion"><header><strong>润色建议</strong>{sawImages?<small>已看过 {sawImages} 张参考图</small>:null}<button aria-label="关闭润色建议" onClick={()=>setSuggestion(null)}><X size={14}/></button></header><p>{suggestion}</p><button className="quiet" disabled={disabled||listening} onClick={()=>{onChange(suggestion);setSuggestion(null);}}>应用到输入框</button></div>}</>;
+}

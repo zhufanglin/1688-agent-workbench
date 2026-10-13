@@ -1,0 +1,6 @@
+interface:
+  display_name: "星河创意图4.0 · 方舟版"
+  short_description: "保留原版商品视觉设计规则，接入项目火山方舟与人工审批的适配副本"
+  default_prompt: "Use $xinghe-ecommerce-creative-image-ark for this product image task through the project Ark approval workflow."
+policy:
+  allow_implicit_invocation: true

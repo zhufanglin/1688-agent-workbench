@@ -1,0 +1,183 @@
+{
+  "kind": "batch",
+  "collected_at": "2026-09-18T15:31:18",
+  "words": [
+    "食品包装盒",
+    "茶叶包装盒"
+  ],
+  "rounds": 2,
+  "per_word": [
+    {
+      "keyword": "食品包装盒",
+      "raw_total": 3,
+      "unique_total": 2,
+      "kept": 2,
+      "dropped_by_category": 0,
+      "rounds": 2,
+      "rounds_failed": 0
+    },
+    {
+      "keyword": "茶叶包装盒",
+      "raw_total": 3,
+      "unique_total": 2,
+      "kept": 2,
+      "dropped_by_category": 0,
+      "rounds": 2,
+      "rounds_failed": 0
+    }
+  ],
+  "merged_dropped_shapes": {},
+  "reference_year": 2026,
+  "detail_note": "",
+  "details": {
+    "111": {
+      "title": "A",
+      "price_text": "9.9元",
+      "price": 9.9,
+      "category_levels": [
+        "包装",
+        "食品包装",
+        "烘焙包装"
+      ],
+      "sku": {
+        "规格型号": "1500ML;10套"
+      },
+      "merchant": {
+        "name": "某简称",
+        "company": "某某包装制品有限公司111",
+        "city": "温州",
+        "business_mode": "生产加工",
+        "factory_type": "普通工厂",
+        "address": "",
+        "is_strength": "是",
+        "founded_year": 2016
+      },
+      "raw_sections": {}
+    },
+    "222": {
+      "title": "茶叶盒",
+      "price_text": "9.9元",
+      "price": 9.9,
+      "category_levels": [
+        "包装",
+        "食品包装",
+        "烘焙包装"
+      ],
+      "sku": {
+        "规格型号": "1500ML;10套"
+      },
+      "merchant": {
+        "name": "某简称",
+        "company": "某某包装制品有限公司222",
+        "city": "温州",
+        "business_mode": "生产加工",
+        "factory_type": "普通工厂",
+        "address": "",
+        "is_strength": "是",
+        "founded_year": 2016
+      },
+      "raw_sections": {}
+    },
+    "333": {
+      "title": "茶盒",
+      "price_text": "9.9元",
+      "price": 9.9,
+      "category_levels": [
+        "包装",
+        "食品包装",
+        "烘焙包装"
+      ],
+      "sku": {
+        "规格型号": "1500ML;10套"
+      },
+      "merchant": {
+        "name": "某简称",
+        "company": "某某包装制品有限公司333",
+        "city": "温州",
+        "business_mode": "生产加工",
+        "factory_type": "普通工厂",
+        "address": "",
+        "is_strength": "是",
+        "founded_year": 2016
+      },
+      "raw_sections": {}
+    }
+  },
+  "cross_word": [
+    {
+      "offerId": "111",
+      "title": "A",
+      "price": "9.90",
+      "image": "https://x/y.jpg",
+      "words": [
+        "食品包装盒",
+        "茶叶包装盒"
+      ],
+      "word_count": 2,
+      "hits_by_word": {
+        "食品包装盒": 2,
+        "茶叶包装盒": 1
+      },
+      "rounds_by_word": {
+        "食品包装盒": 2,
+        "茶叶包装盒": 2
+      },
+      "stats": {
+        "categoryListName": "包装 > 食品包装 > 烘焙包装",
+        "categoryName": "烘焙包装",
+        "goodRates": 100.0,
+        "repurchaseRate": "0.25",
+        "last30DaysSales": "200+",
+        "downstreamOffer": "7"
+      }
+    },
+    {
+      "offerId": "222",
+      "title": "茶叶盒",
+      "price": "9.90",
+      "image": "https://x/y.jpg",
+      "words": [
+        "食品包装盒"
+      ],
+      "word_count": 1,
+      "hits_by_word": {
+        "食品包装盒": 1
+      },
+      "rounds_by_word": {
+        "食品包装盒": 2
+      },
+      "stats": {
+        "categoryListName": "包装 > 礼品包装 > 茶叶包装",
+        "categoryName": "茶叶包装",
+        "goodRates": 100.0,
+        "repurchaseRate": "0.25",
+        "last30DaysSales": "200+",
+        "downstreamOffer": "7"
+      }
+    },
+    {
+      "offerId": "333",
+      "title": "茶盒",
+      "price": "9.90",
+      "image": "https://x/y.jpg",
+      "words": [
+        "茶叶包装盒"
+      ],
+      "word_count": 1,
+      "hits_by_word": {
+        "茶叶包装盒": 2
+      },
+      "rounds_by_word": {
+        "茶叶包装盒": 2
+      },
+      "stats": {
+        "categoryListName": "包装 > 礼品包装 > 茶叶包装",
+        "categoryName": "茶叶包装",
+        "goodRates": 100.0,
+        "repurchaseRate": "0.25",
+        "last30DaysSales": "200+",
+        "downstreamOffer": "7"
+      }
+    }
+  ]
+}

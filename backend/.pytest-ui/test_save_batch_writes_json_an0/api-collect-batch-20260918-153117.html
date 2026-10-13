@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>同行信息表 · paper-box　2026-09-18</title>
+<style>
+  :root {
+    --ink: #1F2328; --ink-soft: #5B6470; --ink-faint: #98A1AD;
+    --line: #E3E6EA; --line-soft: #F0F1F3;
+    --ok: #0F6E56; --ok-bg: #E1F5EE;
+    --run: #185FA5; --run-bg: #E6F1FB;
+    --warn: #8A5A00; --warn-bg: #FBF3E2;
+    --stop: #A32D2D; --stop-bg: #FCEBEB;
+    --bg: #F5F6F8;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 32px 28px 64px; background: var(--bg); color: var(--ink);
+    font: 14px/1.65 -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif;
+  }
+  .wrap { max-width: 1500px; margin: 0 auto; }
+  h1 { margin: 0 0 6px; font-size: 25px; font-weight: 600; letter-spacing: .3px; }
+  .lede { color: var(--ink-soft); font-size: 14px; margin: 0 0 4px; }
+  .stamp { color: var(--ink-faint); font-size: 12.5px; margin: 0 0 22px; }
+  h2 { font-size: 17px; font-weight: 600; margin: 34px 0 4px; }
+  h2 .tag {
+    font-size: 12px; font-weight: 400; color: var(--ink-faint);
+    margin-left: 8px; letter-spacing: 0;
+  }
+  .h2note { color: var(--ink-soft); font-size: 13px; margin: 0 0 12px; }
+  .card {
+    background: #fff; border: 1px solid var(--line); border-radius: 14px;
+    padding: 18px 20px; margin: 0 0 6px;
+  }
+
+  /* --- 必须先知道的三件事 --- */
+  .rules { display: grid; gap: 10px; margin: 0 0 8px; }
+  .rule {
+    display: flex; gap: 11px; align-items: flex-start;
+    background: var(--warn-bg); border: 1px solid #EEDFBE; border-radius: 12px;
+    padding: 12px 15px; color: #4A3600; font-size: 13.5px;
+  }
+  .rule b { font-weight: 600; }
+  .rule .n {
+    flex: 0 0 20px; height: 20px; width: 20px; border-radius: 50%;
+    background: var(--warn); color: #fff; font-size: 12px; line-height: 20px;
+    text-align: center; margin-top: 1px;
+  }
+  .rule.ok { background: var(--ok-bg); border-color: #BFE6D8; color: #0B4C3C; }
+  .rule.ok .n { background: var(--ok); }
+
+  /* --- 概览数字 --- */
+  .kpis { display: flex; flex-wrap: wrap; gap: 12px; margin: 0 0 6px; }
+  .kpi {
+    flex: 1 1 150px; background: #fff; border: 1px solid var(--line);
+    border-radius: 14px; padding: 14px 16px 13px;
+  }
+  .kpi .v { font-size: 26px; font-weight: 600; line-height: 1.15; }
+  .kpi .k { font-size: 12.5px; color: var(--ink-soft); margin-top: 3px; }
+  .kpi .h { font-size: 11.5px; color: var(--ink-faint); margin-top: 5px; line-height: 1.45; }
+  .kpi.hi .v { color: var(--ok); }
+  .kpi.dim .v { color: var(--ink-soft); }
+
+  /* --- 表格 --- */
+  .scroll { overflow-x: auto; background: #fff; border: 1px solid var(--line); border-radius: 14px; }
+  table { border-collapse: separate; border-spacing: 0; width: 100%; font-size: 13px; }
+  th, td { padding: 8px 8px; text-align: left; vertical-align: top; }
+  thead th {
+    position: sticky; top: 0; z-index: 2; background: #FAFBFC;
+    border-bottom: 1px solid var(--line); font-weight: 600; color: var(--ink-soft);
+    font-size: 12.5px; white-space: nowrap;
+  }
+  tbody td { border-bottom: 1px solid var(--line-soft); }
+  tbody tr:last-child td { border-bottom: 0; }
+  tbody tr:hover td { background: #FAFBFC; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .rank { color: var(--ink-faint); font-variant-numeric: tabular-nums; }
+  .title-cell { min-width: 250px; max-width: 360px; }
+  .title-cell a { color: var(--run); text-decoration: none; font-weight: 500; }
+  .title-cell a:hover { text-decoration: underline; }
+  .shop { min-width: 172px; max-width: 240px; }
+  .shop b { font-weight: 600; font-size: 12.5px; }
+  .kind { min-width: 132px; }
+  .sub.warn { color: var(--warn); font-weight: 500; }
+  .cat { color: var(--ink-soft); font-size: 12px; }
+  .id { color: var(--ink-faint); font-size: 11.5px; font-variant-numeric: tabular-nums; }
+  .url { font: 11.5px/1.5 ui-monospace, Consolas, monospace; color: var(--ink-faint); word-break: break-all; max-width: 210px; }
+  .none { color: var(--ink-faint); }
+  .pill {
+    display: inline-block; border-radius: 999px; padding: 2px 9px;
+    font-size: 11.5px; font-weight: 600; white-space: nowrap;
+  }
+  .pill.multi { background: var(--ok-bg); color: var(--ok); }
+  .pill.single { background: var(--line-soft); color: var(--ink-soft); }
+  .sub { display: block; font-size: 11px; color: var(--ink-faint); font-weight: 400; }
+  tfoot td { border-top: 1px solid var(--line); font-weight: 600; background: #FAFBFC; }
+
+  /* --- 条形分布 --- */
+  .bars { display: grid; gap: 7px; }
+  .bar-row { display: flex; align-items: center; gap: 10px; font-size: 13px; }
+  .bar-row .lab { flex: 0 0 240px; color: var(--ink); }
+  .bar-row .track { flex: 1 1 auto; background: var(--line-soft); border-radius: 4px; height: 15px; overflow: hidden; }
+  .bar-row .fill { height: 100%; background: var(--run); border-radius: 4px; }
+  .bar-row.dropped .fill { background: #B9C0C9; }
+  .bar-row .cnt { flex: 0 0 62px; text-align: right; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
+
+  /* --- 缺栏说明 --- */
+  ul.gaps { margin: 6px 0 0; padding-left: 20px; }
+  ul.gaps li { margin: 5px 0; color: var(--ink-soft); }
+  ul.gaps b { color: var(--ink); font-weight: 600; }
+  ul.have { margin: 6px 0 0; padding-left: 20px; }
+  ul.have li { margin: 5px 0; color: var(--ink-soft); }
+  ul.have b { color: var(--ink); font-weight: 600; }
+
+  .foot {
+    margin-top: 30px; padding-top: 16px; border-top: 1px solid var(--line);
+    color: var(--ink-faint); font-size: 12.5px; line-height: 1.75;
+  }
+  .foot b { color: var(--ink-soft); font-weight: 600; }
+  .toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 0 0 10px; }
+  .toolbar input[type=search] {
+    flex: 0 1 280px; padding: 8px 12px; border: 1px solid var(--line);
+    border-radius: 9px; font: 13px inherit; color: var(--ink); background: #fff;
+  }
+  .toolbar label { font-size: 13px; color: var(--ink-soft); display: flex; gap: 6px; align-items: center; }
+  .toolbar .count { font-size: 12.5px; color: var(--ink-faint); }
+  .empty-hint { display: none; padding: 14px; color: var(--ink-faint); font-size: 13px; }
+
+  @media print {
+    body { background: #fff; padding: 0; }
+    .toolbar { display: none; }
+    .card, .scroll, .kpi { border-color: #CCC; }
+    thead th { position: static; }
+    a { color: #000; text-decoration: none; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>同行信息表 · paper-box</h1>
+  <p class="lede">这是从 1688 官方数据接口按关键词采回来的<b>同行在售商品</b>，
+  按「被多少个关键词抽中」排序 —— 不是按销量、也不是按搜索排名。</p>
+  <p class="stamp">采集时间 2026-09-18 15:31:17
+    
+    　·　数据文件 api-collect-batch-20260918-153117.json</p>
+
+  <div class="rules">
+    <div class="rule"><span class="n">1</span><span>
+      <b>「出现」不是「排名」。</b>实测同一个词连搜两次，20 条里只有第 1 位相同 ——
+      这个接口给的是<b>推荐/召回</b>，每轮从大池子里抽 20 条，不是固定榜单。
+      所以能看的是「<b>被反复抽中</b>」（稳定进入召回集），
+      <b>不能</b>把它当"排在前面 = 卖得好"。
+    </span></div>
+    <div class="rule"><span class="n">2</span><span>
+      <b>带「+」的数字是「至少」。</b>平台给的是约数：<code>200+</code> 表示 200 以上、
+      <code>&lt;10</code> 表示不到 10。表里<b>照原样显示</b>，没有换算成精确值 ——
+      换算会让整批数字整体偏低，而且看起来完全正常。
+    </span></div>
+    <div class="rule"><span class="n">3</span><span>
+      <b>产出率低 ≠ 采不到。</b>有些词在平台上<b>主要被搜来买别的东西</b>，
+      返回的大量结果不是同行（这次被滤掉的都列在下面第 5 节，可以自己核）。
+      这是<b>词选得好不好</b>的问题，不是采集能力的问题。
+    </span></div>
+    <div class="rule ok"><span class="n">✓</span><span>
+      <b>每一栏都能说清从哪来。</b>价格、成交、好评、复购、铺货数、类目、上架时间，
+      全部来自接口返回体；唯一的例外是「链接」—— 它按商品号拼出来，见页脚说明。
+    </span></div>
+  </div>
+
+  <h2>1. 这次采了多少<span class="tag">先看规模，再看内容</span></h2>
+  <p class="h2note">同一批数据里，四个数字说的是四件不同的事 ——
+  它们不能互相替代，所以分开列。</p>
+  <div class="kpis"><div class="kpi hi"><div class="v">2</div><div class="k">采集的关键词</div><div class="h">每个词 2 轮</div></div><div class="kpi "><div class="v">6</div><div class="k">接口原始返回条数</div><div class="h">多轮累加、含重复 —— 不是商品数</div></div><div class="kpi "><div class="v">4</div><div class="k">去掉重复后的条数</div><div class="h">每个词内部去重后相加，跨词仍会重复</div></div><div class="kpi hi"><div class="v">3</div><div class="k">跨词合并后的同行商品</div><div class="h">同一个商品出现在几个词下，只算一次</div></div><div class="kpi "><div class="v">100%</div><div class="k">产出率</div><div class="h">过滤后 ÷ 去重后。这次滤掉 0 条</div></div><div class="kpi dim"><div class="v">1</div><div class="k">出现在 2 个以上词下的商品</div><div class="h">比单词内命中更硬的信号（跨词都稳定进召回）</div></div></div>
+
+  <h2>2. 每个关键词的表现<span class="tag">哪几个词好用，一眼能看出来</span></h2>
+  <p class="h2note">「原始」是多轮累加（含重复）；「去重」是每个词内部去掉重复；
+  「过滤后」是按类目白名单筛过一次的；<b>产出率 = 过滤后 ÷ 去重后</b>。</p>
+  <div class="scroll">
+    <table>
+      <thead><tr>
+        <th>关键词</th><th class="num">成功轮次</th><th class="num">原始条数</th>
+        <th class="num">去重后</th><th class="num">过滤后（同行）</th>
+        <th class="num">产出率</th><th class="num">被滤掉</th>
+      </tr></thead>
+      <tbody><tr><td>食品包装盒</td><td class="num">2<span class="sub">共 2 轮</span></td><td class="num">3</td><td class="num">2</td><td class="num"><b>2</b></td><td class="num">100%</td><td class="num none">0</td></tr><tr><td>茶叶包装盒</td><td class="num">2<span class="sub">共 2 轮</span></td><td class="num">3</td><td class="num">2</td><td class="num"><b>2</b></td><td class="num">100%</td><td class="num none">0</td></tr></tbody>
+      <tfoot><tr>
+        <td>合计</td>
+        <td class="num">4<span class="sub">共 4 轮</span></td>
+        <td class="num">6</td>
+        <td class="num">4</td>
+        <td class="num">4<span class="sub">跨词合并后 3</span></td>
+        <td class="num">100%</td>
+        <td class="num">0</td>
+      </tr></tfoot>
+    </table>
+  </div>
+
+  <h2>3. 同行商品清单<span class="tag">共 3 个，
+    其中 1 个被多个词同时抽中</span></h2>
+  <p class="h2note">「出现」一栏：绿色 = 在多个关键词下都被抽中（信号更强）；
+  灰色 = 只在一个词下出现。<b>点标题会打开该商品的 1688 页面</b> ——
+  要在<b>你自己已登录的浏览器</b>里看，未登录的窗口会跳到验证页。
+  「单价」是<b>列表页</b>给的价；如果该商品的<b>详情页</b>价不一样，会在下面多出一行
+  <span class="sub warn" style="display:inline">详情页 ¥…</span>（这次有 0 件不一样）。</p>
+  <div class="toolbar">
+    <input type="search" id="q" placeholder="搜标题 / 店铺 / 类目 / 价格…" autocomplete="off">
+    <label><input type="checkbox" id="only-multi"> 只看多词抽中的</label>
+    <span class="count" id="shown"></span>
+  </div>
+  <div class="scroll">
+    <table id="offers">
+      <thead><tr>
+        <th class="num">#</th><th>出现</th><th>商品标题</th><th class="num">单价<br>(元)</th>
+        <th class="num">近 30 天<br>成交</th><th class="num">累计<br>成交</th>
+        <th class="num">好评率</th><th class="num">复购率</th>
+        <th class="num">铺货<br>商家数</th><th>店铺</th><th>类型 / 实力</th>
+        <th>类目</th><th class="num">商品上架<br>时间</th>
+      </tr></thead>
+      <tbody><tr data-multi="1" data-search="a 包装 &gt; 食品包装 &gt; 烘焙包装 9.90 食品包装盒 2/2、茶叶包装盒 1/2  "><td class="rank">1</td><td><span class="pill multi">2 个词</span><span class="sub">食品包装盒 2/2、茶叶包装盒 1/2</span></td><td class="title-cell"><a href="https://detail.1688.com/offer/111.html" target="_blank" rel="noopener">A</a><span class="id">商品号 111</span></td><td class="num">9.9</td><td class="num">200+</td><td class="num">—</td><td class="num">100.0%</td><td class="num">25.0%</td><td class="num">7</td><td class="shop"><span class="none">（没拿到详情）</span></td><td class="kind"><span class="none">—</span></td><td class="cat">包装 &gt; 食品包装 &gt; 烘焙包装</td><td class="num cat">—</td></tr><tr data-multi="0" data-search="茶叶盒 包装 &gt; 礼品包装 &gt; 茶叶包装 9.90 食品包装盒 1/2  "><td class="rank">2</td><td><span class="pill single">2 轮中 1 次</span><span class="sub">食品包装盒 1/2</span></td><td class="title-cell"><a href="https://detail.1688.com/offer/222.html" target="_blank" rel="noopener">茶叶盒</a><span class="id">商品号 222</span></td><td class="num">9.9</td><td class="num">200+</td><td class="num">—</td><td class="num">100.0%</td><td class="num">25.0%</td><td class="num">7</td><td class="shop"><span class="none">（没拿到详情）</span></td><td class="kind"><span class="none">—</span></td><td class="cat">包装 &gt; 礼品包装 &gt; 茶叶包装</td><td class="num cat">—</td></tr><tr data-multi="0" data-search="茶盒 包装 &gt; 礼品包装 &gt; 茶叶包装 9.90 茶叶包装盒 2/2  "><td class="rank">3</td><td><span class="pill single">2 轮中 2 次</span><span class="sub">茶叶包装盒 2/2</span></td><td class="title-cell"><a href="https://detail.1688.com/offer/333.html" target="_blank" rel="noopener">茶盒</a><span class="id">商品号 333</span></td><td class="num">9.9</td><td class="num">200+</td><td class="num">—</td><td class="num">100.0%</td><td class="num">25.0%</td><td class="num">7</td><td class="shop"><span class="none">（没拿到详情）</span></td><td class="kind"><span class="none">—</span></td><td class="cat">包装 &gt; 礼品包装 &gt; 茶叶包装</td><td class="num cat">—</td></tr></tbody>
+    </table>
+    <p class="empty-hint" id="no-match">没有匹配的商品，换个词试试。</p>
+  </div>
+  <p class="h2note" style="margin-top:8px">
+    「成交」两栏照平台原样显示（含 <code>+</code> 与 <code>&lt;</code>）。
+    「铺货商家数」= 有多少下游商家在铺这个货，<b>是商品维度的数，不是店铺销量</b>。
+    「商品上架时间」是<b>这个商品</b>首次上架的时间，<b>不是店铺开了几年</b> —— 两者别混。
+    「店铺」用<b>公司全名</b>（比店铺简称更容易核实到工商）。
+  </p>
+
+  <h2>4. 同行都是些什么厂<span class="tag">来自详情层（L2），0/3 件有商家信息</span></h2>
+  <p class="h2note">这一节回答"对手是谁"。<b>数据只覆盖本批 0 家</b>，
+  不是行业普查 —— 样本不足 30 条不下行业结论。</p>
+  <div class="card">
+    <p class="h2note" style="margin:0 0 10px">
+      <b>3 个商品背后是 0 家店</b>
+      。<br>
+      <b>经营模式：</b>（没返回）。
+      <br>
+      <b>实力商家：</b>0 家标了「是」，0 家「否」。<br>
+      <b>经营年限：</b>（成立年份都没有，或没有参考年）（按<b>公司成立年份</b>推算，截至 — 年）。
+    </p>
+    <p class="h2note" style="margin:0 0 6px"><b>注册城市</b>（产业带在哪）：</p>
+    <p class="h2note">没返回城市。</p>
+    <p class="h2note" style="margin:14px 0 6px"><b>工厂类型</b>（商家自己标的：
+    0/0 家标了，<b>没标的不等于没有工厂</b>）：</p>
+    <p class="h2note">没返回工厂类型。</p>
+    <p class="h2note" style="margin:10px 0 0">
+      ⚠️ 口径：「公司成立年份」是<b>公司</b>成立，<b>不等于店铺开通时间</b>
+      —— 公司可以先成立、后开店。
+      「工厂类型」实测取值有 `实力工厂` / `普通工厂` / `实力潜力` 等，
+      <b>所以这里一律显示原文、不转成"是/否"</b>（转了就认不出没见过的值，
+      会把它们悄悄变成一个错的意思）。
+    </p>
+  </div>
+
+  <h2>5. 价格分布<span class="tag">这批样品都在什么价位</span></h2>
+  <p class="h2note">本批 <b>3</b> 个商品能读出价格：最低 <b>¥9.9</b>　中位 <b>¥9.9</b>　最高 <b>¥9.9</b></p>
+  <div class="card"><div class="bars"><div class="bar-row"><span class="lab">不到 1 元</span><span class="track"><i class="fill" style="width:0.0%"></i></span><span class="cnt">0 条</span></div><div class="bar-row"><span class="lab">1 – 3 元</span><span class="track"><i class="fill" style="width:0.0%"></i></span><span class="cnt">0 条</span></div><div class="bar-row"><span class="lab">3 – 5 元</span><span class="track"><i class="fill" style="width:0.0%"></i></span><span class="cnt">0 条</span></div><div class="bar-row"><span class="lab">5 – 10 元</span><span class="track"><i class="fill" style="width:100.0%"></i></span><span class="cnt">3 条</span></div><div class="bar-row"><span class="lab">10 – 20 元</span><span class="track"><i class="fill" style="width:0.0%"></i></span><span class="cnt">0 条</span></div><div class="bar-row"><span class="lab">20 元以上</span><span class="track"><i class="fill" style="width:0.0%"></i></span><span class="cnt">0 条</span></div></div>
+    <p class="h2note" style="margin:10px 0 0">
+      这是<b>本批 3 个商品</b>的分布，不是这个行业的价格带 ——
+      样本量还不足以谈"行业价格带"（要 30 条以上才够出结论）。
+      这里的价格是<b>列表页单价</b>。
+      
+      另外<b>阶梯价（不同的量不同价）接口这两层都没有</b> —— 它不是没有，
+      而是在<b>第三条路（页面路）</b>上，见第 7 节。
+    </p>
+  </div>
+
+  <h2>6. 被滤掉的是什么<span class="tag">用来核对「过滤有没有滤错」</span></h2>
+  <p class="h2note">采集接口是"选品找货"语义，会掺进并非同行的商品
+  （搜「食品类包装盒」会返回一次性餐盒、保鲜盒）。
+  所以按类目白名单滤了一遍 —— <b>下面是滤掉的东西长什么样</b>。
+  看这一节是为了判断：滤掉的是噪音，还是把同行也一起滤掉了。</p>
+  <div class="card"><p class="h2note">这次没有滤掉任何东西。</p></div>
+
+  <h2>7. 每一栏是从哪来的<span class="tag">顺手回答「下次能不能自动拿到」</span></h2>
+  <p class="h2note">这份报告里的每一个数，都来自 <b>1688 官方接口的两层</b>：
+  <b>L1</b>（按关键词搜商品）＋ <b>L2</b>（按商品号取详情）。两层的返回体完全不同。
+  而平台对同一批商品，还有<b>第三条路 —— 用本机已登录的浏览器读商品详情页</b>：
+  它能拿到接口两层都没有的几栏，代价是<b>平台会先给一次滑块验证，要人手动拖一下</b>
+  （只拖那一次；过门之后实测<b>连着自动读 50 件、一次都没被拦</b>）。
+  所以下面按三档写清楚：<b>哪栏现在就能自动拿到、哪栏要人过一次门、哪栏这份报告里没有</b>。</p>
+  <div class="card">
+    <table>
+      <thead><tr><th>栏目</th><th>从哪来</th><th>现在自动能拿到吗</th><th>要人过门吗</th></tr></thead>
+      <tbody>
+        <tr><td>标题 / 列表页单价 / 近 30 天成交 / 累计成交 / 好评率 / 复购率 /
+          铺货商家数 / 类目路径 / 上架时间 / 被几个关键词抽中</td>
+          <td>接口 L1</td><td><b>能</b></td><td>不用</td></tr>
+        <tr><td>店铺（公司全名与简称）/ 公司成立年份（→ 经营约多少年）/ 注册城市 /
+          经营模式 / 是否实力商家 / 工厂类型 / SKU 规格（含尺寸）/ 详情页单价</td>
+          <td>接口 L2</td><td><b>能</b></td><td>不用</td></tr>
+        <tr><td>起订量（起批量）</td><td>页面路</td><td>要补录</td><td><b>要，过一次滑块</b></td></tr>
+        <tr><td>阶梯价（不同数量不同价）</td><td>页面路</td><td>要补录</td><td><b>要</b></td></tr>
+        <tr><td>混批（是否支持混批 / 混批量）</td><td>页面路</td><td>要补录</td><td><b>要</b></td></tr>
+        <tr><td>主图数 / 详情图数 / 详情内容</td><td>页面路</td><td>要补录</td><td><b>要</b></td></tr>
+        <tr><td>发货时效 / 发货地 / 起发量</td><td>页面路</td><td>要补录</td><td><b>要</b></td></tr>
+      </tbody>
+    </table>
+    <p class="h2note" style="margin:14px 0 8px"><b>三件必须知道的事：</b></p>
+    <ul class="gaps">
+      <li><b>这份报告里没有「要补录」那几栏</b> —— 不是空的，也不是「这家没有」，
+        而是<b>这份报告只渲染接口两层</b>。补录的结果落在<b>档案库</b>（<code>page_*</code> 那几列），
+        不在这份 HTML 里。</li>
+      <li><b>「要人过门」不等于「要人一直盯着」</b>：人只做一次拖滑块这个动作，
+        之后同一台机器能连着自动读（实测一次约 7.5 分钟读 50 件）。
+        <b>不拖那一下，一条都读不到</b> —— 不带浏览器直接请求，拿到的是平台的风控页，不是商品页。</li>
+      <li><b>补录在服务商自己的机器上做、用服务商自己的账号</b>：
+        ⚠️ <b>不许拿客户店铺的账号去读竞品</b> —— 风控后果会落在客户账号上。
+        补录命令（只读，遇验证码立刻停下等人、不重试、不自动关标签页）：
+        <code>python -m app.services.collector.detail_page --budget 25</code></li>
+    </ul>
+    <p class="h2note" style="margin:12px 0 0">
+      ⚠️ 还有一个特别容易混的坑：L2 的 SKU 值里会带 <code>;10套</code> 这种尾巴，
+      那是<b>包装规格，不是起订量</b>，<b>不能拿来当起订量用</b>（两者长得很像，混起来不容易发现）。
+      同理，现在表格里的「单价」只是<b>一个价</b>（列表页价），
+      <b>不代表「买多少都是这个价」</b> —— 是不是阶梯价，
+      要看档案库 <code>page_</code> 那几列有没有补录到。
+    </p>
+  </div>
+
+  <div class="foot">
+    <p><b>怎么用这份表。</b>先看第 2 节挑出"好用的词"（产出率高的）；
+    再用第 3 节的搜索框按店铺、类目或价位筛 —— 勾上"只看多词抽中的"，
+    剩下的就是这个行业里最核心的在售商品，值得先看它们的标题怎么写、卖多少钱。
+    第 4 节看对手是谁（厂还是贸易商、开了多久），第 5 节看价位分布，
+    第 6 节确认这次采集有没有采偏，第 7 节查「某栏为什么没有、下次能不能自动拿到」。</p>
+    <p><b>数据来源。</b>1688 官方数据接口（<code>/1688claw/skill/searchoffer</code>），
+    采集账号：（未记录）。
+    本文件<b>不含任何外部资源</b>（无 CDN、无外部字体、无远程图片），双击即可打开，断网也能看。</p>
+    <p><b>「链接」这一栏要注意。</b>它是由商品号拼出来的
+    （<code>detail.1688.com/offer/&lt;商品号&gt;.html</code>），
+    <b>不是接口返回的字段</b>。实测：这个格式是对的（直接请求返回 200，不是 404），
+    但<b>未登录的直接请求拿到的是风控验证页、不是商品页</b> ——
+    所以点开时请用<b>你自己已经登录的浏览器</b>，别用没登录的窗口或抓取工具。
+    （服务器上的 IP 打不开 1688 前台，这一点在这次实测里也再次确认了。）</p>
+    <p><b>结论门槛。</b>本批共 3 个商品，
+    其中出现在 2 个以上词下的有 1 个。
+    <b>样本不足 30 条时不出行业结论</b> —— 这张表是"采集到了什么"的如实清单，
+    不是"这个行业该怎么打"的结论。</p>
+    <p><b>详情层（L2）覆盖。</b>
+    这一版<b>没有接详情层</b> —— 所以「店铺 / 成立年份 / 经营模式」几栏是空的，不是这些同行没有店铺。
+    
+    详情层来自官方同一个通道的另一个端点（按商品号取详情），
+    <b>不经过买家前台、也不碰客户账号</b>。</p>
+    <p><b>「链接」不再单列一栏。</b>点标题即可打开；地址形状是
+    <code>detail.1688.com/offer/&lt;商品号&gt;.html</code>（商品号就在标题下面）。
+    </p>
+    <p style="margin-top:10px">由 `api_collect.render_batch_html()` 生成 ·
+    同一批数据重复渲染结果逐字一致。</p>
+  </div>
+</div>
+<script>
+(function () {
+  var box = document.getElementById('q');
+  var only = document.getElementById('only-multi');
+  var rows = Array.prototype.slice.call(document.querySelectorAll('#offers tbody tr'));
+  var counter = document.getElementById('shown');
+  var hint = document.getElementById('no-match');
+  if (!box || !rows.length) { return; }
+
+  function apply() {
+    var q = (box.value || '').trim().toLowerCase();
+    var multi = only && only.checked;
+    var shown = 0;
+    rows.forEach(function (tr) {
+      var okText = !q || (tr.getAttribute('data-search') || '').indexOf(q) >= 0;
+      var okMulti = !multi || tr.getAttribute('data-multi') === '1';
+      var on = okText && okMulti;
+      tr.style.display = on ? '' : 'none';
+      if (on) { shown += 1; }
+    });
+    if (counter) { counter.textContent = '显示 ' + shown + ' / ' + rows.length + ' 条'; }
+    if (hint) { hint.style.display = shown ? 'none' : 'block'; }
+  }
+
+  box.addEventListener('input', apply);
+  if (only) { only.addEventListener('change', apply); }
+  apply();
+})();
+</script>
+</body>
+</html>

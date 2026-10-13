@@ -1,0 +1,29 @@
+{
+  "task_id": "6543cfd5-61e8-50be-becd-abbe97c584ba",
+  "status": "completed",
+  "elapsed_seconds": 73.89,
+  "model": "doubao-seedream-5-0-260128",
+  "requested_size": "1440x3120",
+  "reference_images": 2,
+  "recorded_image_calls": 1,
+  "actual_cost_cny": null,
+  "cost_note": "接口未返回实际结算费用；以服务商账单为准",
+  "outputs": [
+    {
+      "path": "C:\\Users\\30290\\Desktop\\电商部署\\1688-agent-workbench\\verification\\detail-pages\\direct-long-v2.jpg",
+      "dimensions": [
+        1440,
+        3120
+      ],
+      "latency_ms": 73745,
+      "usage": {
+        "input_tokens": null,
+        "input_tokens_details": null,
+        "output_tokens": 17550,
+        "total_tokens": 17550,
+        "output_tokens_details": null,
+        "generated_images": 1
+      }
+    }
+  ]
+}

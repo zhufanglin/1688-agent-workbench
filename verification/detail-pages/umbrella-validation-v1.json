@@ -1,0 +1,386 @@
+{
+  "task_id": "f30ffae1-f3d1-5853-86bf-4911a02b0f51",
+  "status": "completed",
+  "elapsed_seconds": 67.72,
+  "model": "doubao-seedream-5-0-260128",
+  "requested_size": "1440x3120",
+  "reference_images": 1,
+  "recorded_image_calls": 1,
+  "actual_cost_cny": null,
+  "cost_note": "接口未返回实际结算费用；以服务商账单为准",
+  "outputs": [
+    {
+      "path": "C:\\Users\\30290\\Desktop\\电商部署\\1688-agent-workbench\\verification\\detail-pages\\umbrella-long-v1.jpg",
+      "dimensions": [
+        1440,
+        3120
+      ],
+      "latency_ms": 61980,
+      "usage": {
+        "input_tokens": null,
+        "input_tokens_details": null,
+        "output_tokens": 17550,
+        "total_tokens": 17550,
+        "output_tokens_details": null,
+        "generated_images": 1,
+        "text_quality": {
+          "version": 2,
+          "status": "marketing_verified",
+          "packaging_status": "unverified",
+          "repair_passes": 1,
+          "paid_calls": 0,
+          "regions": [
+            {
+              "id": "title",
+              "text": "折叠伞",
+              "box": [
+                0.0375,
+                0.10576923076923077,
+                0.42777777777777776,
+                0.13557692307692307
+              ],
+              "font_size": 86,
+              "original_box": [
+                0.07,
+                0.08,
+                0.48,
+                0.17
+              ],
+              "before": {
+                "expected": "折叠伞",
+                "observed": "",
+                "status": "not_drawn"
+              },
+              "after": {
+                "expected": "折叠伞",
+                "observed": "折叠伞",
+                "confidence": 0.9995,
+                "status": "match"
+              },
+              "repaired": true
+            },
+            {
+              "id": "intro",
+              "text": "银灰质感，简约出行",
+              "box": [
+                0.0375,
+                0.1439102564102564,
+                0.42777777777777776,
+                0.1576923076923077
+              ],
+              "font_size": 33,
+              "original_box": [
+                0.07,
+                0.19,
+                0.49,
+                0.25
+              ],
+              "before": {
+                "expected": "银灰质感，简约出行",
+                "observed": "",
+                "status": "not_drawn"
+              },
+              "after": {
+                "expected": "银灰质感，简约出行",
+                "observed": "银灰质感，简约出行",
+                "confidence": 0.9962,
+                "status": "match"
+              },
+              "repaired": true
+            },
+            {
+              "id": "details",
+              "text": "伞柄近赏",
+              "box": [
+                0.4125,
+                0.3628205128205128,
+                0.9597222222222223,
+                0.3814102564102564
+              ],
+              "font_size": 49,
+              "original_box": [
+                0.53,
+                0.32,
+                0.94,
+                0.38
+              ],
+              "before": {
+                "expected": "伞柄近赏",
+                "observed": "",
+                "status": "not_drawn"
+              },
+              "after": {
+                "expected": "伞柄近赏",
+                "observed": "伞柄近赏",
+                "confidence": 0.9984,
+                "status": "match"
+              },
+              "repaired": true
+            },
+            {
+              "id": "details-copy",
+              "text": "按键与腕绳",
+              "box": [
+                0.4125,
+                0.38974358974358975,
+                0.9597222222222223,
+                0.4032051282051282
+              ],
+              "font_size": 33,
+              "original_box": [
+                0.53,
+                0.4,
+                0.94,
+                0.45
+              ],
+              "before": {
+                "expected": "按键与腕绳",
+                "observed": "",
+                "status": "not_drawn"
+              },
+              "after": {
+                "expected": "按键与腕绳",
+                "observed": "按键与腕绳",
+                "confidence": 0.9781,
+                "status": "match"
+              },
+              "repaired": true
+            },
+            {
+              "id": "close",
+              "text": "收拢形态",
+              "box": [
+                0.0375,
+                0.6019230769230769,
+                0.5152777777777777,
+                0.6205128205128205
+              ],
+              "font_size": 49,
+              "original_box": [
+                0.07,
+                0.49,
+                0.46,
+                0.54
+              ],
+              "before": {
+                "expected": "收拢形态",
+                "observed": "",
+                "status": "not_drawn"
+              },
+              "after": {
+                "expected": "收拢形态",
+                "observed": "收拢形态",
+                "confidence": 0.9991,
+                "status": "match"
+              },
+              "repaired": true
+            },
+            {
+              "id": "close-copy",
+              "text": "银灰伞布与束带",
+              "box": [
+                0.0375,
+                0.6288461538461538,
+                0.5152777777777777,
+                0.6426282051282052
+              ],
+              "font_size": 33,
+              "original_box": [
+                0.07,
+                0.56,
+                0.46,
+                0.61
+              ],
+              "before": {
+                "expected": "银灰伞布与束带",
+                "observed": "",
+                "status": "not_drawn"
+              },
+              "after": {
+                "expected": "银灰伞布与束带",
+                "observed": "银灰伞布与束带",
+                "confidence": 0.9972,
+                "status": "match"
+              },
+              "repaired": true
+            },
+            {
+              "id": "scene",
+              "text": "出门随行",
+              "box": [
+                0.4222222222222222,
+                0.8509615384615384,
+                0.9597222222222223,
+                0.8695512820512821
+              ],
+              "font_size": 49,
+              "original_box": [
+                0.07,
+                0.68,
+                0.49,
+                0.74
+              ],
+              "before": {
+                "expected": "出门随行",
+                "observed": "",
+                "status": "not_drawn"
+              },
+              "after": {
+                "expected": "出门随行",
+                "observed": "出门随行",
+                "confidence": 0.995,
+                "status": "match"
+              },
+              "repaired": true
+            },
+            {
+              "id": "summary",
+              "text": "看见每一处细节",
+              "box": [
+                0.4222222222222222,
+                0.8778846153846154,
+                0.9597222222222223,
+                0.8913461538461539
+              ],
+              "font_size": 33,
+              "original_box": [
+                0.5,
+                0.85,
+                0.94,
+                0.92
+              ],
+              "before": {
+                "expected": "看见每一处细节",
+                "observed": "",
+                "status": "not_drawn"
+              },
+              "after": {
+                "expected": "看见每一处细节",
+                "observed": "看见每一处细节",
+                "confidence": 0.9355,
+                "status": "match"
+              },
+              "repaired": true
+            }
+          ],
+          "layout": {
+            "status": "candidate_checked",
+            "method": "separator + low-texture whitespace + face/body envelope",
+            "faces_detected": 0,
+            "candidate_count": 4,
+            "limitation": "非语义人物/服装分割；仍需人工检查画面与商品真实性",
+            "boundary_check": "passed",
+            "overlap_check": "passed",
+            "contrast_check": "passed",
+            "font_size_check": "passed"
+          },
+          "fingerprint": "3af1e8a48e1e0b9d96dce723077bc8387e57836b154b12a62de0841128de3bd5",
+          "original_file_id": "f4a60618-0e43-4639-972b-94a900986795",
+          "contract": {
+            "regions": [
+              {
+                "id": "title",
+                "text": "折叠伞",
+                "box": [
+                  0.07,
+                  0.08,
+                  0.48,
+                  0.17
+                ],
+                "color": "#18221b",
+                "force_render": false
+              },
+              {
+                "id": "intro",
+                "text": "银灰质感，简约出行",
+                "box": [
+                  0.07,
+                  0.19,
+                  0.49,
+                  0.25
+                ],
+                "color": "#18221b",
+                "force_render": false
+              },
+              {
+                "id": "details",
+                "text": "伞柄近赏",
+                "box": [
+                  0.53,
+                  0.32,
+                  0.94,
+                  0.38
+                ],
+                "color": "#18221b",
+                "force_render": false
+              },
+              {
+                "id": "details-copy",
+                "text": "按键与腕绳",
+                "box": [
+                  0.53,
+                  0.4,
+                  0.94,
+                  0.45
+                ],
+                "color": "#18221b",
+                "force_render": false
+              },
+              {
+                "id": "close",
+                "text": "收拢形态",
+                "box": [
+                  0.07,
+                  0.49,
+                  0.46,
+                  0.54
+                ],
+                "color": "#18221b",
+                "force_render": false
+              },
+              {
+                "id": "close-copy",
+                "text": "银灰伞布与束带",
+                "box": [
+                  0.07,
+                  0.56,
+                  0.46,
+                  0.61
+                ],
+                "color": "#18221b",
+                "force_render": false
+              },
+              {
+                "id": "scene",
+                "text": "出门随行",
+                "box": [
+                  0.07,
+                  0.68,
+                  0.49,
+                  0.74
+                ],
+                "color": "#18221b",
+                "force_render": false
+              },
+              {
+                "id": "summary",
+                "text": "看见每一处细节",
+                "box": [
+                  0.5,
+                  0.85,
+                  0.94,
+                  0.92
+                ],
+                "color": "#18221b",
+                "force_render": false
+              }
+            ],
+            "layout_mode": "adaptive"
+          },
+          "corrected_file_id": "7cf854d2-edc9-4c26-a037-b67fe31fc7ce",
+          "corrected_url": "/api/files/7cf854d2-edc9-4c26-a037-b67fe31fc7ce/content"
+        }
+      }
+    }
+  ]
+}

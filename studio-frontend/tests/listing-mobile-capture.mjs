@@ -1,0 +1,2 @@
+import {chromium} from '@playwright/test';
+const b=await chromium.launch({headless:true,executablePath:'C:/Users/30290/AppData/Local/ms-playwright/chromium-1234/chrome-win64/chrome.exe'});const p=await b.newPage({viewport:{width:390,height:844}});await p.goto('http://127.0.0.1:8131/#/listing');await p.locator('.listing-task-card').first().waitFor();await p.waitForTimeout(350);await p.screenshot({path:'verification/listing-mobile.png',fullPage:true});await b.close();

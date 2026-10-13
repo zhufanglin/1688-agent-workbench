@@ -1,0 +1,63 @@
+{
+  "status": "auto_passed",
+  "image": "C:\\Users\\30290\\Desktop\\电商部署\\1688-agent-workbench\\verification\\xinghe-ab-pig-20260914\\B-xinghe\\iteration-1\\result.png",
+  "selection_reason": "improved",
+  "matched": 8,
+  "total": 8,
+  "issues": [],
+  "wall_seconds": 118.42,
+  "calls": [
+    {
+      "stage": "image-1",
+      "status": "completed",
+      "provider": "openai",
+      "model": "gpt-image-2.5",
+      "actual_cost": null,
+      "automatic_retries": 0,
+      "outputs": [
+        {
+          "file": "output-0.png",
+          "width": 1440,
+          "height": 3120
+        }
+      ],
+      "usage": {
+        "input_tokens": 2420,
+        "input_tokens_details": {
+          "image_tokens": 775,
+          "text_tokens": 1645
+        },
+        "output_tokens": 944,
+        "total_tokens": 3364,
+        "output_tokens_details": {
+          "image_tokens": 944,
+          "text_tokens": 0
+        }
+      },
+      "elapsed_seconds": 54.69
+    },
+    {
+      "stage": "review-1",
+      "model": "doubao-seed-2-0-lite-260428",
+      "kind": "vision",
+      "status": "completed",
+      "actual_cost": null,
+      "automatic_retries": 0,
+      "usage": {
+        "input_tokens": 5656,
+        "input_tokens_details": {
+          "cache_write_tokens": null,
+          "cached_tokens": 0
+        },
+        "output_tokens": 1844,
+        "output_tokens_details": {
+          "reasoning_tokens": 1251
+        },
+        "total_tokens": 7500,
+        "compute_units": null
+      },
+      "elapsed_seconds": 47.0
+    }
+  ],
+  "actual_cost": null
+}

@@ -1,0 +1,461 @@
+{
+ "generated_at": "2026-09-14T08:30:04.625709",
+ "note": "受控浏览器执行器回执（P2 后）。published 恒为 false；每次执行都由一张已批准的人工确认单驱动。",
+ "runs": [
+  {
+   "run_id": "78c106ad-42a8-4e3d-a26c-7a1377e778fd",
+   "request_id": "demo-run-daf42f",
+   "task_id": "c69468c3-5dea-419a-a3d6-6571f6b23875",
+   "confirmation_id": "fc00e60c-9a61-44fe-aff7-65ba1a5aad50",
+   "status": "PARTIAL",
+   "driver": "cdp",
+   "browser_executed": true,
+   "platform_saved": true,
+   "published": false,
+   "publish_ready": false,
+   "draft_id": "6aa66093e4b0b49e2e8873c4",
+   "page_category": {
+    "id": null,
+    "name": "玩具公仔、玩偶、娃娃玩偶"
+   },
+   "message": "可执行的步骤已完成，其余需要人工处理",
+   "evidence": [
+    "01-页面已读取.png",
+    "02-主图处理完成.png",
+    "03-逐项比对.png",
+    "04-保存草稿后.png"
+   ],
+   "page_errors": [
+    "第1行的发货时间为必填项"
+   ],
+   "manual_checklist": [
+    {
+     "key": "send_address",
+     "label": "发货地址",
+     "reason": "1688 草稿态不保存该字段，重开草稿会回到“请选择发货地址”",
+     "required_before_publish": true,
+     "state": "not_reported_now",
+     "detail": null,
+     "page_signal": null
+    },
+    {
+     "key": "buyer_protection_delivery_time",
+     "label": "买家保障发货时间",
+     "reason": "1688 草稿态不保存该字段，保存后重开仍提示必填",
+     "required_before_publish": true,
+     "state": "page_reported",
+     "detail": "第1行的发货时间为必填项",
+     "page_signal": "第1行的发货时间为必填项"
+    },
+    {
+     "key": "category_attributes",
+     "label": "类目属性",
+     "reason": "本地属性尚未映射到平台字段，需人工核对后填写",
+     "required_before_publish": true,
+     "state": "executor_blocked",
+     "detail": "本地属性未映射到平台字段，按红线保留人工确认",
+     "page_signal": null
+    },
+    {
+     "key": "primary_image_ratio",
+     "label": "首张主图比例",
+     "reason": "非 1:1 的主图会被平台前端校验拦截保存",
+     "required_before_publish": true,
+     "state": "not_reported_now",
+     "detail": null,
+     "page_signal": null
+    }
+   ],
+   "steps": [
+    {
+     "name": "read_page",
+     "label": "读取发布页",
+     "status": "passed",
+     "detail": "草稿 6aa66093e4b0b49e2e8873c4，页面状态 complete，页面类目 玩具公仔、玩偶、娃娃玩偶；类目路径与资料一致"
+    },
+    {
+     "name": "title",
+     "label": "填写标题并读回",
+     "status": "passed",
+     "detail": "写入 21 字，读回一致"
+    },
+    {
+     "name": "main_image",
+     "label": "上传主图",
+     "status": "skipped",
+     "detail": "首张主图已存在，未重复上传"
+    },
+    {
+     "name": "category_attributes",
+     "label": "核对类目属性",
+     "status": "blocked",
+     "detail": "本地属性未映射到平台字段，按红线保留人工确认"
+    },
+    {
+     "name": "single_sku",
+     "label": "填写单个SKU",
+     "status": "passed",
+     "detail": "单价=19.90；可售数量=45；颜色规格已是 青绿色；高度规格已是 25cm"
+    },
+    {
+     "name": "dimensions",
+     "label": "填写件重尺",
+     "status": "passed",
+     "detail": "长度(length_cm)=20；宽度(width_cm)=15；高度(height_cm)=25；重量(weight_g)=300"
+    },
+    {
+     "name": "compare",
+     "label": "逐项比对",
+     "status": "passed",
+     "detail": "页面读回与写入一致"
+    },
+    {
+     "name": "save_draft",
+     "label": "保存草稿",
+     "status": "passed",
+     "detail": "已点击保存草稿；本流程没有发布入口"
+    }
+   ]
+  },
+  {
+   "run_id": "3fcf28b9-c401-4586-ba70-b3fbb0011dce",
+   "request_id": "demo-run-f0b4b6",
+   "task_id": "c69468c3-5dea-419a-a3d6-6571f6b23875",
+   "confirmation_id": "9c73137d-3f57-4e3b-a6d9-d4c3e8d98fe5",
+   "status": "FAILED",
+   "driver": "cdp",
+   "browser_executed": true,
+   "platform_saved": false,
+   "published": false,
+   "publish_ready": false,
+   "draft_id": "6aa66093e4b0b49e2e8873c4",
+   "page_category": {
+    "id": "122962005",
+    "name": "玩具公仔、玩偶、娃娃玩偶"
+   },
+   "message": "执行中止：图片上传未返回成功提示",
+   "evidence": [
+    "01-页面已读取.png"
+   ],
+   "page_errors": null,
+   "manual_checklist": [
+    {
+     "key": "send_address",
+     "label": "发货地址",
+     "reason": "1688 草稿态不保存该字段，重开草稿会回到“请选择发货地址”",
+     "required_before_publish": true,
+     "state": "not_reported_now",
+     "detail": null,
+     "page_signal": null
+    },
+    {
+     "key": "buyer_protection_delivery_time",
+     "label": "买家保障发货时间",
+     "reason": "1688 草稿态不保存该字段，保存后重开仍提示必填",
+     "required_before_publish": true,
+     "state": "not_reported_now",
+     "detail": null,
+     "page_signal": null
+    },
+    {
+     "key": "category_attributes",
+     "label": "类目属性",
+     "reason": "本地属性尚未映射到平台字段，需人工核对后填写",
+     "required_before_publish": true,
+     "state": "executor_blocked",
+     "detail": "图片上传未返回成功提示",
+     "page_signal": null
+    },
+    {
+     "key": "primary_image_ratio",
+     "label": "首张主图比例",
+     "reason": "非 1:1 的主图会被平台前端校验拦截保存",
+     "required_before_publish": true,
+     "state": "executor_blocked",
+     "detail": "图片上传未返回成功提示",
+     "page_signal": null
+    }
+   ],
+   "steps": [
+    {
+     "name": "read_page",
+     "label": "读取发布页",
+     "status": "passed",
+     "detail": "草稿 6aa66093e4b0b49e2e8873c4，页面状态 complete，页面类目 玩具公仔、玩偶、娃娃玩偶；类目编号与资料一致（122962005）；类目路径与资料一致"
+    },
+    {
+     "name": "title",
+     "label": "填写标题并读回",
+     "status": "passed",
+     "detail": "写入 21 字，读回一致"
+    },
+    {
+     "name": "main_image",
+     "label": "上传主图",
+     "status": "blocked",
+     "detail": "图片上传未返回成功提示"
+    },
+    {
+     "name": "category_attributes",
+     "label": "核对类目属性",
+     "status": "blocked",
+     "detail": "图片上传未返回成功提示"
+    },
+    {
+     "name": "single_sku",
+     "label": "填写单个SKU",
+     "status": "blocked",
+     "detail": "图片上传未返回成功提示"
+    },
+    {
+     "name": "dimensions",
+     "label": "填写件重尺",
+     "status": "blocked",
+     "detail": "图片上传未返回成功提示"
+    },
+    {
+     "name": "compare",
+     "label": "逐项比对",
+     "status": "blocked",
+     "detail": "图片上传未返回成功提示"
+    },
+    {
+     "name": "save_draft",
+     "label": "保存草稿",
+     "status": "blocked",
+     "detail": "图片上传未返回成功提示"
+    }
+   ]
+  },
+  {
+   "run_id": "d3d24a88-7973-4be0-b942-c635fe3f233d",
+   "request_id": "demo-run-34ed46",
+   "task_id": "c69468c3-5dea-419a-a3d6-6571f6b23875",
+   "confirmation_id": "d023111e-c113-4a81-b7aa-c2150dbb16c6",
+   "status": "PARTIAL",
+   "driver": "cdp",
+   "browser_executed": true,
+   "platform_saved": true,
+   "published": false,
+   "publish_ready": false,
+   "draft_id": "6aa66093e4b0b49e2e8873c4",
+   "page_category": {
+    "id": null,
+    "name": "玩具公仔、玩偶、娃娃玩偶"
+   },
+   "message": "可执行的步骤已完成，其余需要人工处理",
+   "evidence": [
+    "01-页面已读取.png",
+    "02-主图处理完成.png",
+    "03-逐项比对.png",
+    "04-保存草稿后.png"
+   ],
+   "page_errors": [
+    "第1行的发货时间为必填项"
+   ],
+   "manual_checklist": [
+    {
+     "key": "send_address",
+     "label": "发货地址",
+     "reason": "1688 草稿态不保存该字段，重开草稿会回到“请选择发货地址”",
+     "required_before_publish": true,
+     "state": "not_reported_now",
+     "detail": null,
+     "page_signal": null
+    },
+    {
+     "key": "buyer_protection_delivery_time",
+     "label": "买家保障发货时间",
+     "reason": "1688 草稿态不保存该字段，保存后重开仍提示必填",
+     "required_before_publish": true,
+     "state": "page_reported",
+     "detail": "第1行的发货时间为必填项",
+     "page_signal": "第1行的发货时间为必填项"
+    },
+    {
+     "key": "category_attributes",
+     "label": "类目属性",
+     "reason": "本地属性尚未映射到平台字段，需人工核对后填写",
+     "required_before_publish": true,
+     "state": "executor_blocked",
+     "detail": "本地属性未映射到平台字段，按红线保留人工确认",
+     "page_signal": null
+    },
+    {
+     "key": "primary_image_ratio",
+     "label": "首张主图比例",
+     "reason": "非 1:1 的主图会被平台前端校验拦截保存",
+     "required_before_publish": true,
+     "state": "not_reported_now",
+     "detail": null,
+     "page_signal": null
+    }
+   ],
+   "steps": [
+    {
+     "name": "read_page",
+     "label": "读取发布页",
+     "status": "passed",
+     "detail": "草稿 6aa66093e4b0b49e2e8873c4，页面状态 complete，页面类目 玩具公仔、玩偶、娃娃玩偶；类目路径与资料一致"
+    },
+    {
+     "name": "title",
+     "label": "填写标题并读回",
+     "status": "passed",
+     "detail": "写入 25 字，读回一致"
+    },
+    {
+     "name": "main_image",
+     "label": "上传主图",
+     "status": "skipped",
+     "detail": "首张主图已存在，未重复上传"
+    },
+    {
+     "name": "category_attributes",
+     "label": "核对类目属性",
+     "status": "blocked",
+     "detail": "本地属性未映射到平台字段，按红线保留人工确认"
+    },
+    {
+     "name": "single_sku",
+     "label": "填写单个SKU",
+     "status": "passed",
+     "detail": "单价=19.90；可售数量=45；颜色规格已是 青绿色；高度规格已是 25cm"
+    },
+    {
+     "name": "dimensions",
+     "label": "填写件重尺",
+     "status": "passed",
+     "detail": "长度(length_cm)=20；宽度(width_cm)=15；高度(height_cm)=25；重量(weight_g)=300"
+    },
+    {
+     "name": "compare",
+     "label": "逐项比对",
+     "status": "passed",
+     "detail": "页面读回与写入一致"
+    },
+    {
+     "name": "save_draft",
+     "label": "保存草稿",
+     "status": "passed",
+     "detail": "已点击保存草稿；本流程没有发布入口"
+    }
+   ]
+  },
+  {
+   "run_id": "ebaf52ab-6387-45ec-9fbe-62e5629ad916",
+   "request_id": "approval-flow-afa4fa41",
+   "task_id": null,
+   "confirmation_id": "a2362b55-6a67-4890-913a-420513e9f158",
+   "status": "PARTIAL",
+   "driver": "cdp",
+   "browser_executed": true,
+   "platform_saved": true,
+   "published": false,
+   "publish_ready": false,
+   "draft_id": "6aa66093e4b0b49e2e8873c4",
+   "page_category": {
+    "id": null,
+    "name": "玩具公仔、玩偶、娃娃玩偶"
+   },
+   "message": "可执行的步骤已完成，其余需要人工处理",
+   "evidence": [
+    "01-页面已读取.png",
+    "02-主图处理完成.png",
+    "03-逐项比对.png",
+    "04-保存草稿后.png"
+   ],
+   "page_errors": [
+    "第1行的发货时间为必填项"
+   ],
+   "manual_checklist": [
+    {
+     "key": "send_address",
+     "label": "发货地址",
+     "reason": "1688 草稿态不保存该字段，重开草稿会回到“请选择发货地址”",
+     "required_before_publish": true,
+     "state": "not_reported_now",
+     "detail": null,
+     "page_signal": null
+    },
+    {
+     "key": "buyer_protection_delivery_time",
+     "label": "买家保障发货时间",
+     "reason": "1688 草稿态不保存该字段，保存后重开仍提示必填",
+     "required_before_publish": true,
+     "state": "page_reported",
+     "detail": "第1行的发货时间为必填项",
+     "page_signal": "第1行的发货时间为必填项"
+    },
+    {
+     "key": "category_attributes",
+     "label": "类目属性",
+     "reason": "本地属性尚未映射到平台字段，需人工核对后填写",
+     "required_before_publish": true,
+     "state": "executor_blocked",
+     "detail": "本地属性未映射到平台字段，按红线保留人工确认",
+     "page_signal": null
+    },
+    {
+     "key": "primary_image_ratio",
+     "label": "首张主图比例",
+     "reason": "非 1:1 的主图会被平台前端校验拦截保存",
+     "required_before_publish": true,
+     "state": "not_reported_now",
+     "detail": null,
+     "page_signal": null
+    }
+   ],
+   "steps": [
+    {
+     "name": "read_page",
+     "label": "读取发布页",
+     "status": "passed",
+     "detail": "草稿 6aa66093e4b0b49e2e8873c4，页面状态 complete，页面类目 玩具公仔、玩偶、娃娃玩偶；类目路径与资料一致"
+    },
+    {
+     "name": "title",
+     "label": "填写标题并读回",
+     "status": "passed",
+     "detail": "写入 27 字，读回一致"
+    },
+    {
+     "name": "main_image",
+     "label": "上传主图",
+     "status": "skipped",
+     "detail": "首张主图已存在，未重复上传"
+    },
+    {
+     "name": "category_attributes",
+     "label": "核对类目属性",
+     "status": "blocked",
+     "detail": "本地属性未映射到平台字段，按红线保留人工确认"
+    },
+    {
+     "name": "single_sku",
+     "label": "填写单个SKU",
+     "status": "passed",
+     "detail": "单价=19.90；可售数量=45；颜色规格已是 青绿色；高度规格已是 25cm"
+    },
+    {
+     "name": "dimensions",
+     "label": "填写件重尺",
+     "status": "passed",
+     "detail": "长度(length_cm)=20；宽度(width_cm)=15；高度(height_cm)=25；重量(weight_g)=300"
+    },
+    {
+     "name": "compare",
+     "label": "逐项比对",
+     "status": "passed",
+     "detail": "页面读回与写入一致"
+    },
+    {
+     "name": "save_draft",
+     "label": "保存草稿",
+     "status": "passed",
+     "detail": "已点击保存草稿；本流程没有发布入口"
+    }
+   ]
+  }
+ ]
+}

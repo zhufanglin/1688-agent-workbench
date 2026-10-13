@@ -1,0 +1,19 @@
+node_modules/
+.vite/
+*.log
+dist/
+backend/.env
+backend/.venv/
+backend/data/
+backend/**/*.egg-info/
+.pytest_cache/
+__pycache__/
+
+# 2026-10-13 git 事故遗留，不入库
+.git.broken-1013/
+.run/
+.pytest-tmp/
+.pytest-full2/
+.pytest-now/
+.verify-build/
+dist.bak*/

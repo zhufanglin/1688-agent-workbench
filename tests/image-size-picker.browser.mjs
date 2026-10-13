@@ -1,0 +1,62 @@
+import {createRequire} from 'node:module';
+import assert from 'node:assert/strict';
+const {chromium}=createRequire(import.meta.url)(process.env.PLAYWRIGHT_MODULE||'playwright');
+const browser=await chromium.launch({channel:'msedge',headless:true});
+try {
+ const page=await browser.newPage({viewport:{width:390,height:844}});
+ let submitted;
+ await page.route('**/api/**',route=>{
+  const path=new URL(route.request().url()).pathname;
+  if(path.endsWith('/agent/messages')) {
+   submitted=route.request().postDataJSON();
+   return route.fulfill({status:422,json:{detail:'模拟提交失败，验证保留用户设置'}});
+  }
+  return route.fulfill({json:path==='/api/session'?{authenticated:true,user:{id:'test'}}:path==='/api/conversations'?[{id:'c1',title:'尺寸测试'}]:path==='/api/conversations/c1'?{id:'c1',title:'尺寸测试',messages:[]}:[]});
+ });
+ await page.goto('http://127.0.0.1:8131/#/agent');
+ const trigger=page.getByRole('button',{name:/生图设置/});
+ const draft=page.getByRole('textbox',{name:'给 Agent 发送消息'});
+ await draft.fill('为杯子规划商品图');
+ await trigger.click();
+ const dialog=page.getByRole('dialog',{name:'生图尺寸设置'});
+ const apply=dialog.getByRole('button',{name:'应用到本次需求'});
+ await dialog.getByRole('button',{name:'主图尺寸',exact:true}).click();
+ await dialog.getByRole('option',{name:'自定义宽高'}).click();
+ await dialog.getByRole('textbox',{name:'主图宽度'}).fill('1000');
+ await dialog.getByRole('textbox',{name:'主图高度'}).fill('1000');
+ assert.equal(await apply.isDisabled(),true);
+ assert.match(await dialog.getByRole('alert').innerText(),/像素总数/);
+ await dialog.getByRole('textbox',{name:'主图宽度'}).fill('2048');
+ await dialog.getByRole('textbox',{name:'主图高度'}).fill('2048');
+ await dialog.getByRole('textbox',{name:'单张图片编号'}).fill('main-2');
+ await dialog.getByRole('button',{name:'添加单张设置'}).click();
+ await dialog.getByRole('button',{name:'main-2尺寸',exact:true}).click();
+ await dialog.getByRole('option',{name:/3:4 竖图/}).click();
+ assert.equal(await dialog.evaluate(el=>el.scrollWidth>el.clientWidth),false);
+ await apply.click();
+ assert.match(await trigger.innerText(),/已选择/);
+ await trigger.click();
+ assert.match(await dialog.getByRole('button',{name:'main-2尺寸',exact:true}).innerText(),/1728x2304/);
+ await dialog.getByRole('button',{name:'移除 main-2 覆盖'}).click();
+ await dialog.getByRole('button',{name:'取消',exact:true}).click();
+ await trigger.click();
+ assert.equal(await dialog.getByRole('button',{name:'main-2尺寸',exact:true}).count(),1);
+ await page.keyboard.press('Shift+Tab');
+ assert.equal(await dialog.evaluate(el=>el.contains(document.activeElement)),true);
+ await page.keyboard.press('Escape');
+ assert.equal(await dialog.count(),0);
+ assert.equal(await trigger.evaluate(el=>el===document.activeElement),true);
+ assert.equal(await draft.inputValue(),'为杯子规划商品图');
+ assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
+ await page.setViewportSize({width:1366,height:900});
+ await trigger.click();
+ assert.equal(await dialog.evaluate(el=>el.scrollWidth>el.clientWidth),false);
+ await page.keyboard.press('Escape');
+ const sent=page.waitForResponse(response=>response.url().endsWith('/agent/messages'));
+ await page.getByRole('button',{name:'发送消息',exact:true}).click();
+ await sent;
+ assert.deepEqual(submitted.image_sizes,{main_images:'2048x2048',detail_images:'1728x2304',sku_images:'2048x2048',slots:{'main-2':'1728x2304'}});
+ assert.equal(await draft.inputValue(),'为杯子规划商品图');
+ assert.match(await trigger.innerText(),/已选择/);
+ console.log('Image size modal: presets/custom validation, per-slot override, cancel/apply, focus, Escape, draft, mobile/desktop layout, exact request and failure preservation passed. No live API calls.');
+} finally {await browser.close();}

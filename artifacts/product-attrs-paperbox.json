@@ -1,0 +1,182 @@
+[
+  {
+    "name": "跨境渠道",
+    "kind": "input",
+    "value": "on"
+  },
+  {
+    "name": "隐藏未选择的规格",
+    "kind": "none",
+    "value": "（空）"
+  },
+  {
+    "name": "支持",
+    "kind": "input",
+    "value": "17410 / -1"
+  },
+  {
+    "name": "不支持",
+    "kind": "input",
+    "value": "-1"
+  },
+  {
+    "name": "按产品数量报价",
+    "kind": "input",
+    "value": "2 / 1"
+  },
+  {
+    "name": "按产品规格报价",
+    "kind": "input",
+    "value": "2 / 1"
+  },
+  {
+    "name": "下单时扣减",
+    "kind": "input",
+    "value": "1 / 2"
+  },
+  {
+    "name": "支付时扣减",
+    "kind": "input",
+    "value": "1 / 2"
+  },
+  {
+    "name": "支持",
+    "kind": "input",
+    "value": "2490754 / -9999"
+  },
+  {
+    "name": "不支持",
+    "kind": "input",
+    "value": "2490754 / -9999"
+  },
+  {
+    "name": "普通售卖",
+    "kind": "input",
+    "value": "false / true"
+  },
+  {
+    "name": "批量售卖",
+    "kind": "input",
+    "value": "false / true"
+  },
+  {
+    "name": "支持混批",
+    "kind": "input",
+    "value": "17026"
+  },
+  {
+    "name": "立即上架",
+    "kind": "input",
+    "value": "1 / 2"
+  },
+  {
+    "name": "定时开售",
+    "kind": "input",
+    "value": "1 / 2"
+  },
+  {
+    "name": "7天包换申请开通",
+    "kind": "input",
+    "value": "qtbh"
+  },
+  {
+    "name": "不支持",
+    "kind": "input",
+    "value": "qtbh"
+  },
+  {
+    "name": "30天包退申请开通",
+    "kind": "input",
+    "value": "sstbt / qtwlybt"
+  },
+  {
+    "name": "7天无理由退货",
+    "kind": "input",
+    "value": "sstbt / qtwlybt"
+  },
+  {
+    "name": "不支持",
+    "kind": "input",
+    "value": "sstbt / qtwlybt"
+  },
+  {
+    "name": "三无包赔申请开通",
+    "kind": "input",
+    "value": "swbp / sstzxbh / jskp"
+  },
+  {
+    "name": "滞销包换申请开通",
+    "kind": "input",
+    "value": "swbp / sstzxbh / jskp"
+  },
+  {
+    "name": "极速开票申请开通",
+    "kind": "input",
+    "value": "swbp / sstzxbh / jskp"
+  },
+  {
+    "name": "材质保障申请开通",
+    "kind": "input",
+    "value": "czbz / psbj / shbp / hdbp"
+  },
+  {
+    "name": "破损包赔申请开通",
+    "kind": "input",
+    "value": "czbz / psbj / shbp / hdbp"
+  },
+  {
+    "name": "少货必赔",
+    "kind": "input",
+    "value": "czbz / psbj / shbp / hdbp"
+  },
+  {
+    "name": "坏单包赔申请开通",
+    "kind": "input",
+    "value": "czbz / psbj / shbp / hdbp"
+  },
+  {
+    "name": "官方直送申请开通",
+    "kind": "input",
+    "value": "gfzs"
+  },
+  {
+    "name": "不支持",
+    "kind": "input",
+    "value": "gfzs"
+  },
+  {
+    "name": "图片私密",
+    "kind": "input",
+    "value": "18626 / 18690"
+  },
+  {
+    "name": "价格私密",
+    "kind": "input",
+    "value": "18626 / 18690"
+  },
+  {
+    "name": "店铺会员可见私密权限设置",
+    "kind": "input",
+    "value": "4130178 / 4130242"
+  },
+  {
+    "name": "平台高价值会员可见",
+    "kind": "input",
+    "value": "4130178 / 4130242"
+  },
+  {
+    "name": "实测图验真推荐",
+    "kind": "input",
+    "value": "on"
+  },
+  {
+    "name": "详情模板",
+    "kind": "none",
+    "value": "（空）"
+  },
+  {
+    "name": "包括屏幕截图",
+    "kind": "input",
+    "value": "on"
+  }
+]

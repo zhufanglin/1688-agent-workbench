@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>开始使用</title>
+<style>
+  :root {
+    --ink: #1F2328;
+    --ink-soft: #5B6470;
+    --ink-faint: #98A1AD;
+    --line: #E3E6EA;
+    --ok: #0F6E56;
+    --ok-bg: #E1F5EE;
+    --run: #185FA5;
+    --run-bg: #E6F1FB;
+    --stop: #A32D2D;
+    --stop-bg: #FCEBEB;
+    --bg: #F5F6F8;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 15px/1.6 -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif;
+    display: flex; min-height: 100vh; align-items: center; justify-content: center;
+    padding: 24px;
+  }
+  .card {
+    width: 100%; max-width: 560px; background: #fff;
+    border: 1px solid var(--line); border-radius: 16px; padding: 36px 40px 32px;
+  }
+  h1 { margin: 0 0 4px; font-size: 24px; font-weight: 500; }
+  .sub { margin: 0 0 28px; color: var(--ink-soft); font-size: 14px; }
+  ol.steps { list-style: none; margin: 0; padding: 0; }
+  ol.steps li {
+    display: flex; align-items: center; gap: 12px;
+    padding: 11px 0; font-size: 17px; color: var(--ink-faint);
+  }
+  .dot {
+    flex: 0 0 22px; width: 22px; height: 22px; border-radius: 50%;
+    border: 1.5px solid var(--line); background: #fff;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 13px; color: transparent;
+  }
+  li[data-state="done"] { color: var(--ok); }
+  li[data-state="done"] .dot { background: var(--ok); border-color: var(--ok); color: #fff; }
+  li[data-state="active"] { color: var(--run); font-weight: 500; }
+  li[data-state="active"] .dot { border-color: var(--run); background: var(--run-bg); }
+  li[data-state="stop"] { color: var(--stop); font-weight: 500; }
+  li[data-state="stop"] .dot { border-color: var(--stop); background: var(--stop-bg); }
+
+  #qr-area { margin: 22px 0 6px; text-align: center; }
+  #qr-area[hidden] { display: none; }
+  #qr-img {
+    width: 208px; height: 208px; border: 1px solid var(--line);
+    border-radius: 10px; background: #fff; display: block; margin: 0 auto 10px;
+  }
+  #qr-note { color: var(--ink-soft); font-size: 13px; margin: 0; }
+
+  .status {
+    margin-top: 22px; padding: 14px 16px; border-radius: 12px;
+    background: var(--run-bg); color: var(--run); font-size: 15px;
+  }
+  .status[data-tone="ok"] { background: var(--ok-bg); color: var(--ok); }
+  .status[data-tone="stop"] { background: var(--stop-bg); color: var(--stop); }
+  .status b { font-weight: 500; }
+
+  .bar { margin-top: 14px; height: 4px; border-radius: 2px; background: var(--line); overflow: hidden; }
+  .bar i { display: block; height: 100%; width: 0; background: var(--run); transition: width .4s ease; }
+  .bar[data-tone="ok"] i { background: var(--ok); }
+  .bar[data-tone="stop"] i { background: var(--stop); }
+
+  .detail {
+    margin: 16px 0 0; padding: 12px 14px; border-radius: 10px;
+    background: #F0F1F3; color: var(--ink-soft);
+    font: 12px/1.5 ui-monospace, Consolas, monospace; white-space: pre-wrap; word-break: break-all;
+  }
+  .detail[hidden] { display: none; }
+</style>
+</head>
+<body>
+<main class="card">
+  <h2 class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">首次配置：检查运行环境、启动浏览器、登录 1688</h2>
+  <h1 id="title">三步开始</h1>
+  <p class="sub" id="sub">正在准备，请稍候。过程中不需要你做任何事，除非下面明确提示。</p>
+
+  <ol class="steps" id="steps">
+    <li data-key="env" data-state="todo"><span class="dot">✓</span><span>检查运行环境</span></li>
+    <li data-key="browser" data-state="todo"><span class="dot">✓</span><span>启动浏览器</span></li>
+    <li data-key="login" data-state="todo"><span class="dot">✓</span><span>登录你的 1688 账号</span></li>
+  </ol>
+
+  <section id="qr-area" hidden>
+    <img id="qr-img" alt="登录二维码">
+    <p id="qr-note">用手机上的 1688 或淘宝 App 扫一下</p>
+  </section>
+
+  <div class="status" id="status">正在准备…</div>
+  <div class="bar" id="bar"><i id="bar-fill"></i></div>
+  <pre class="detail" id="detail" hidden></pre>
+</main>
+
+<script>
+(function () {
+  var params = new URLSearchParams(location.search);
+  var tenant = params.get('tenant') || 'local';
+  var debug = params.get('debug') === '1';
+
+  var ORDER = ['env', 'browser', 'login'];
+  var MAP = { check_env: 'env', launch: 'browser', probe: 'login', wait_scan: 'login' };
+
+  var els = {
+    title: document.getElementById('title'),
+    sub: document.getElementById('sub'),
+    status: document.getElementById('status'),
+    bar: document.getElementById('bar'),
+    fill: document.getElementById('bar-fill'),
+    qrArea: document.getElementById('qr-area'),
+    qrImg: document.getElementById('qr-img'),
+    qrNote: document.getElementById('qr-note'),
+    detail: document.getElementById('detail')
+  };
+
+  function setStep(key, state) {
+    var li = document.querySelector('li[data-key="' + key + '"]');
+    if (li) { li.dataset.state = state; }
+  }
+
+  function tone(t) {
+    els.status.dataset.tone = t || '';
+    els.bar.dataset.tone = t || '';
+  }
+
+  var qrTimer = null;
+  function loadQr() {
+    els.qrImg.src = '/api/onboarding/qr?t=' + Date.now();
+  }
+  function startQr() {
+    els.qrArea.hidden = false;
+    loadQr();
+    if (qrTimer === null) { qrTimer = setInterval(loadQr, 60000); }
+  }
+  function stopQr() {
+    if (qrTimer !== null) { clearInterval(qrTimer); qrTimer = null; }
+    els.qrArea.hidden = true;
+  }
+
+  function render(d) {
+    if (d.detail && debug) {
+      els.detail.hidden = false;
+      els.detail.textContent = d.detail;
+    }
+
+    if (d.step === 'done') {
+      ORDER.forEach(function (k) { setStep(k, 'done'); });
+      stopQr();
+      tone('ok');
+      els.title.textContent = '好了';
+      els.sub.textContent = '这一步已经完成，之后不用再做。';
+      els.status.textContent = d.message || '已经登录好了，可以直接开始。';
+    } else if (d.step === 'blocked') {
+      var cur = d.probe ? null : null;
+      var active = document.querySelector('li[data-state="active"]');
+      if (active) { active.dataset.state = 'stop'; }
+      stopQr();
+      tone('stop');
+      els.sub.textContent = '这一步需要你处理一下，处理完会自动继续。';
+      els.status.innerHTML = '<b>' + (d.message || '需要你来处理一下。') + '</b>' +
+        (d.actionHint ? '<br>' + d.actionHint : '');
+    } else {
+      var key = MAP[d.step];
+      if (key) {
+        var i = ORDER.indexOf(key);
+        ORDER.forEach(function (k, j) {
+          setStep(k, j < i ? 'done' : (j === i ? 'active' : 'todo'));
+        });
+        if (d.step === 'wait_scan') { startQr(); }
+        else { stopQr(); }
+      }
+      tone('');
+      els.status.textContent = d.actionHint
+        ? (d.message + '　' + d.actionHint)
+        : d.message;
+      if (d.step === 'wait_scan') {
+        els.sub.textContent = '浏览器窗口已经打开，但你可以直接扫下面这张码。';
+      } else if (d.step === 'probe') {
+        els.sub.textContent = '正在确认这台电脑上的登录状态。';
+      }
+    }
+
+    if (typeof d.percent === 'number') {
+      els.fill.style.width = Math.max(0, Math.min(100, d.percent)) + '%';
+    }
+  }
+
+  // 调试参数透传（`port` / `headless` / `scan_timeout`）。
+  // 有它才能在验收时把"等 5 分钟没扫码"这种分支跑出来，而不用真等 5 分钟。
+  var extra = '';
+  ['port', 'headless', 'scan_timeout'].forEach(function (k) {
+    if (params.has(k)) { extra += '&' + k + '=' + encodeURIComponent(params.get(k)); }
+  });
+
+  var url = '/api/onboarding/first-run/stream?tenant=' + encodeURIComponent(tenant) +
+            (debug ? '&debug=1' : '') + extra;
+  var es = new EventSource(url);
+
+  es.onmessage = function (evt) {
+    var d;
+    try { d = JSON.parse(evt.data); } catch (err) { return; }
+    if (d.step === '__end__') { es.close(); return; }
+    render(d);
+  };
+
+  es.onerror = function () {
+    if (es.readyState === EventSource.CLOSED) { return; }
+    tone('stop');
+    els.status.textContent = '连接中断了。刷新一下这个页面就行。';
+  };
+})();
+</script>
+</body>
+</html>

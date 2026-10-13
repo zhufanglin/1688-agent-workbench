@@ -1,0 +1,68 @@
+// Offline fixtures exercise real HTTP, auth, DB, approval and file paths. No provider calls.
+import {createRequire} from 'node:module';
+import {mkdir} from 'node:fs/promises';
+import {fileURLToPath} from 'node:url';
+import assert from 'node:assert/strict';
+const {chromium}=createRequire(import.meta.url)(process.env.PLAYWRIGHT_MODULE||'playwright');
+const browser=await chromium.launch({channel:'msedge',headless:true});
+const output=fileURLToPath(new URL('../verification/template-library/',import.meta.url));
+await mkdir(output,{recursive:true});
+try {
+ const page=await browser.newPage({viewport:{width:1440,height:1000}});
+ const errors=[];page.on('pageerror',error=>errors.push(error.message));
+ await page.goto('http://127.0.0.1:8133/');
+ await page.getByLabel('内部访问口令',{exact:true}).fill('offline-template-test');
+ await page.getByRole('button',{name:'进入工作台',exact:true}).click();
+ await page.getByRole('heading',{name:'为你的商品，选一个好画面。'}).waitFor();
+ await page.locator('.tl-card').first().waitFor();
+ assert.equal(await page.locator('.tl-card').count(),18);
+ await page.screenshot({path:`${output}/desktop.png`,fullPage:true});
+ await page.getByRole('button',{name:'选择二创 · 参考风格迁移',exact:true}).click();
+ const black=await page.evaluate(()=>{const c=document.createElement('canvas');c.width=c.height=64;c.getContext('2d').fillRect(0,0,64,64);return c.toDataURL().split(',')[1];});
+ const red=await page.evaluate(()=>{const c=document.createElement('canvas');c.width=c.height=64;const x=c.getContext('2d');x.fillStyle='red';x.fillRect(0,0,64,64);return c.toDataURL().split(',')[1];});
+ await page.getByLabel('商品原图',{exact:true}).setInputFiles({name:'PRODUCT.png',mimeType:'image/png',buffer:Buffer.from(black,'base64')});
+ await page.getByLabel('风格参考图',{exact:true}).setInputFiles({name:'STYLE.png',mimeType:'image/png',buffer:Buffer.from(red,'base64')});
+ await page.getByLabel('商品名称',{exact:true}).fill('角色测试商品');
+ await page.getByRole('button',{name:'准备单张预览',exact:true}).click();
+ await page.getByRole('heading',{name:'确认生成 1 张图片',exact:true}).waitFor();
+ const jobId=new URLSearchParams(page.url().split('?')[1]).get('job');
+ const prepared=await (await page.request.get('http://127.0.0.1:8133/api/template-jobs/'+jobId)).json();
+ assert.deepEqual(prepared.reference_roles.map(r=>r.role),['product','style']);
+ assert.equal(prepared.provenance.name,'xinghe-reference-image-remix-3-ark');
+ assert.equal(prepared.images.length,0);
+ await page.getByRole('button',{name:'选择其他模板',exact:true}).click();
+
+ await page.getByRole('button',{name:'生活场景',exact:true}).click();
+ assert.equal(await page.locator('.tl-card').count(),3);
+ await page.getByRole('textbox',{name:'搜索模板'}).fill('清晨');
+ assert.equal(await page.locator('.tl-card').count(),1);
+ await page.getByRole('button',{name:'选择杯具 · 清晨厨房',exact:true}).click();
+ // Use a genuine decodable image fixture made by the test-only browser canvas.
+ const data=await page.evaluate(()=>{const c=document.createElement('canvas');c.width=c.height=64;c.getContext('2d').fillRect(0,0,64,64);return c.toDataURL().split(',')[1];});
+ await page.getByLabel('商品原图',{exact:true}).setInputFiles({name:'OFFLINE-FIXTURE.png',mimeType:'image/png',buffer:Buffer.from(data,'base64')});
+ await page.getByLabel('商品名称',{exact:true}).fill('离线测试杯');
+ await page.getByLabel('真实卖点',{exact:true}).fill('测试流程，不是真实商品验收');
+ await page.getByRole('button',{name:'准备单张预览',exact:true}).click();
+ await page.getByRole('heading',{name:'确认生成 1 张图片',exact:true}).waitFor();
+ assert.equal(await page.getByRole('link',{name:'下载图片',exact:true}).count(),0);
+ await page.reload();
+ await page.getByRole('button',{name:'确认并生成 1 张',exact:true}).click();
+ await page.getByRole('link',{name:'下载图片',exact:true}).waitFor({timeout:20000});
+ const download=await page.request.get(new URL(await page.getByRole('link',{name:'下载图片',exact:true}).getAttribute('href'),page.url()).href);
+ assert.equal(download.status(),200);assert.match(download.headers()['content-type'],/image/);
+ await page.reload();
+ await page.getByRole('link',{name:'下载图片',exact:true}).waitFor();
+ assert.equal(await page.getByRole('button',{name:'确认并生成 1 张',exact:true}).count(),0);
+ await page.getByRole('button',{name:'选择其他模板',exact:true}).click();
+ await page.setViewportSize({width:390,height:844});
+ await page.getByRole('textbox',{name:'搜索模板'}).fill('');
+ await page.getByRole('button',{name:'全部模板',exact:true}).click();
+ await page.evaluate(async()=>{document.querySelectorAll('*').forEach(el=>{if(el.scrollTop)el.scrollTop=0;});await Promise.all(document.getAnimations().filter(a=>a.effect?.getTiming().iterations!==Infinity).map(a=>a.finished.catch(()=>{})));});
+ await page.screenshot({path:`${output}/mobile.png`,fullPage:true});
+ assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
+ await page.getByRole('button',{name:'选择杯具 · 清晨厨房',exact:true}).click();
+ await page.getByLabel('商品名称',{exact:true}).waitFor();
+ assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
+ assert.deepEqual(errors,[]);
+ console.log('PASS: isolated login, 18 pending templates, filters, upload, prepare without generation, reload-before-approval, single preview, real file download, reload-after-generation, mobile overflow. OFFLINE ONLY.');
+}finally{await browser.close();}

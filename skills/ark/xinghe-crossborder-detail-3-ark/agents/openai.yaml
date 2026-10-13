@@ -1,0 +1,6 @@
+interface:
+  display_name: "星河跨境电商详情4.0 · 方舟版"
+  short_description: "保留原版商品视觉设计规则，接入项目火山方舟与人工审批的适配副本"
+  default_prompt: "Use $xinghe-crossborder-detail-3-ark for this product image task through the project Ark approval workflow."
+policy:
+  allow_implicit_invocation: true

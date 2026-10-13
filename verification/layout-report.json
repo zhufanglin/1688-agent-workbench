@@ -1,0 +1,178 @@
+{
+  "routes": [
+    {
+      "route": "/dashboard",
+      "title": "下午好，Ziho",
+      "horizontalOverflow": false,
+      "bodyVisible": true,
+      "bodyTextChars": 466,
+      "remoteResources": 0,
+      "errors": []
+    },
+    {
+      "route": "/create",
+      "title": "创建 Agent 任务",
+      "horizontalOverflow": false,
+      "bodyVisible": true,
+      "bodyTextChars": 745,
+      "remoteResources": 0,
+      "errors": []
+    },
+    {
+      "route": "/manufacturing",
+      "title": "制造业工作台",
+      "horizontalOverflow": false,
+      "bodyVisible": true,
+      "bodyTextChars": 569,
+      "remoteResources": 0,
+      "errors": []
+    },
+    {
+      "route": "/listing",
+      "title": "上架准备",
+      "horizontalOverflow": false,
+      "bodyVisible": true,
+      "bodyTextChars": 917,
+      "remoteResources": 0,
+      "errors": []
+    },
+    {
+      "route": "/sourcing",
+      "title": "选品与采购工作台",
+      "horizontalOverflow": false,
+      "bodyVisible": true,
+      "bodyTextChars": 620,
+      "remoteResources": 0,
+      "errors": []
+    },
+    {
+      "route": "/tasks",
+      "title": "任务执行详情",
+      "horizontalOverflow": false,
+      "bodyVisible": true,
+      "bodyTextChars": 1101,
+      "remoteResources": 0,
+      "errors": []
+    },
+    {
+      "route": "/confirmations",
+      "title": "人工确认中心",
+      "horizontalOverflow": false,
+      "bodyVisible": true,
+      "bodyTextChars": 484,
+      "remoteResources": 0,
+      "errors": []
+    },
+    {
+      "route": "/files",
+      "title": "结果与文件中心",
+      "horizontalOverflow": false,
+      "bodyVisible": true,
+      "bodyTextChars": 594,
+      "remoteResources": 0,
+      "errors": []
+    },
+    {
+      "route": "/connections",
+      "title": "1688 账号及店铺连接",
+      "horizontalOverflow": false,
+      "bodyVisible": true,
+      "bodyTextChars": 685,
+      "remoteResources": 0,
+      "errors": []
+    },
+    {
+      "route": "/audit",
+      "title": "操作记录和审计日志",
+      "horizontalOverflow": false,
+      "bodyVisible": true,
+      "bodyTextChars": 638,
+      "remoteResources": 0,
+      "errors": []
+    }
+  ],
+  "widths": [
+    {
+      "width": 360,
+      "horizontalOverflow": false,
+      "titleVisible": true,
+      "tableContainerOverflow": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "horizontalOverflow": false,
+      "titleVisible": true,
+      "tableContainerOverflow": true,
+      "errors": []
+    },
+    {
+      "width": 430,
+      "horizontalOverflow": false,
+      "titleVisible": true,
+      "tableContainerOverflow": true,
+      "errors": []
+    },
+    {
+      "width": 600,
+      "horizontalOverflow": false,
+      "titleVisible": true,
+      "tableContainerOverflow": true,
+      "errors": []
+    },
+    {
+      "width": 768,
+      "horizontalOverflow": false,
+      "titleVisible": true,
+      "tableContainerOverflow": true,
+      "errors": []
+    },
+    {
+      "width": 820,
+      "horizontalOverflow": false,
+      "titleVisible": true,
+      "tableContainerOverflow": true,
+      "errors": []
+    },
+    {
+      "width": 1024,
+      "horizontalOverflow": false,
+      "titleVisible": true,
+      "tableContainerOverflow": true,
+      "errors": []
+    },
+    {
+      "width": 1366,
+      "horizontalOverflow": false,
+      "titleVisible": true,
+      "tableContainerOverflow": false,
+      "errors": []
+    },
+    {
+      "width": 1440,
+      "horizontalOverflow": false,
+      "titleVisible": true,
+      "tableContainerOverflow": false,
+      "errors": []
+    },
+    {
+      "width": 1920,
+      "horizontalOverflow": false,
+      "titleVisible": true,
+      "tableContainerOverflow": false,
+      "errors": []
+    }
+  ],
+  "referenceSize": {
+    "sidebarWidth": 190,
+    "topbarHeight": 66,
+    "horizontalOverflow": false,
+    "heroWidth": 669
+  },
+  "reducedMotion": {
+    "pageAnimationDuration": "1e-06s",
+    "pipelineAnimationDuration": "1e-06s",
+    "bodyVisible": true
+  },
+  "errors": []
+}

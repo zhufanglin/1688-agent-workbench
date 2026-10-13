@@ -1,0 +1,33 @@
+{
+  "cards": 3,
+  "images": [
+    {
+      "hasImg": true,
+      "src": "blob:http://127.0.0.1:8131/839b361c-99a8-40b",
+      "naturalWidth": 800,
+      "naturalHeight": 800,
+      "name": "主图",
+      "text": "主图 2021.11.22-3c数码盒定制01.jpg 已上传 · 800×800 设为主图",
+      "isMain": true
+    },
+    {
+      "hasImg": true,
+      "src": "blob:http://127.0.0.1:8131/9b82d8c0-433f-46c",
+      "naturalWidth": 800,
+      "naturalHeight": 800,
+      "name": "2021.11.22-3c数码盒定制02.jpg",
+      "text": "2021.11.22-3c数码盒定制02.jpg 已上传 · 800×800 设为主图",
+      "isMain": false
+    },
+    {
+      "hasImg": true,
+      "src": "blob:http://127.0.0.1:8131/2b78aafe-a9cc-45e",
+      "naturalWidth": 800,
+      "naturalHeight": 800,
+      "name": "2021.11.22-3c数码盒定制03.jpg",
+      "text": "2021.11.22-3c数码盒定制03.jpg 已上传 · 800×800 设为主图",
+      "isMain": false
+    }
+  ],
+  "uploading": 0
+}

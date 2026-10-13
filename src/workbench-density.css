@@ -1,0 +1,52 @@
+/* Desktop density; mobile retains touch-friendly sizing. */
+@media (min-width: 861px) {
+  .app-shell .topbar { height: 46px; padding-inline: 16px; }
+  .app-shell .brand { min-height: 64px; padding-block: 12px; }
+  .app-shell .workspace-scroll { padding: 10px 16px 18px; }
+  .app-shell .workspace-scroll > main { width: min(1440px, 100%); }
+  .app-shell .page-header { min-height: 48px; gap: 12px; margin-bottom: 8px; }
+  .app-shell .page-header h1 { font-size: 20px; line-height: 1.25; }
+  .app-shell .page-description { font-size: 12px; line-height: 1.5; }
+  .app-shell .panel-heading h2, .app-shell .section-heading h2 { font-size: 15px; }
+  .app-shell .section-navigation { gap: 6px; margin-bottom: 12px; padding-bottom: 8px; }
+  .app-shell .section-navigation a { min-height: 34px; padding: 6px 12px; font-size: 13px; }
+  .app-shell .nav-item { min-height: 38px; }
+  .app-shell .primary-button, .app-shell .secondary-button, .app-shell .danger-button { min-height: 34px; padding-inline: 12px; }
+  .app-shell .icon-button { width: 34px; height: 34px; }
+  .app-shell .recent-panel, .app-shell .safety-panel, .app-shell .stage-board, .app-shell .form-main { padding: 12px; }
+  .app-shell .workspace-grid { gap: 12px; }
+  .app-shell .quick-section { padding-block: 12px; gap: 12px; }
+  .app-shell .hero-operations { min-height: 170px; padding: 16px; gap: 14px; }
+  .app-shell .hero-kicker { margin-bottom: 20px; }
+  .app-shell .hero-main > strong { font-size: 36px; }
+  .app-shell .hero-growth { margin-top: 12px; }
+  .app-shell .table-toolbar, .app-shell .list-toolbar { padding: 10px 12px; }
+  .app-shell th, .app-shell td { padding: 7px 12px; }
+  .app-shell .file-cell > div { grid-template-columns: auto auto; column-gap: 10px; }
+  .app-shell .file-cell strong, .app-shell .file-cell small:last-child { grid-column: 1 / -1; }
+  .app-shell .file-drop-summary { padding: 8px 12px; margin-bottom: 10px; }
+  .app-shell .tabs { margin-bottom: 12px; }
+}
+
+@media (min-width: 861px) {
+  .ai-workspace { font-size: 13px; }
+  .ai-workspace .ai-sidebar { width: 220px; }
+  .ai-workspace.ai-collapsed .ai-sidebar { width: 54px; }
+  .ai-workspace .ai-sidebar header strong { font-size: 16px; }
+  .ai-workspace .ai-sidebar .ai-return { min-height: 40px; padding: 10px; border-radius: 11px; }
+  .ai-workspace .ai-sidebar nav button, .ai-workspace .ai-history button { padding-block: 7px; font-size: 12px; }
+  .ai-workspace .ai-topbar { height: 42px; }
+  :root .ai-workspace .agent-conversation-scroll { padding: 12px 20px; }
+  :root .ai-workspace .agent-timeline { width: min(960px, 100%); gap: 16px; }
+  :root .ai-workspace .agent-message > div, :root .ai-workspace .agent-message p { font-size: 13px; line-height: 1.55; }
+  :root .ai-workspace .agent-message.user > div { padding: 8px 12px; border-radius: 14px; }
+  :root .ai-workspace .agent-message header { font-size: 11px; }
+  :root .ai-workspace .agent-empty strong { font-size: 22px; }
+  :root .ai-workspace .agent-empty p { font-size: 13px; }
+  :root .ai-workspace .agent-composer { max-width: 960px; margin: 8px auto 14px; padding: 6px 10px; border-radius: 18px; }
+  :root .ai-workspace .agent-composer textarea { font-size: 14px; line-height: 1.5; }
+  :root .ai-workspace .agent-task-recovery { max-width: 960px; margin-block: 8px; }
+  .ai-workspace .chat-image-styles { gap: 6px; padding-block: 6px; }
+  .ai-workspace .chat-image-styles button { font-size: 12px; padding: 6px 9px; }
+  .ai-workspace .image25-card { padding: 12px; }
+}

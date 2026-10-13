@@ -1,0 +1,13 @@
+{
+  "model": "doubao-seed-2-0-lite-260428",
+  "references": [
+    {
+      "sha256": "2e159bf5c3736376dfb5d1ca899c40974bac19c09f35a071b1d3757465cc8001",
+      "file": "original.png"
+    },
+    {
+      "sha256": "698ff3e80c6f05b1c1817c8b0f434649152738228a9f629a41961e12fb38fbbe",
+      "file": "output-0.png"
+    }
+  ]
+}
